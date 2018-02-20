@@ -1,6 +1,7 @@
 TODO: Add our triggered squid logo here
 
 ## About the game
+# Dungeons & Dragons: Shadow over Mystara
 Game title and a short description with a screenshot
 
 ## Team members
