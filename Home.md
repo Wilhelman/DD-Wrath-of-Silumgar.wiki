@@ -1,3 +1,5 @@
+TODO: Add our triggered squid logo here
+
 ## About the game
 Game title and a short description with a screenshot
 
@@ -30,8 +32,15 @@ _Mourelo Montero, Manel's responsability and Github account_
 * QA
 * [Github account](https://github.com/manelmourelo)
 
-## Sections of the wiki
-And the index of sections.
+## Index
+* [General Analysis](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/General-analysis)
+* [Game Design Document](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document)
+* [UI Document](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/UI-Document)
+* [Audio Bible](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Audio-Bible)
+* [Art Bible](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Art-Bible)
+* [Tech Design Document](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Tech-Design-Document)
+* [QA Plan](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/QA-Plan)
+* [Production Plan](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Production-Plan)
 
 ## License
 Add screenshots as reference.
