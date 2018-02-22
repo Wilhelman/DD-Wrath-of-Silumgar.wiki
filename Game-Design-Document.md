@@ -2,6 +2,28 @@ your game pillars in diagram form and explained, narrative structure, controls a
 features. All maps drawn, all units/AI/buildings/items stats defined, solution to all quests and puzzles
 step by step. This is not a wishlist! Leave no questions unanswered.
 
+## Game Pillars
+
+- Immersive narrative
+Story plot around all the possible paths that can be chosen that will maintain the attention of the user and encourage him to replay it in order to dislodge the rest of the paths.
+
+- High cooperative strategy
+Each character has a skill tree with which you can choose the role within the team.
+In addition, there are objects that enhance statistics and skills.
+Finally you can combine different abilities so that they are further enhanced by the attacks of your allies. 
+The possibilities are almost unlimited.
+
+- Authentic rol game
+All the characters have attributes that greatly influence the way they play and that you can build in each game
+
+- Turn based combats
+Battles consist of turns where the player can command their characters to perform various actions in order to defeat the oponents.
+
+- Every run is diferent
+In each game several choices will be made that will affect both the plot argument and the final phase of each player.
+
+# DIAGRAMAS TODO JUEGO DIA
+
 ## Enemy list
 | Name  | Image | Experience | Loot |
 | ------------- | ------------- |------------- |------------- |
