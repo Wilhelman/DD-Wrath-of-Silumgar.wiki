@@ -39,7 +39,7 @@ Dagger |
 | Gnoll  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Gnoll%20lancer.png) |500 |Arder Oil, Two-Hand Battle Ax |
 | Gnoll archer  | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Gnoll%20archer.png)  |500 | Normal arrow, Silver arrow |  
 | Owl bear  | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Owl%20bear.png)  |500 | Small Silver Sack, Bear Egg Stolen Owl | 
-| Skeleton  | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Skeleton.png)  |600 |--|
+| Skeleton  | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Skeleton.png)  |600 |none|
 |  Hellhound  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Hellbound.png)  |1200 |Arder Oil furiously, Shield of Fire |
 |Lizard man | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Lizard%20man.png)  |1200 | Greaves, Orb |  
 
