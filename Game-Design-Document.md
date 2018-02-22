@@ -19,8 +19,8 @@ step by step. This is not a wishlist! Leave no questions unanswered.
 | ------------- | ------------- |------------- |------------- |
 | Dark Warrior I |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/DarkWarrior.png)  | 15000 | Bracelet, Ogre Gauntlets of Power |
 | Tel'Arin | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/telarin1.gif) | 15000 | Normal Sword Lv1 |
-| Lich | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Lich.png) | 50000 | none |
-| Black Dragon | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/dd_balckdragon01.gif) | 50000 | Dragon Scale |
+| Lich | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Lich.png) | none | none |
+| Lich 2nd Phase | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/dd_balckdragon01.gif) | none | none |
 
 
 
