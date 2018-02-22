@@ -30,9 +30,11 @@ In each game several choices will be made that will affect both the plot argumen
 # DIAGRAMAS TODO JUEGO DIA
 
 ## Enemy list
-| Name  | Image | Experience | Loot |
-| ------------- | ------------- |------------- |------------- |
-| Kobold  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Kobold.png) |200 | Normal dagger, silver dagger | 
+| Name  | Image | Experience | Loot | Gold drops | Attack types |
+| :-------------: | :-------------: |:-------------: |:-------------: | :-------------: | :-------------: |
+| Kobold  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Kobold.png) |200 | Normal dagger, silver dagger | SP x1, SP x2 | Physical attack
+Burning Oil
+Dagger |
 | Goblin | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Goblin.png)  |300 | Agate, Onyx, Opal, Aquamarine 
 | Gnoll  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Gnoll%20lancer.png) |500 |Arder Oil, Two-Hand Battle Ax |
 | Gnoll archer  | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Gnoll%20archer.png)  |500 | Normal arrow, Silver arrow |  
@@ -43,9 +45,9 @@ In each game several choices will be made that will affect both the plot argumen
 
 ## Bosses list
 | Name  | Image | Experience | Loot |
-| ------------- | ------------- |------------- |------------- |
+| :-------------: | :-------------: |:-------------: |:-------------: |
 | Dark Warrior I |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/DarkWarrior.png)  | 15000 | Bracelet, Ogre Gauntlets of Power |
-| Tel'Arin | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/telarin1.gif) | 15000 | Normal Sword Lv1 |
+| Tel'Arin | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/telarin1.gif) |15000| Normal Sword Lv1 |
 | Lich | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Lich.png) | none | none |
 | Lich 2nd Phase | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/dd_balckdragon01.gif) | none | none |
 
