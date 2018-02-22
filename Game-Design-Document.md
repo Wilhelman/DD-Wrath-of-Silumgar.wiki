@@ -14,6 +14,8 @@ step by step. This is not a wishlist! Leave no questions unanswered.
 |  Hellhound  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Hellbound.png)  |1200 |Arder Oil furiously, Shield of Fire |
 |Lizard man | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Lizard%20man.png)  |1200 | Greaves, Orb |  
 
+## Bosses list
+
 
 
 
