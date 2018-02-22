@@ -2,6 +2,7 @@ your game pillars in diagram form and explained, narrative structure, controls a
 features. All maps drawn, all units/AI/buildings/items stats defined, solution to all quests and puzzles
 step by step. This is not a wishlist! Leave no questions unanswered.
 
+## Enemy list
 | Name  | Image | Experience | Loot |
 | ------------- | ------------- |------------- |------------- |
 | Kobold  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Kobold.png) |200 | Normal dagger, silver dagger | 
@@ -12,6 +13,7 @@ step by step. This is not a wishlist! Leave no questions unanswered.
 | Skeleton  | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Skeleton.png)  |600 |--|
 |  Hellhound  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Hellbound.png)  |1200 |Arder Oil furiously, Shield of Fire |
 |Lizard man | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Lizard%20man.png)  |1200 | Greaves, Orb |  
+
 
 
 
