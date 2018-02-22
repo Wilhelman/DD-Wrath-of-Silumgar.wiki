@@ -4,21 +4,14 @@ step by step. This is not a wishlist! Leave no questions unanswered.
 
 | Name  | Image | Experience | Loot |
 | ------------- | ------------- |------------- |------------- |
-| Scorpion |   |100 |- |
-| Giant Beetle |   |100 | | 
-| Zombie | Content Cell  |100 |- |
-| Kobold  |  ![](http://dungeonsdragons.webcindario.com/kobold_shape.png) |200 | Normal dagger, silver dagger | 
-| Goblin | Content Cell  |100 |- |
-| Gnoll  |   |100 | | 
-| Gnoll archer  |   |100 | | 
-| Gnoll  |   |100 | | 
-| Owl bear  |   |100 | | 
-| Skeleton  |   |100 | |
-| Dark elf  |   |100 | |
-| Dark archer elf |   |100 | |  
-| Dark lancer elf |   |100 | | 
-| Dark rider elf  |   |100 | | 
-| Hellhound  |   |100 | | 
-| Lizard man  |   |100 | | 
-| Gargoyle  |   |100 | | 
+| Kobold  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Kobold.png) |200 | Normal dagger, silver dagger | 
+| Goblin | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Goblin.png)  |300 | Agate, Onyx, Opal, Aquamarine 
+| Gnoll  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Gnoll%20lancer.png) |500 |Arder Oil, Two-Hand Battle Ax |
+| Gnoll archer  | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Gnoll%20archer.png)  |500 | Normal arrow, Silver arrow |  
+| Owl bear  | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Owl%20bear.png)  |500 | Small Silver Sack, Bear Egg Stolen Owl | 
+| Skeleton  | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Skeleton.png)  |600 |--|
+|  Hellhound  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Hellbound.png)  |1200 |Arder Oil furiously, Shield of Fire |
+|Lizard man | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/Lizard%20man.png)  |1200 | Greaves, Orb |  
+
+
 
