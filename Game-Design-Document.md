@@ -12,7 +12,7 @@ step by step. This is not a wishlist! Leave no questions unanswered.
 
 <tr>
 <td>Darkwarrior</td>
-<td><img scr="http://www.arcadequartermaster.com/ddsom/boss_darkwarrior1.png"></td>
+<td><img scr="http://dungeonsdragons.webcindario.com/darkwarrior.gif" alt="Darkwarrior" width="600" height="100"></td>
 <td></td>
 <td></td>
 </tr>
