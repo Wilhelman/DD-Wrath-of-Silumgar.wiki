@@ -9,7 +9,8 @@ This game has multiple endings, forking paths and gives the game much re-playabi
 
 The game has been published by two home releases as part of the compilations: Dungeons & Dragons Collection published for the Sega Saturn in 1999, and Dungeons & Dragons: Chronicles of Mystara made available on the PlayStation Network, Nintendo eShop, Xbox Live Arcade and Steam in 2013.
 
-![D&D_Shadow_over_Mystara_coop](https://r.mprd.se/MAME/select/ddsom.png)![D&D_Shadow_over_Mystara_game](https://upload.wikimedia.org/wikipedia/en/thumb/8/8c/Shadow_over_Mystara_sales_flyer.png/256px-Shadow_over_Mystara_sales_flyer.png)![D&D_Shadow_over_Mystara_gameplay](https://upload.wikimedia.org/wikipedia/en/0/07/Shadow_over_Mystara_screenshot.png)
+![D&D_Shadow_over_Mystara_game](https://upload.wikimedia.org/wikipedia/en/thumb/8/8c/Shadow_over_Mystara_sales_flyer.png/256px-Shadow_over_Mystara_sales_flyer.png)  ![D&D_Shadow_over_Mystara_coop](https://r.mprd.se/MAME/select/ddsom.png)
+![D&D_Shadow_over_Mystara_gameplay](https://upload.wikimedia.org/wikipedia/en/0/07/Shadow_over_Mystara_screenshot.png)
 
 ## Team members
 _García Subirana, Guillermo's responsability and Github account_
