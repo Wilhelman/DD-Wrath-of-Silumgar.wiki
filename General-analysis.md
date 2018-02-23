@@ -14,6 +14,8 @@ After defeating the Arch Lich Deimos at the end of Dungeons and Dragons Tower of
 
 It results that Deimos was controlled by a mysterious sorceress called Synn, who although she is a young lady has incredibly powerful magic abilities.
 
+![](https://vignette.wikia.nocookie.net/villains/images/7/75/Synn.jpg/revision/latest?cb=20130918012123)
+
 At the end it results that Synn was indeed a red-dragon, who wants to use the mystical forces of the land she has conquered to awake a creature even more powerful than herself known as The Fiend.
 
 After defeating Synn every character has its own epilogue. Every character has 4 different epilogues named as first letter of the class and the number it is (ex: the second epilogue of the fighter is F-2).
