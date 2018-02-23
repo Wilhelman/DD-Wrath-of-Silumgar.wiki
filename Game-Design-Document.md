@@ -29,6 +29,12 @@ In each game several choices will be made that will affect both the plot argumen
 
 # DIAGRAMAS TODO JUEGO DIA
 
+## Items
+# Equip
+Each character can change their clothing as they progress through the story. These changes help the stats of the player who dresses them to increase different attributes.
+Most beads can be equipped for all classes, but some as shields or weapons are defined for certain classes.
+![](http://dungeonsdragons.webcindario.com/equipo.png)
+
 ## Treasures
 
 
