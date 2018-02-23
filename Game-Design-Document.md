@@ -29,13 +29,25 @@ In each game several choices will be made that will affect both the plot argumen
 
 # DIAGRAMAS TODO JUEGO DIA
 
-## Items
 # Equip
 Each character can change their clothing as they progress through the story. These changes help the stats of the player who dresses them to increase different attributes.
 Most beads can be equipped for all classes, but some as shields or weapons are defined for certain classes.
 ![](http://dungeonsdragons.webcindario.com/equipo.png)
 
 In the following table you can see different items with the use they give:
+## Head:
+
+## Body:
+
+## Boots:
+| Name  | Image | Characters| Use|
+| :-------------: | :-------------: |:-------------: |:-------------: |
+| Speed Boots  |  ![](http://dungeonsdragons.webcindario.com/bootspeed.gif) |All|  They increase the speed, which allows to have more probability of attacking before |
+
+## Arms:
+| Name  | Image | Characters| Use|
+| :-------------: | :-------------: |:-------------: |:-------------: |
+| Ogro Power Gauntlets |  ![](http://dungeonsdragons.webcindario.com/gauntlets.gif) |All| Increases the damage of your physical attacks | 
 ## Hands:
 | Name  | Image | Characters| Use|
 | :-------------: | :-------------: |:-------------: |:-------------: |
