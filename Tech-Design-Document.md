@@ -1,2 +1,77 @@
-UML, code style, target hardware, performance budgets,
-branching policy, version list, external libraries and build delivery method
+## Introduction
+
+### Purpose  
+
+This Technical Design Document for SUPER AWESOME GAME is set up to illustrates the technical approaches utilized to develop the game. Each aspect of the game is covered in its respective section, and each section is written by the students who are directly involved with the implementation of those elements. As such, each section is also subject to revisions and updates by said students. The document will change over time as the game is developed, an effort will be made to ensure that this document is altered to reflect the changes in the design of the game.
+ 
+### Technical Goals  
+
+SUPER AWESOME GAME is intended to be a project that will be part of the portfolio of each member of the project team. The game will be a challenge to our technical abilities, our artistic abilities, and our ability to effectively manage our tasks over an abbreviated development cycle.
+Aside, we have several goals for this project.
+Create a fun game with a good playable experience from 0, only using the art of D&D: shadows over Mystara.
+Incorporate a challenging but fun Artificial Intelligence system.
+Create a procedural map generator in a general way to be used in other projects.
+
+### Target Platform  
+
+Super Awesome Game will be written to run in PC with Windows, a list of hardware specifications:
+
+ Minimum Requirements:  
+                                                      
+| Windows |                                                                             
+| :--------: |                                                                       
+| Windows 10 |                                                                        
+| Procesor |                                                                          
+| Ram |
+| GPU specification |
+| Mouse and keyboard or xbox controller |
+| Internal Memory |
+
+Recommended Requirements: 
+
+| Windows |                                                                             
+| :--------: |                                                                       
+| Windows 10 |                                                                        
+| Procesor |                                                                          
+| Ram |
+| GPU specification |
+| Mouse and keyboard or xbox controller |
+| Internal Memory |
+
+### Development Environment  
+
+Super Awesome Game will be written and developed on Visual Studio Community 2017, version 15.5.6. (I do not know if to put more).
+
+### External Tools  
+
+To develop Super Awesome Game, a number of external tools will be used. Care has been taken that only tools that are available to us through license or freeware have been used. The external tool  being used are as follows:
+
+	Art editing:  
+
+        Aseprite version 0.9.5
+	
+	File sharing:  
+
+        Github version 1.0.13   
+
+        Documentation:  
+  
+        Google Docs
+        Google Presentations
+        Google Excel
+	
+### Development Team  
+
+SUPER AWESOME GAME is being developed by the Triggered Squid.
+	
+        Team Lead			García Subirana, Guillermo
+        Code			Sánchez-Cortés Puerta, Alfonso
+        Management			Gutiérrez Llenas, Ricardo
+        Design			Tirado Fernández, Victor
+        Art+Audio			Tarrés i Urbieta, Marc
+        UI				Campamar Redol, Alex
+        QA				Mourelo Montero, Manel
+												
+### Development Time 
+
+SUPER AWESOME GAME is scheduled to have a final deliverable build of the game available after 16 weeks of development, with the first playable version available after 5 weeks.
