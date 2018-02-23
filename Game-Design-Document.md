@@ -35,6 +35,27 @@ Each character can change their clothing as they progress through the story. The
 Most beads can be equipped for all classes, but some as shields or weapons are defined for certain classes.
 ![](http://dungeonsdragons.webcindario.com/equipo.png)
 
+In the following table you can see different items with the use they give:
+## Hands:
+| Name  | Image | Characters| Use|
+| :-------------: | :-------------: |:-------------: |:-------------: |
+| Protection Ring  |  ![](http://dungeonsdragons.webcindario.com/ringprotection.gif) |All| Less damage | 
+| Ring of Protection Against Evil  |  ![](http://dungeonsdragons.webcindario.com/ringpfe.gif) |Cleric| All skeletons and zombies will de destroyed and none will flee | 
+| Reject Spells Ring  |  ![](http://dungeonsdragons.webcindario.com/ringfireresistance.gif) |All| It can not be damaged by spells made by enemy bosses | 
+| Fire Resistance Ring   |  ![](http://dungeonsdragons.webcindario.com/ringprotection.gif) |All| Fire can not be damaged or fire attacks made by enemy bosses | 
+| Fire Rod  |  ![](http://dungeonsdragons.webcindario.com/rodfire.gif) |All| Increase the damage caused by your fire attacks. It never breaks |  
+| Ice Rod  |  ![](http://dungeonsdragons.webcindario.com/rodcold.gif) |All| Increase the damage caused by your iceattacks. It never breaks |
+| Lightning Rod   |  ![](http://dungeonsdragons.webcindario.com/rodlightning.gif) |All| Increases the damage caused by your lightning attacks. It never breaks |  
+
+## Accessories:
+| Name  | Image | Characters| Use|
+| :-------------: | :-------------: |:-------------: |:-------------: |
+| Brooch |  ![](http://dungeonsdragons.webcindario.com/brooch.gif) |All| Useless | 
+| Bracelet   |  ![](http://dungeonsdragons.webcindario.com/bracelets.gif) |All| Increases the damage done by your physical attacks | 
+| Greaves  |  ![](http://dungeonsdragons.webcindario.com/anklet.gif) |All|  Increases the damage of your special physical attacks, which are done without having anything equipped in objects and pressing button 4 to use. | 
+| Collar   |  ![](http://dungeonsdragons.webcindario.com/necklace.gif) |All| Reduces the damage you receive from magical attacks a little | 
+| Orb  |  ![](http://dungeonsdragons.webcindario.com/orb.gif) |All|Prevents you from being damaged by the petrification traps and by the magical attacks of petrification of the Scorpion Men. It also prevents the Zombies paralyzing you with their attacks |  
+| Earrings   |  ![](http://dungeonsdragons.webcindario.com/earring.gif) |All| Increase the power of your magic |  
 ## Treasures
 
 
