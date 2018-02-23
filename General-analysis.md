@@ -8,5 +8,13 @@ hardware baseline (cpu, gpu, memory), original resolution, fps, etc.
 Original creators, versions, date of release, hardware, etc.
 ***
 ## Plot and narrative
+After defeating the Arch Lich Deimos at the end of Dungeons and Dragons Tower of Doom our heroes discover that what they where fighting was just a small part of a bigger evil plan.
+
+It results that Deimos was controlled by a mysterious sorceress called Syn, who although she is a young lady has incredibly powerful magic abilities.
+
+At the end it results that Syn was indeed a red-dragon, who wants to use the mystical forces of the land she has conquered to awake a creature even more powerful than herself known as The Fiend.
+
+After defeating Syn every character has its own epilogue. Every character has 4 different epilogues named as first letter of the class and the number it is (ex: the second epilogue of the fighter is F-2).
+
 Add screenshots as reference.
 ***
