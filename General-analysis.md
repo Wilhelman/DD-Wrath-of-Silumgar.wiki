@@ -9,7 +9,9 @@ Original creators, versions, date of release, hardware, etc.
 ***
 ## Plot and narrative
 After defeating the Arch Lich Deimos at the end of Dungeons and Dragons Tower of Doom our heroes discover that what they where fighting was just a small part of a bigger evil plan.
+
 ![](https://www.google.es/search?q=tower+of+doom+deimos&rlz=1C1ASVA_esES748ES748&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjv2OnN07zZAhWExFkKHW7rDUcQ_AUICigB&biw=1920&bih=974#imgrc=yhZZhZ-P0k7fUM:)
+
 It results that Deimos was controlled by a mysterious sorceress called Syn, who although she is a young lady has incredibly powerful magic abilities.
 
 At the end it results that Syn was indeed a red-dragon, who wants to use the mystical forces of the land she has conquered to awake a creature even more powerful than herself known as The Fiend.
