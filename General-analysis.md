@@ -22,5 +22,28 @@ At the end it results that Synn was indeed a red-dragon, who wants to use the my
 
 After defeating Synn every character has its own epilogue. Every character has 4 different epilogues named as first letter of the class and the number it is (ex: the second epilogue of the fighter is F-2).
 
-Add screenshots as reference.
+D-1:
+D-2:
+D-3:
+D-4:
+C-1:
+C-2:
+C-3:
+C-4:
+E-1:
+E-2:
+E-3:
+E-4:
+F-1:
+F-2:
+F-3:
+F-4:
+M-1:
+M-2:
+M-3:
+M-4:
+T-1:
+T-2:
+T-3:
+T-4:
 ***
