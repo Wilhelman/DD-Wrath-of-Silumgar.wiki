@@ -35,10 +35,8 @@ Most beads can be equipped for all classes, but some as shields or weapons are d
 ![](http://dungeonsdragons.webcindario.com/equipo.png)
 
 In the following table you can see different items with the use they give:
-## Head:
-
-## Body:
-
+## Head & Body:
+Each player has a predefined object that can be equipped both in the head and in the body. This can not be changed at any time.
 ## Boots:
 | Name  | Image | Characters| Use|
 | :-------------: | :-------------: |:-------------: |:-------------: |
