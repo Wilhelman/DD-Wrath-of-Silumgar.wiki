@@ -10,7 +10,7 @@ Original creators, versions, date of release, hardware, etc.
 ## Plot and narrative
 After defeating the Arch Lich Deimos at the end of Dungeons and Dragons Tower of Doom our heroes discover that what they where fighting was just a small part of a bigger evil plan.
 
-![](https://www.youtube.com/watch?v=mQlp65oFP9A)
+
 
 It results that Deimos was controlled by a mysterious sorceress called Syn, who although she is a young lady has incredibly powerful magic abilities.
 
