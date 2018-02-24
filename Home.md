@@ -1,4 +1,4 @@
-TODO: Add our triggered squid logo here
+![triggered_squid_logo](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Team_logos/triggered%20squid%20logo%20black.png?raw=true)
 
 ## Dungeons & Dragons: Shadow over Mystara
 ![D&D_Shadow_over_Mystara_logo](http://dungeonsdragons.webcindario.com/ddsom.jpg)
