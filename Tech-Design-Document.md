@@ -104,3 +104,6 @@ Super Awesome Game is gone to be written in C++. We will not restrict the use of
 Function headers will be used to precede the definition of all functions in the .cpp files. Header files can have brief function descriptions listed next to the function declarations, but the full explanation of a function should appear once in the function header. This helps make updating the comments with updates to the code itself, an easier task.
 
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/functionsDefine.jpg)
+
+### Data Layout
+We seek to save the game data and the configuration set by the player, for this we use xml 
