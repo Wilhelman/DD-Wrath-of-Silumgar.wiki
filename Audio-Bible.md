@@ -1,3 +1,27 @@
 
+# General Music Description
+
 The music used for this game, composed by Koda Masato, is very influenced by the arcade style. Even though it was firstly for an arcade, it had a great diversity and vast range. Its clear to the player that the music has a fantasy and adventure tone to it, always following the Dungeons and Dragons style.
+
 The composer makes use of the strong and dominant percussion when needed like in battle themes, while using the very disctinct wind instruments that lead the melody during the game. He also uses resources like using harps or lutes, mostly on tranquil and calm scenes giving the player a medieval feel. There is in some cases an abuse of the repetition of beats which may cause some disgust to the player.
+
+
+# Use of the Music
+
+All the audios can be found [here](https://github.com/Wilhelman/DD-Shadow-over-Mystara).
+
+The game will start with the _Welcome to The D & D world_ followed by _Fanfare_ during the main menu. If we go to About or Options, _That Which Sleeps in The Rotting Sea_ will start playing. Otherwhise, if we start a game or continue one, we will hear _Dungeons & Dragons_. Once a new game is begun, we will go into a cinematic that will play _Prologue_. Afterwards, the player will enter in the character selector, where _Moment to Decide_ will play.
+
+Now we enter on the Gameplay. Unlike before, now we won't have a fixated music. What this means is that the music will vary depending on the moment of the run we are, the place on the map we are currently located (a cave, forest, lake...), the enemy type (usual enemies won't play the same music as elites or bosses) and more.
+
+For the map we will have songs like: _The Journey, War Cry, Mission, Head Down Vesuvia River, Spirit Theme, In Imminent Danger, To the Dark King's Throne of Darkness_ or _Forest of Bewitchment_.
+
+While in a fight we will have songs like: _Battle at Trintan Village, Ambush, Heavy Battle Tank Juggernaut, Shadow Elf in The Harsh Fight, Eyes Glinting in Darkness, Harsh Prison_ or _War of Spiral_.
+
+In the random events in between maps we will have songs like: _Silence, People of Foreign Lands, Bridge of Trees, Lost Forest, Mysterios Stone_ or _Lost World_.
+
+When beating bosses we will have some relaxing victorious music like _Relief_ or _Sounds of Healing_ that make good for a background while the plot of the game develops via dialogues or cinematic.
+
+Finally, for the win condition we will hear _Epilogue_. On the other hand, when defeated _Our Divine Protection First Child Amidst Death_ will play.
+
+All the loops inside the gameplay will be done be adding parts of the songs that keep repeating before reaching the end. For the transitions 
