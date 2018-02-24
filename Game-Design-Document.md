@@ -33,15 +33,39 @@ In each game several choices will be made that will affect both the plot argumen
 
 ## Fighter
 
-| Best Weapon  | HP | Mana | Spells |
-| :-------------: | :-------------:| :-------------: |:-------------:|
+![](http://www.arcadequartermaster.com/ddsom/piccrassus.png)
 
+| Best Weapons  | HP | Attacks |
+| :-------------: |  :-------------: |:-------------:|
+|Sword, Shield, Two Handed Sword| 250 | Slash, Taunt, Guard, Heavy Attack, Kick, Ground Attack, Sword Spin, Charge, Three-Way Cut|
+
+### Attacks details
+
+-Slash: Basic starter physical attack that deals 20 damage.
+
+-Taunt: Taunts target enemy, making him focus the next 2 attacks on you.
+
+-Guard: Reduces damage taken by 50% from attacks on the next turn and protects party member if selected. Increases effectiveness with shield equiped.
+
+-Heavy Attack: Slow attack that takes 2 turns and deals 60 damage to an enemy.
+
+-Kick: Quick kick that deals 15 damage and has a 50% chance of making the targeted enemy lose his next turn.
+
+-Ground Attack: Takes advantage of enemy weaknesses and deals damage based on the current enemy debuffs or crowd controls.
+
+-Sword Spin: Area attack that deals 40 damage to all enemies and has a 10% chance of confusing you, making your next round attack random.
+
+-Charge: The fighter charges through an enemy dealing 50 damage and taunting him for this turn.
+
+-Three-Way Cut: Makes three fast slashes that deal 20 damage each and have a 20% chance to be critical (x2 damage). 
 
 ## Cleric
 
-| Best Weapon  | HP | Mana | Spells |
+![](http://www.arcadequartermaster.com/ddsom/picgreldon.png)
+
+| Best Weapons  | HP | Mana | Spells |
 | :-------------: | :-------------:| :-------------: |:-------------:|
-| Mace | 200 | 200 | Bless, Hold Person, Continual Light, Striking, Cure Serious Wounds, Stick to Snakes, Cure Critical Wounds, Insect Plague, Holy Word, Earthquake|
+| Mace, Shield | 200 | 200 | Bless, Hold Person, Continual Light, Striking, Cure Serious Wounds, Stick to Snakes, Cure Critical Wounds, Insect Plague, Holy Word, Earthquake|
 
 ### Spells details
 
@@ -65,7 +89,7 @@ In each game several choices will be made that will affect both the plot argumen
 
 - Earthquake(68 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812326976/947428B710388AF04EFD41D60A8C1CDBA866BE83/): Sends an energy ball to the ground and knocks down while damaging every standing enemy for 50 damage, including bosses. 
 
-spells info: https://steamcommunity.com/sharedfiles/filedetails/?l=spanish&id=154984901
+
 
 # Equip
 Each character can change their clothing as they progress through the story. These changes help the stats of the player who dresses them to increase different attributes.
@@ -144,4 +168,6 @@ _\*SP or Silver Coins = 1 game currency, GP or Gold Coins = 5 SP_
 | Lich 2nd Phase | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/Enemies/dd_balckdragon01.gif) | none | none | SP x5, GP x3, Pouch(100 GP), Pouch(10 SP), Pouch(10GP) x3 | Body Charge 30, Claw 26, Tail Smash 26, Dragon Breath 34
 
 
+_All values are base and will be adjusted depending on the run difficulty and the moment of the game, (enemies at 1st map will not be the same as enemies later), and are subject to change in future testing._
 
+spells info: https://steamcommunity.com/sharedfiles/filedetails/?l=spanish&id=154984901
