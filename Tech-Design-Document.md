@@ -148,10 +148,6 @@ To make sure that our game goes to 60 FPS we will use [Brofiler](http://www.brof
 
 *Need talk
 
-### Game Class  
-
-*Need talk
-
 ## Main Loop  
 
 ### Game States
