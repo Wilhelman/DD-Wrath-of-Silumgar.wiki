@@ -46,6 +46,11 @@ In each game several choices will be made that will affect both the plot argumen
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/GDD_diagrams/gameplay_life_cicle.png?raw=true)
 
 # Narrative structure
+It has been 5 months since our group of adventurers defeated the evil Deimos to end his reign of terror. During this time there has been peace throughout the kingdom.
+This peace would soon end when a great army approached the city of Allard to burn with everything that was in it. A great cloud of smoke would rise over the city, drawing the attention of the adventurers who would end up meeting again at this point.
+Once they all met, they started looking for some survivor. Without success, the maximum they found was a pair of goblins from which they were able to obtain some information about their cousin and his leader, Lich. Determined to take revenge, our heroes would meet again to embark on a new adventure.
+The goblins had told them that this army would not stop until the whole kingdom was burned, that their next destination was another city. That said, the heroes decided to follow the trail of footprints that had left their path.
+Going through several places (to choose by the player) ended up finding the dark warrior, head of the attack on Allard. This warrior had been locked in the deepest caves by a great magician a long time ago. Thanks to Lich's help, he managed to get out, promising to destroy the kingdom where the wizard who had imprisoned him had lived. Seeing that he had so much ambition, Lich proposed him to become commander of his troops so that he could achieve his goal.
 
 # Characters
 
