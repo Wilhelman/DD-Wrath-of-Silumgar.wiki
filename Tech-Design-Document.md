@@ -75,3 +75,28 @@ SUPER AWESOME GAME is being developed by the Triggered Squid.
 ### Development Time 
 
 SUPER AWESOME GAME is scheduled to have a final deliverable build of the game available after 16 weeks of development, with the first playable version available after 5 weeks.
+
+### Branches Policy
+
+Branches Policy
+We have planned to work in the same branch, since the tasks will be divided so that they do not interfere with another programmer
+
+## Technical Overview
+
+### Coding Guidelines
+
+Super Awesome Game is gone to be written in C++. We will not restrict the use of any feature of the c ++ standards.
+
+### Naming Conventions
+
+*We will define the variables with more than one word with: position_player.  
+
+*We don’t use vertical alignment.  
+
+*We use in conditionals or bucles brackets.  
+
+*We use conditional or loops that open at the end of the statement and close in a line below the assignment.  
+
+*We will define the function whit UpperCamelCase.   
+
+
