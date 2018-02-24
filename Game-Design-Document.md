@@ -29,6 +29,44 @@ In each game several choices will be made that will affect both the plot argumen
 
 # DIAGRAMAS TODO JUEGO DIA
 
+# Characters
+
+## Fighter
+
+| Best Weapon  | HP | Mana | Spells |
+| :-------------: | :-------------:| :-------------: |:-------------:|
+
+
+## Cleric
+
+| Best Weapon  | HP | Mana | Spells |
+| :-------------: | :-------------:| :-------------: |:-------------:|
+| Mace | 200 | 200 | Bless, Hold Person, Continual Light, Striking, Cure Serious Wounds, Stick to Snakes, Cure Critical Wounds, Insect Plague, Holy Word, Earthquake|
+
+### Spells details
+
+- Bless(20 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812140741/621E1C8B18967DD6DB7C4CD5C6EC78C0D899AA34/): Grants the whole party a damage increase of about 1/4th with their physical attacks, stacks with Striking. Longer duration as he gains levels.
+
+- Hold Person(16 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812330736/6439783666F595D1E216B2FFFD156D10DD5263C8/): Paralyzes 2 humanoids at random for a short period or until they get hit. Misses on bosses.
+
+- Striking(23 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812163102/5BD3C3DF1D5B71AE413D625209E1C59F05F4F827/): Gives the cleric a damage increase of about 1/4th with their physical attacks and spells, can cast on others and stacks with bless. Lasts Longer as the Cleric gains levels.
+
+- Continual Light(15 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812199211/A1483A6D563CEBCB8940637F2E5EB8FEE57A86D8/): Stuns monsters that are facing the Cleric.
+
+- Cure Serious Wounds(20 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812239406/8C655DAEE34EF1293CBEBF77A545ECEA83DFBD86/): The medicine man's main tool. Restores 25 lost hitpoints, stand infront of a party member to heal them. Better healing as he gains levels.
+
+- Sticks to Snakes(43 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812323652/DFD967548FA8BD525D1E98A71E249E3DD5A3BE4B/): Grabs some sticks and throws them, turning them into snakes that bite the enemy for 40 damage and roots him for the next turn (can't move, only attack from distance).
+
+- Cure Critical Wounds(45 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812144265/EC1DD3111FD91FCA284F0FA9ECCAB6D720DD13E4/):  Heals 20 to all the party. Will heal more hitpoints with higher levels. 
+
+- Insect Plague(40 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812337096/FE0C51A33823A915CF1B21BDA18F58B53DECFBC4/): Summons a horde of flying beetles that damage the enemies for 10 every turn for 4 turns. Higher damage and duration as he gains levels.
+
+- Holy Word(42 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812255446/9AE462207A33C637AA6E421FC832960FDB6CEF57/): Casts beams of light from the sky to reduce enemies 2 next atacks damage by 1/3rd. Misses Bosses. 
+
+- Earthquake(68 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812326976/947428B710388AF04EFD41D60A8C1CDBA866BE83/): Sends an energy ball to the ground and knocks down while damaging every standing enemy for 50 damage, including bosses. 
+
+spells info: https://steamcommunity.com/sharedfiles/filedetails/?l=spanish&id=154984901
+
 # Equip
 Each character can change their clothing as they progress through the story. These changes help the stats of the player who dresses them to increase different attributes.
 Most beads can be equipped for all classes, but some as shields or weapons are defined for certain classes.
