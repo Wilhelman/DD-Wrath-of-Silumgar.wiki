@@ -107,15 +107,15 @@ In each game several choices will be made that will affect both the plot argumen
 
 | Best Weapons  | HP |  Spells |
 | :-------------: | :-------------:| :-------------: |
-| Hand Axe, Shield, Two-Handed Ax | 300 |  |
+| Hand Axe, Shield, Two-Handed Ax | 300 | Consecration, Protection hand, Blessing of heores, Hand of justice, Sacred cholera, Heroic coup  |
 
 ### Attacks details
 - Consecration: 30 damage is caused in area
-- Protection hand: Causes the attacking target
+- Protection hand: Provokes the attacking target
 - Blessing of heores: Increases both physical and magic damage to all teammates during two turns
 - Hand of justice: Stuns the target to two times for two turns
 - Sacred cholera: Power in 20 points the next attack made by the dwarf
-- Heroic coup: Power in 50 points the next attack made by the dwarf
+- Heroic coup: Power in 40 points the next attack made by the dwarf and provokes the enemy and his adyecentes
 
 ## Elf
 ![](http://www.arcadequartermaster.com/ddsom/piclucia.png)
