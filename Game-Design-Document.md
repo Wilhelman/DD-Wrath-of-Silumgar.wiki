@@ -102,7 +102,10 @@ In each game several choices will be made that will affect both the plot argumen
 
 - Earthquake(68 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812326976/947428B710388AF04EFD41D60A8C1CDBA866BE83/): Sends an energy ball to the ground and knocks down while damaging every standing enemy for 50 damage, including bosses. 
 
-
+## Dwarf
+![](http://www.arcadequartermaster.com/ddsom/picdimsdale.png)
+## Elf
+![](http://www.arcadequartermaster.com/ddsom/piclucia.png)
 
 # Equip
 Each character can change their clothing as they progress through the story. These changes help the stats of the player who dresses them to increase different attributes.
