@@ -31,3 +31,5 @@ All the loops inside the gameplay will be done be adding parts of the songs that
 # Use of Sound Effects
 
 TODO
+
+music from: http://fantasyanime.com/valhalla/ddarcade_music.htm
