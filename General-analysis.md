@@ -35,7 +35,7 @@ Communication Board: 8 KB SRAM
   
 Maximum ROM capacity: 322 Mbit (40.25 MB)  
   
-_Sega Saturn_  
+*Sega Saturn*  
   
 CPU:  
 2x Hitachi SH-2  
