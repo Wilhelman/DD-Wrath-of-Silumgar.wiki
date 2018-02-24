@@ -27,7 +27,13 @@ Battles consist of turns where the player can command their characters to perfor
 
 In each game several choices will be made that will affect both the plot argument and the final phase of each player.
 
-# DIAGRAMAS TODO JUEGO DIA
+# Game cycle life diagram
+
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/GDD_diagrams/game_life_cicle.png?raw=true)
+
+# Gameplay diagram
+
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/GDD_diagrams/gameplay_life_cicle.png?raw=true)
 
 # Characters
 
