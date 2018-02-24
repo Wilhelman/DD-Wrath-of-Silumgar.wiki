@@ -133,31 +133,31 @@ To make sure that our game goes to 60 FPS we will use [Brofiler](http://www.brof
 
 ## Game Mechanics
 
-### Player Class  
+## Player Class  
 
-### Level Class  
+## Level Class  
 
-### Game Class  
+## Game Class  
 
-### Main Loop  
+## Main Loop  
 
-### Game States
+## Game States
 
-### State Hierarchy  
+## State Hierarchy  
 
-### State Functionality  
+## State Functionality  
 
-### In Game Loop  
+## In Game Loop  
 
-### Player Actions
+## Player Actions
 
-### File Formats  
+## File Formats  
 
-### Builds Creation  
+## Builds Creation  
 
-## Version List
+### Version List
 
-### Tools Instructions 
+## Tools Instructions 
 
 
 
