@@ -6,7 +6,7 @@ step by step. This is not a wishlist! Leave no questions unanswered.
 
 - **Immersive narrative**
 
-Story plot around all the possible paths that can be chosen that will maintain the attention of the user and encourage him to replay it in order to dislodge the rest of the paths.
+Story plot around all the possible paths that can be chosen wich will maintain the attention of the user and encourage him to replay it in order to dislodge the rest of the paths.
 
 - **High cooperative strategy**
 
@@ -17,15 +17,15 @@ The possibilities are almost unlimited.
 
 - **Authentic rol game**
 
-All the characters have attributes that greatly influence the way they play and that you can build in each game
+All the characters have attributes that greatly influence the way they play and that you can build in each game in different way. Not only with skills, you will have to choose and acquire a lot of randomized items in order to increase the power of your character.
 
 - **Turn based combats**
 
-Battles consist of turns where the player can command their characters to perform various actions in order to defeat the oponents.
+Battles consist of turns where the player can command their characters to perform various actions in order to defeat the oponents. In this combats, you will have to anticipate the movements of the enemies and draw up a strategy to face all the challenges.
 
-- **Every run is diferent**
+- **Items & Randomness**
 
-In each game several choices will be made that will affect both the plot argument and the final phase of each player.
+In each game several choices will be made that will affect both the plot argument and the final phase of each player. You will have to decide they path you will take in the story, build your own character and acquire the most powerful items in order to beat the game.
 
 ## Game life cycle diagram
 
