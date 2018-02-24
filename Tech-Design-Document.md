@@ -105,5 +105,60 @@ Function headers will be used to precede the definition of all functions in the 
 
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/functionsDefine.jpg)
 
-### Data Layout
-We seek to save the game data and the configuration set by the player, for this we use xml 
+### Data Layout  
+
+We seek to save the game data and the configuration set by the player, for this we use xml.  
+We store in configuration:  
+*Framerate  
+*Vsync value  
+*Resolution  
+*Fullscreen  
+*Borderless  
+*Fullscreen  
+*File system path  
+*Volume audio  
+*Gui Folder  
+
+### Libraries  
+ 
+Super Awesome game use SDL and STL  
+
+###  Performance Budgets 
+
+We look for our game to run at 60 FPS, but the time for each part not are established.  
+
+###  Analysis Platform  
+
+To make sure that our game goes to 60 FPS we will use [Brofiler](http://www.brofiler.com/)  
+
+## Game Mechanics
+
+### Player Class  
+
+### Level Class  
+
+### Game Class  
+
+### Main Loop  
+
+### Game States
+
+### State Hierarchy  
+
+### State Functionality  
+
+### In Game Loop  
+
+### Player Actions
+
+### File Formats  
+
+### Builds Creation  
+
+## Version List
+
+### Tools Instructions 
+
+
+
+
