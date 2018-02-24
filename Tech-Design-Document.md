@@ -152,13 +152,19 @@ To make sure that our game goes to 60 FPS we will use [Brofiler](http://www.brof
 
 ### Game States
 
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/GDD_diagrams/game_life_cicle.png?raw=true)
+
 ### State Hierarchy  
 
 ### State Functionality  
 
 ### In Game Loop  
 
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/GDD_diagrams/gameplay_life_cicle.png?raw=true)
+
 ## Player Actions
+
+
 
 ## File Formats  
 
