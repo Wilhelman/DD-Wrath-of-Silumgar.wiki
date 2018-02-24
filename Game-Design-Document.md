@@ -1,3 +1,14 @@
+## **Index**
+
+* [Game Pillars](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#game-pillars)
+    * [Game life cycle diagram](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#game-life-cycle-diagram)
+    * [Gameplay cycle diagram](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#gameplay-diagram)
+* [Characters](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#characters)
+    * [Fighter](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#fighter)
+    * [Cleric](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#cleric)
+* [Items](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#equip)
+* [Enemy list](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#enemy-list)
+
 # Game Pillars
 
 - **Immersive narrative**
