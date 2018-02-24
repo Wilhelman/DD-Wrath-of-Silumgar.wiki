@@ -8,7 +8,7 @@ The composer makes use of the strong and dominant percussion when needed like in
 
 # Use of the Music
 
-All the audios can be found [here](https://github.com/Wilhelman/DD-Shadow-over-Mystara).
+All the audios can be found [here](https://github.com/Wilhelman/DD-Shadow-over-Mystara/tree/master/docs/wiki_sources/Audio%20bible).
 
 The game will start with the _Welcome to The D & D world_ followed by _Fanfare_ during the main menu. If we go to About or Options, _That Which Sleeps in The Rotting Sea_ will start playing. Otherwhise, if we start a game or continue one, we will hear _Dungeons & Dragons_. Once a new game is begun, we will go into a cinematic that will play _Prologue_. Afterwards, the player will enter in the character selector, where _Moment to Decide_ will play.
 
