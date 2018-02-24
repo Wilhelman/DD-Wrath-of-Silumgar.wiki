@@ -27,7 +27,7 @@ Battles consist of turns where the player can command their characters to perfor
 
 In each game several choices will be made that will affect both the plot argument and the final phase of each player.
 
-## Game cycle life diagram
+## Game life cycle diagram
 
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/GDD_diagrams/game_life_cicle.png?raw=true)
 
