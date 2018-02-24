@@ -105,9 +105,9 @@ In each game several choices will be made that will affect both the plot argumen
 ## Dwarf
 ![](http://www.arcadequartermaster.com/ddsom/picdimsdale.png)
 
-| Best Weapons  | HP | Mana | Spells |
-| :-------------: | :-------------:| :-------------: |:-------------:|
-| Ax, Shield, Two-Handed Ax | 300 | 100 | |
+| Best Weapons  | HP |  Spells |
+| :-------------: | :-------------:| :-------------: |
+| Ax, Shield, Two-Handed Ax | 300 |  |
 
 ### Attacks details
 
@@ -119,14 +119,14 @@ In each game several choices will be made that will affect both the plot argumen
 | Sword | 150| 250 |Magic Missile, Invisibility, Fireball, Lightning Bolt, Haste, Ice Storm, Polymorph Other, Conjure Elemental|
 
 ### Spells details
-- Magic Missile(25 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812342283/B2C7B162D84DCD910DF7F0FC3F99B3BE8DC1E7A1/): Create missiles which go towards the selected target
-- Invisibility(15 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812334243/028A947AF22A600A3374465F1E11D2112F98B730/): Less chance of being hit
-- Fireball(35 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812282671/B56F87ECCDED736CB4B4263507075F2BAC775E34/): Create a large fireball that hits more than one enemy
-- Lightning Bolt(55 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812350158/C718959AF4DF9FA1FEE67E379965EC92E883A8C7/): Create a storm that hits all the enemies on the screen
-- Haste(70 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812339645/FE6256AB16A9F9EC28D7FBD5B6795F9B7572CFE9/): Increase the attack speed of the whole group
-- Ice Storm(40 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812222122/4070331EA46E0CD3758A512520892555C6B979CA/): Freeze the target to which the spell is applied
-- Polymorhp Other(25 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812311889/F79E3C459C93FF1D2B6B686FB50509EC9EEE1ABE/): Transforms the enemy into a helpless animal
-- Conjure Elemental(60 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672815717190/3B80742CAA67519B98FD711D4FEE2D14ECD3EF39/): Summons a wind elemental which hits the enemies
+- Magic Missile(25 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812342283/B2C7B162D84DCD910DF7F0FC3F99B3BE8DC1E7A1/): Create missiles which go towards the selected target (15 hp for missile)
+- Invisibility(15 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812334243/028A947AF22A600A3374465F1E11D2112F98B730/): Less chance of being hit (25% more chance to dodge)
+- Fireball(35 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812282671/B56F87ECCDED736CB4B4263507075F2BAC775E34/): Create a large fireball that hits more than one enemy ( 35 hp for enemy)
+- Lightning Bolt(55 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812350158/C718959AF4DF9FA1FEE67E379965EC92E883A8C7/): Create a storm that hits all the enemies on the screen ()
+- Haste(70 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812339645/FE6256AB16A9F9EC28D7FBD5B6795F9B7572CFE9/): Increase the attack speed of the whole group (+ 30% velocity attack)
+- Ice Storm(40 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812222122/4070331EA46E0CD3758A512520892555C6B979CA/): Freeze the target to which the spell is applied ( 2 rounds frozen + 25 damage)
+- Polymorhp Other(25 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812311889/F79E3C459C93FF1D2B6B686FB50509EC9EEE1ABE/): Transforms the enemy into a helpless animal (3 rounds transformed)
+- Conjure Elemental(60 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672815717190/3B80742CAA67519B98FD711D4FEE2D14ECD3EF39/): Summons a wind elemental which hits the enemies (40 damage physical for 3 rounds)
 
 # Equip
 Each character can change their clothing as they progress through the story. These changes help the stats of the player who dresses them to increase different attributes.
