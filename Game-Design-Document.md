@@ -54,23 +54,23 @@ In each game several choices will be made that will affect both the plot argumen
 
 ### Attacks details
 
--Slash: Basic starter physical attack that deals 20 damage.
+- Slash: Basic starter physical attack that deals 20 damage.
 
--Taunt: Taunts target enemy, making him focus the next 2 attacks on you.
+- Taunt: Taunts target enemy, making him focus the next 2 attacks on you.
 
--Guard: Reduces damage taken by 50% from attacks on the next turn and protects party member if selected. Increases effectiveness with shield equiped.
+- Guard: Reduces damage taken by 50% from attacks on the next turn and protects party member if selected. Increases effectiveness with shield equiped.
 
--Heavy Attack: Slow attack that takes 2 turns and deals 60 damage to an enemy.
+- Heavy Attack: Slow attack that takes 2 turns and deals 60 damage to an enemy.
 
--Kick: Quick kick that deals 15 damage and has a 50% chance of making the targeted enemy lose his next turn.
+- Kick: Quick kick that deals 15 damage and has a 50% chance of making the targeted enemy lose his next turn.
 
--Ground Attack: Takes advantage of enemy weaknesses and deals damage based on the current enemy debuffs or crowd controls.
+- Ground Attack: Takes advantage of enemy weaknesses and deals damage based on the current enemy debuffs or crowd controls.
 
--Sword Spin: Area attack that deals 40 damage to all enemies and has a 10% chance of confusing you, making your next round attack random.
+- Sword Spin: Area attack that deals 40 damage to all enemies and has a 10% chance of confusing you, making your next round attack random.
 
--Charge: The fighter charges through an enemy dealing 50 damage and taunting him for this turn.
+- Charge: The fighter charges through an enemy dealing 50 damage and taunting him for this turn.
 
--Three-Way Cut: Makes three fast slashes that deal 20 damage each and have a 20% chance to be critical (x2 damage). 
+- Three-Way Cut: Makes three fast slashes that deal 20 damage each and have a 20% chance to be critical (x2 damage). 
 
 ## Cleric
 
@@ -104,8 +104,29 @@ In each game several choices will be made that will affect both the plot argumen
 
 ## Dwarf
 ![](http://www.arcadequartermaster.com/ddsom/picdimsdale.png)
+
+| Best Weapons  | HP | Mana | Spells |
+| :-------------: | :-------------:| :-------------: |:-------------:|
+| Ax, Shield, Two-Handed Ax | 300 | 100 | |
+
+### Attacks details
+
 ## Elf
 ![](http://www.arcadequartermaster.com/ddsom/piclucia.png)
+
+| Best Weapons  | HP | Mana | Spells |
+| :-------------: | :-------------:| :-------------: |:-------------:|
+| Sword | 150| 250 |Magic Missile, Invisibility, Fireball, Lightning Bolt, Haste, Ice Storm, Polymorph Other, Conjure Elemental|
+
+### Spells details
+- Magic Missile(25 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812342283/B2C7B162D84DCD910DF7F0FC3F99B3BE8DC1E7A1/): Create missiles which go towards the selected target
+- Invisibility(15 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812334243/028A947AF22A600A3374465F1E11D2112F98B730/): Less chance of being hit
+- Fireball(35 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812282671/B56F87ECCDED736CB4B4263507075F2BAC775E34/): Create a large fireball that hits more than one enemy
+- Lightning Bolt(55 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812350158/C718959AF4DF9FA1FEE67E379965EC92E883A8C7/): Create a storm that hits all the enemies on the screen
+- Haste(70 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812339645/FE6256AB16A9F9EC28D7FBD5B6795F9B7572CFE9/): Increase the attack speed of the whole group
+- Ice Storm(40 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812222122/4070331EA46E0CD3758A512520892555C6B979CA/): Freeze the target to which the spell is applied
+- Polymorhp Other(25 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812311889/F79E3C459C93FF1D2B6B686FB50509EC9EEE1ABE/): Transforms the enemy into a helpless animal
+- Conjure Elemental(60 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672815717190/3B80742CAA67519B98FD711D4FEE2D14ECD3EF39/): Summons a wind elemental which hits the enemies
 
 # Equip
 Each character can change their clothing as they progress through the story. These changes help the stats of the player who dresses them to increase different attributes.
