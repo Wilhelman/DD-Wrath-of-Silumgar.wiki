@@ -8,64 +8,64 @@ Dungeons & Dragons: Shadow Over Mystara was released for 2 platforms, arcade mac
 **_CP System II_**  
   
 CPU:  
-Primary: Capcom DL-1525 (encrypted 68000) running at 11.3 MHz  
-Sound: Kabuki DL-030P or standard Z80 running at 8 MHz  
+- Primary: Capcom DL-1525 (encrypted 68000) running at 11.3 MHz  
+- Sound: Kabuki DL-030P or standard Z80 running at 8 MHz  
   
 Capcom custom chipset:  
-GPU: CPS-A & CPS-B Graphics Processors running at 16 MHz  
-Sound chip: DL-1425 Q1 QSound DSP16A Processor running at 4 MHz  
-DRAM Refresh Controller: DL-2227  
-I/O Controller: DL-1123  
+- GPU: CPS-A & CPS-B Graphics Processors running at 16 MHz  
+- Sound chip: DL-1425 Q1 QSound DSP16A Processor running at 4 MHz  
+- DRAM Refresh Controller: DL-2227  
+- I/O Controller: DL-1123  
   
 Display:  
-Active resolution: 384×224 pixels  
-Overscan resolution: 512×262 (262 scanlines)  
-Sprites: 900 on screen  
+- Active resolution: 384×224 pixels  
+- Overscan resolution: 512×262 (262 scanlines)  
+- Sprites: 900 on screen  
   
 Colors:  
-Depth: 32-bit (RGBA)  
-Palette: 16,777,216 colors (24-bit)  
-Alpha transparency: 256 levels (8-bit)  
-Colors on screen: 4096 (12-bit)  
-Colors per tile: 16 (4-bit)  
+- Depth: 32-bit (RGBA)  
+- Palette: 16,777,216 colors (24-bit)  
+- Alpha transparency: 256 levels (8-bit)  
+- Colors on screen: 4096 (12-bit)  
+- Colors per tile: 16 (4-bit)  
   
 RAM:  
-1328 KB (1 MB FPM DRAM, 304 KB SRAM)  
-A-Board: 1 MB FPM DRAM, 280 KB SRAM (256 KB video, 16 KB I/O, 8 KB sound)  
-B-Board: 16 KB SRAM (2× 8 KB)  
-Communication Board: 8 KB SRAM  
+- 1328 KB (1 MB FPM DRAM, 304 KB SRAM)  
+- A-Board: 1 MB FPM DRAM, 280 KB SRAM (256 KB video, 16 KB I/O, 8 KB sound)  
+- B-Board: 16 KB SRAM (2× 8 KB)  
+- Communication Board: 8 KB SRAM  
   
 Maximum ROM capacity: 322 Mbit (40.25 MB)  
   
 **_Sega Saturn_**  
   
 CPU:  
-2x Hitachi SH-2  
-Cpu Clock:  28.6 MHz  
-56 million instructions per second (MIPS)  
+- 2x Hitachi SH-2  
+- Cpu Clock:  28.6 MHz  
+- 56 million instructions per second (MIPS)  
   
 DISPLAY:  
-Video output, provided by a stereo AV cable, displays at resolutions from 320×224 to 704×224 pixels, and is capable of displaying up to 16.77 million colors simultaneously  
-  
-Sound Controller: Motorolla 68EC000 running at 11.3 MHz  
-  
-Custom sound processor with an integrated Yamaha FH1 DSP running at 22.6 MHz, capable of up to 32 sound channels with both FM synthesis and 16-bit PCM sampling at a maximum rate of 44.1 kHz  
-  
-Two video display processors, the VDP1 (which handles sprites, textures and polygons) and the VDP2 (which handles backgrounds)  
+- Video output, provided by a stereo AV cable, displays at resolutions from 320×224 to 704×224 pixels, and is capable of 
+  displaying up to 16.77 million colors simultaneously  
+- Sound Controller: Motorolla 68EC000 running at 11.3 MHz  
+- Custom sound processor with an integrated Yamaha FH1 DSP running at 22.6 MHz, capable of up to 32 sound channels with 
+  both FM synthesis and 16-bit PCM sampling at a maximum rate of 44.1 kHz  
+- Two video display processors, the VDP1 (which handles sprites, textures and polygons) and the VDP2 (which handles 
+  backgrounds)  
   
 Double-speed CD-ROM drive is controlled by a dedicated Hitachi SH-1 processor to reduce load times  
   
-The Saturn's System Control Unit (SCU), which controls all buses and functions as a co-processor of the main SH-2 CPU, has an internal DSP running at 14.3 MHz  
+The Saturn's System Control Unit, has an internal DSP running at 14.3 MHz  
   
 Cartridge slot for memory expansion  
   
 RAM:  
-16 Mbit of work random-access memory (RAM)  
-12 Mbit of video RAM  
-4 Mbit of RAM for sound functions  
-4 Mbit of CD buffer RAM  
-256 Kbit (32 KB) of battery backup RAM  
-
+- 16 Mbit of work random-access memory (RAM)  
+- 12 Mbit of video RAM  
+- 4 Mbit of RAM for sound functions  
+- 4 Mbit of CD buffer RAM  
+- 256 Kbit (32 KB) of battery backup RAM  
+  
 ***
 ## History of the game
 Original creators, versions, date of release, hardware, etc.
