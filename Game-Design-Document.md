@@ -137,34 +137,34 @@ In the following table you can see different items with the use they give:
 ## Head & Body:
 Each player has a predefined object that can be equipped both in the head and in the body. This can not be changed at any time.
 ## Boots:
-| Name  | Image | Characters| Use|
-| :-------------: | :-------------: |:-------------: |:-------------: |
-| Speed Boots  |  ![](http://dungeonsdragons.webcindario.com/bootspeed.gif) |All|  They increase the speed, which allows to have more probability of attacking before |
+| Name  | Image | Characters| Use| Stats |
+| :-------------: | :-------------: |:-------------: |:-------------: |:-------------: |
+| Speed Boots  |  ![](http://dungeonsdragons.webcindario.com/bootspeed.gif) |All|  They increase the speed, which allows to have more probability of attacking before  |+10 Attack speed |
 
 ## Arms:
-| Name  | Image | Characters| Use|
-| :-------------: | :-------------: |:-------------: |:-------------: |
-| Ogro Power Gauntlets |  ![](http://dungeonsdragons.webcindario.com/gauntlets.gif) |All| Increases the damage of your physical attacks | 
+| Name  | Image | Characters| Use| Stats |
+| :-------------: | :-------------: |:-------------: |:-------------: |:-------------: |
+| Ogro Power Gauntlets |  ![](http://dungeonsdragons.webcindario.com/gauntlets.gif) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
 ## Hands:
-| Name  | Image | Characters| Use|
-| :-------------: | :-------------: |:-------------: |:-------------: |
-| Protection Ring  |  ![](http://dungeonsdragons.webcindario.com/ringprotection.gif) |All| Less damage | 
-| Ring of Protection Against Evil  |  ![](http://dungeonsdragons.webcindario.com/ringpfe.gif) |Cleric| All skeletons and zombies will de destroyed and none will flee | 
+| Name  | Image | Characters| Use| Stats |
+| :-------------: | :-------------: |:-------------: |:-------------: |:-------------: | 
+| Protection Ring  |  ![](http://dungeonsdragons.webcindario.com/ringprotection.gif) |All| Less damage |+5 Armor, +5 Magic resist |
+| Ring of Protection Against Evil  |  ![](http://dungeonsdragons.webcindario.com/ringpfe.gif) |Cleric| Delete all skeletons ans zombies  | Power up |
 | Reject Spells Ring  |  ![](http://dungeonsdragons.webcindario.com/ringfireresistance.gif) |All| It can not be damaged by spells made by enemy bosses | 
-| Fire Resistance Ring   |  ![](http://dungeonsdragons.webcindario.com/ringprotection.gif) |All| Fire can not be damaged or fire attacks made by enemy bosses | 
-| Fire Rod  |  ![](http://dungeonsdragons.webcindario.com/rodfire.gif) |All| Increase the damage caused by your fire attacks. It never breaks |  
-| Ice Rod  |  ![](http://dungeonsdragons.webcindario.com/rodcold.gif) |All| Increase the damage caused by your iceattacks. It never breaks |
-| Lightning Rod   |  ![](http://dungeonsdragons.webcindario.com/rodlightning.gif) |All| Increases the damage caused by your lightning attacks. It never breaks |  
+| Fire Resistance Ring   |  ![](http://dungeonsdragons.webcindario.com/ringprotection.gif) |All| Less damage by fire | +10 Defense in fire Attacks|
+| Fire Rod  |  ![](http://dungeonsdragons.webcindario.com/rodfire.gif) |All| Increase the damage caused by your fire attacks | +7 Damage in fire attacks|  
+| Ice Rod  |  ![](http://dungeonsdragons.webcindario.com/rodcold.gif) |All| Increase the damage caused by your ice attacks | +7 Damage in ice attacks|
+| Lightning Rod   |  ![](http://dungeonsdragons.webcindario.com/rodlightning.gif) |All| Increases the damage caused by your lightning attacks|  +7 Damage in lightning attacks |
 
 ## Accessories:
-| Name  | Image | Characters| Use|
-| :-------------: | :-------------: |:-------------: |:-------------: |
-| Brooch |  ![](http://dungeonsdragons.webcindario.com/brooch.gif) |All| Useless | 
-| Bracelet   |  ![](http://dungeonsdragons.webcindario.com/bracelets.gif) |All| Increases the damage done by your physical attacks | 
-| Greaves  |  ![](http://dungeonsdragons.webcindario.com/anklet.gif) |All|  Increases the damage of your special physical attacks, which are done without having anything equipped in objects and pressing button 4 to use. | 
-| Collar   |  ![](http://dungeonsdragons.webcindario.com/necklace.gif) |All| Reduces the damage you receive from magical attacks a little | 
-| Orb  |  ![](http://dungeonsdragons.webcindario.com/orb.gif) |All|Prevents you from being damaged by the petrification traps and by the magical attacks of petrification of the Scorpion Men. It also prevents the Zombies paralyzing you with their attacks |  
-| Earrings   |  ![](http://dungeonsdragons.webcindario.com/earring.gif) |All| Increase the power of your magic |  
+| Name  | Image | Characters| Use| Stats |
+| :-------------: | :-------------: |:-------------: |:-------------: |:-------------: |
+| Brooch |  ![](http://dungeonsdragons.webcindario.com/brooch.gif) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Bracelet   |  ![](http://dungeonsdragons.webcindario.com/bracelets.gif) |All| Increases the damage done by your physical attacks | +10 Damage in physical attacks |
+| Greaves  |  ![](http://dungeonsdragons.webcindario.com/anklet.gif) |Fighter, dwarf, thief|  Increases the damage of your special physical attacks | +5 Damage in special physical attacks |
+| Collar   |  ![](http://dungeonsdragons.webcindario.com/necklace.gif) |All| Less damage by magic attacks | +10 magic resist|
+| Orb  |  ![](http://dungeonsdragons.webcindario.com/orb.gif) |All| Can't be stunned | Power up | 
+| Earrings   |  ![](http://dungeonsdragons.webcindario.com/earring.gif) |Magician, elf, cleric| Increase the power of your magic attacks | +15 Damage in magic |  
 ## Treasures
 
 
