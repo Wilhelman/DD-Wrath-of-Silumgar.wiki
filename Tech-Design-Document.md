@@ -157,6 +157,8 @@ To make sure that our game goes to 60 FPS we will use [Brofiler](http://www.brof
 
 ### Version List
 
+### Build Delivery Method
+
 ## Tools Instructions 
 
 
