@@ -18,10 +18,16 @@ For the map we will have songs like: _The Journey, War Cry, Mission, Head Down V
 
 While in a fight we will have songs like: _Battle at Trintan Village, Ambush, Heavy Battle Tank Juggernaut, Shadow Elf in The Harsh Fight, Eyes Glinting in Darkness, Harsh Prison_ or _War of Spiral_.
 
-In the random events in between maps we will have songs like: _Silence, People of Foreign Lands, Bridge of Trees, Lost Forest, Mysterios Stone_ or _Lost World_.
+In the random events in between maps we will have songs like: _Silence, People of Foreign Lands, Bridge of Trees, Lost Forest, Mysterios Stone_ or _Lost World_. For the merchant _Excessive Feast_.
 
 When beating bosses we will have some relaxing victorious music like _Relief_ or _Sounds of Healing_ that make good for a background while the plot of the game develops via dialogues or cinematic.
 
 Finally, for the win condition we will hear _Epilogue_. On the other hand, when defeated _Our Divine Protection First Child Amidst Death_ will play.
 
-All the loops inside the gameplay will be done be adding parts of the songs that keep repeating before reaching the end. For the transitions 
+All the loops inside the gameplay will be done be adding parts of the songs that keep repeating before reaching the end. For the transitions we will fade out the current song to a quick fade in of the new one.
+
+(Menu pausa Mission/Spirit Theme/Nada?)
+
+# Use of Sound Effects
+
+TODO
