@@ -5,9 +5,9 @@ TODO: Add our triggered squid logo here
 
 _Dungeons & Dragons: Shadow over Mystara_ is an arcade game created and published by Capcom in 1996 and it's a sequel of _Dungeons & Dragons: Tower of Doom_. The game combines the genre of beat'em up with a lot of aspects about the role-playing. Brought a great innovation around the mechanics of the inventory system and habilities mechanics.
 
-This game has multiple endings, forking paths and gives the game much re-playability. In addition, players can wield a large variety of weapons and armor, although this selection is limited by the character the players chooses; there is also an extensive assortment of magical and hidden items in the game.
+This game has multiple endings, forking paths and gives the game much re-playability. In addition, players can arm themselves with a variety of weapons and armor to enhance their abilities. A great strength of the game is the amount of objects available as well as the combinations that are generated between them.
 
-The game has been published by two home releases as part of the compilations: Dungeons & Dragons Collection published for the Sega Saturn in 1999, and Dungeons & Dragons: Chronicles of Mystara made available on the PlayStation Network, Nintendo eShop, Xbox Live Arcade and Steam in 2013.
+This video game has gone on sale as part of a compilation with Dungeons & Dragons Collection published for the Sega Saturn (1999). This compilation is available for platforms PlayStation Network, Nintendo eShop, Xbox Live Arcade and Steam since 2013.
 
 ![D&D_Shadow_over_Mystara_game](https://upload.wikimedia.org/wikipedia/en/thumb/8/8c/Shadow_over_Mystara_sales_flyer.png/256px-Shadow_over_Mystara_sales_flyer.png)  ![D&D_Shadow_over_Mystara_coop](https://r.mprd.se/MAME/select/ddsom.png)
 ![D&D_Shadow_over_Mystara_gameplay](https://upload.wikimedia.org/wikipedia/en/0/07/Shadow_over_Mystara_screenshot.png)
