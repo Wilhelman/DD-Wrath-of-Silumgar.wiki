@@ -157,7 +157,7 @@ Each player has a predefined object that can be equipped both in the head and in
 * Emerald    - worth 5000 xp
 * Diamond    - worth 10000 xp
 
-## Enemy list
+# Enemy list
 
 _\*SP or Silver Coins = 1 game currency, GP or Gold Coins = 5 SP_
 
