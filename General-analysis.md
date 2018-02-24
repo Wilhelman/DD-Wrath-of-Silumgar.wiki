@@ -1,10 +1,12 @@
 ## Basic information and competitors
 Genre, compare to similar games, market positioning.
 ***
-## Technical profile
+## Technical profile  
+  
 Dungeons & Dragons: Shadow Over Mystara was released for 2 platforms, arcade machine and console. The arcade was the CP System II and the console was the Sega Saturn. Here we have the technical profile for both of them.  
   
-CP System II  
+**_CP System II_**  
+  
 CPU:  
 Primary: Capcom DL-1525 (encrypted 68000) running at 11.3 MHz  
 Sound: Kabuki DL-030P or standard Z80 running at 8 MHz  
