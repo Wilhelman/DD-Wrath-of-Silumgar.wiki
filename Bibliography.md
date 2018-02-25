@@ -1,5 +1,6 @@
-
-* [General Analysis](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/General-analysis)
+# Bibliography
+***
+### [General Analysis](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/General-analysis)
 - https://en.wikipedia.org/wiki/Dungeons_%26_Dragons:_Shadow_over_Mystara
 - http://shmuplations.com/dnd/
 - http://capcom.wikia.com/wiki/Dungeons_%26_Dragons:_Shadow_over_Mystara
