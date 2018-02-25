@@ -150,11 +150,32 @@ To make sure that our game goes to 60 FPS we will use [Brofiler](http://www.brof
 
 ## Main Loop  
 
+The main loop consist of a state machine, each menu item will essentially lead to another game state
+
 ### Game States
 
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/GDD_diagrams/game_life_cicle.png?raw=true)
 
 ### State Hierarchy  
+
+The states of the machine, which lead to others are:  
+*Main Menu:  
+ *New Game  
+ *Continue  
+ *Exit(close all)  
+ *About  
+ *Options  
+*Options:  
+ *Main Menu  
+ *Language  
+ *Screen Options  
+ *Volume  
+ *Macros   
+*Pause Menu:  
+ *Game  
+ *Main Menu  
+*Game:  
+ *Pause Menu
 
 ### State Functionality  
 
