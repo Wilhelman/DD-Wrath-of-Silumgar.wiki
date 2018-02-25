@@ -213,9 +213,15 @@ For all the files that are not the executable we use the formats:
 
 ## Builds Creation  
 
-### Version List
+We will create a build every 2 weeks to solve the critical bugs internally, we will also build some builds externally to teach the game on the dates:
 
-### Build Delivery Method
+* 15/4/2018, version 0.5 (playable version whit base of game)   
+* 13/5/2018, version 0.7 alpha (All gameplay)  
+* 6/6/2018, version 1.0 gold (game finish)
+
+### Build Delivery Method  
+
+To create the builds, at the beginning of the project we will do them manually, as we go forward we will use a tool for the automatic creation of builds
 
 ## Tools Instructions 
 
