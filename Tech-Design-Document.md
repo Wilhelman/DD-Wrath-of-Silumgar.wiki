@@ -159,22 +159,22 @@ The main loop consist of a state machine, each menu item will essentially lead t
 ### State Hierarchy  
 
 The states of the machine, which lead to others are:  
-*Main Menu:  
+**Main Menu:**  
  *New Game  
  *Continue  
  *Exit(close all)  
  *About  
  *Options  
-*Options:  
+**Options:**  
  *Main Menu  
  *Language  
  *Screen Options  
  *Volume  
  *Macros   
-*Pause Menu:  
+**Pause Menu:**  
  *Game  
  *Main Menu  
-*Game:  
+**Game:**  
  *Pause Menu
 
 ### State Functionality  
