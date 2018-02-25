@@ -199,7 +199,7 @@ The states of the machine, which lead to others are:
 
 **Use controller Keys**, player can navegate and select options:  
   
-*In fight: select atacks options.
+*In fight: select atacks options.  
 *In map: can selec a place.
 
 ## File Formats  
