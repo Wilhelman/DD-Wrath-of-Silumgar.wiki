@@ -206,10 +206,10 @@ The states of the machine, which lead to others are:
 
 For all the files that are not the executable we use the formats:  
 
-*PNG : image
-*OGG : music
-*WAV : audio effect  
-*TTF : fonts
+*PNG : image    
+*OGG : music  
+*WAV : audio effect    
+*TTF : fonts  
 
 ## Builds Creation  
 
