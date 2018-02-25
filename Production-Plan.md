@@ -1,8 +1,3 @@
-- General Calendar of work: include every sprint and milestones for each version.
-- Risk and contingency list. Overall Gantt Chart.
-- Record of the meetings and postmortems of each sprint. Log of average estimation
-deviation. This should be delivered later on.
-
 # General Calendar
 We're going to work doing sprints each 15 days, in this sprints we'll fracture the work in order to achieve the milestone. We propose to divide all the project into milestones as shown in the Gantt Chart below.
 
