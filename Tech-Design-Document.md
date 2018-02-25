@@ -177,17 +177,39 @@ The states of the machine, which lead to others are:
 **Game:**  
  *Pause Menu
 
-### State Functionality  
-
 ### In Game Loop  
 
-![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/GDD_diagrams/gameplay_life_cicle.png?raw=true)
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/GDD_diagrams/gameplay_life_cicle.png?raw=true)  
+
+**Step 1** PreUpdate():  
+
+*Load new sprites if we needed.
+
+**Step 2** Update():
+
+*Calculate dt.  
+*Do all logic.  
+*Print all. 
+
+**Step 3** PostUpdate():  
+
+*if are necessary delete elements.
 
 ## Player Actions
 
-
+**Use controller Keys**, player can navegate and select options:  
+  
+*In fight: select atacks options.
+*In map: can selec a place.
 
 ## File Formats  
+
+For all the files that are not the executable we use the formats:  
+
+*PNG : image
+*OGG : music
+*WAV : audio effect  
+*TTF : fonts
 
 ## Builds Creation  
 
