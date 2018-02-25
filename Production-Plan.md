@@ -2,3 +2,9 @@
 - Risk and contingency list. Overall Gantt Chart.
 - Record of the meetings and postmortems of each sprint. Log of average estimation
 deviation. This should be delivered later on.
+
+# General Calendar
+We're going to work doing sprints each 15 days, in this sprints we'll fracture the work in order to achieve the milestone. We propose to divide all the project into milestones as shown in the Gannt Chart below.
+
+# Risk and contingency
+At the time of starting a project of this magnitude and knowing in advance that we dont have any experience making games that have turn based combat,  an inventory and role system as complex as the one we propose, we made a study of possibilities to know the viability of the project. We decided at the end that we had the necessary knowledge to carry out the project. The main problem is that as we have done such a big redesign of the original game, we have to perform tests when the game is more advanced to find out if the game is fun or not and make the relevant changes if necessary.
