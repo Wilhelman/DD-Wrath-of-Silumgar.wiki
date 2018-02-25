@@ -223,7 +223,7 @@ We will create a build every 2 weeks to solve the critical bugs internally, we w
 
 To create the builds, at the beginning of the project we will do them manually, as we go forward we will use a tool for the automatic creation of builds
 
-## Tools Instructions 
+
 
 
 
