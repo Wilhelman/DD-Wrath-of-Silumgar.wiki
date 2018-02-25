@@ -7,10 +7,10 @@
 - https://en.wikipedia.org/wiki/Dungeons_%26_Dragons:_Chronicles_of_Mystara
 - https://en.wikipedia.org/wiki/Dungeons_%26_Dragons_Collection
 
-* [Game Design Document](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document)
-* [UI Document](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/UI-Document)
-* [Audio Bible](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Audio-Bible)
-* [Art Bible](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Art-Bible)
-* [Tech Design Document](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Tech-Design-Document)
-* [QA Plan](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/QA-Plan)
-* [Production Plan](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Production-Plan)
+### [Game Design Document](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document)
+### [UI Document](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/UI-Document)
+### [Audio Bible](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Audio-Bible)
+### [Art Bible](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Art-Bible)
+### [Tech Design Document](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Tech-Design-Document)
+### [QA Plan](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/QA-Plan)
+### [Production Plan](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Production-Plan)
