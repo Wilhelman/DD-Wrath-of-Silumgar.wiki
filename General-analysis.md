@@ -1,6 +1,9 @@
 ## Basic information and competitors
-Genre, compare to similar games, market positioning.
+
+### Genre
 Dungeons & Dragons: Shadow Over Mystara is a beat'em up mixed with RPG released in Japanese and North America arcades in 1996 by Capcom. Three years later, in 1999, it was released for the Sega Saturn video console, and finally in 2013 posted in steam and ps3 with the remastering of the first and the second under the name Dungeons & Dragons:  Chronicles of Mystara.
+
+### Martket positioning 
 ## Technical profile  
   
 Dungeons & Dragons: Shadow Over Mystara was released for 2 platforms, arcade machine and console. The arcade was the CP System II and the console was the Sega Saturn. Here we have the technical profile for both of them.  
