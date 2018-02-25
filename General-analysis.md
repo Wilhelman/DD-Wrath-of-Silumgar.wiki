@@ -74,18 +74,16 @@ RAM:
 
 Dungeons & dragons: Shadows over mystara is an arcade game developed and published by Capcom in 1996.as a sequel to Dungeons & dragons:Tower of doom. It was released on the CP system II and JAMMA+. 
 
-###DEVELOPMENT TEAM
-Planner: Kenkun Kataoka
-Character design: Kinu Nishimura
-Sound design: Takeshi Kitamura
-Head Programmer: Kazuo Yamawaki
-Music Composer: Masato Kouda
-Artist: Kinu Nishimura
-Writer: Alex Jimenez
+### Development team
+-Planner: Kenkun Kataoka
+-Character design: Kinu Nishimura
+-Sound design: Takeshi Kitamura
+-Head Programmer: Kazuo Yamawaki
+-Music Composer: Masato Kouda
+-Artist: Kinu Nishimura
+-Writer: Alex Jimenez
 
-###VERSIONS OF THE GAME
-
-***
+### Versions of the game
 Dungeons & dragons collection
 
 In 1999 Capcom compiled both Dungeons & dragons games for the Sega Saturn. It was released only for Japan. The games are identical to their arcade versions. Although, graphically, the games are basically identical to their arcade counterparts, due to the limitations of the Saturn there is a maximum of two players instead of the original four. Furthermore, there are minor modifications to many areas of gameplay, such as changes in spell damage and the removal of certain bugs.
