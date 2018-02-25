@@ -215,9 +215,9 @@ For all the files that are not the executable we use the formats:
 
 We will create a build every 2 weeks to solve the critical bugs internally, we will also build some builds externally to teach the game on the dates:
 
-* 15/4/2018, version 0.5 (playable version whit base of game)   
+* 15/4/2018, version 0.5 (Playable version whit base of game)   
 * 13/5/2018, version 0.7 alpha (All gameplay)  
-* 6/6/2018, version 1.0 gold (game finish)
+* 6/6/2018, version 1.0 gold (Game finish)
 
 ### Build Delivery Method  
 
