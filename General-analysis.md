@@ -71,7 +71,30 @@ RAM:
   
 ***
 ## History of the game
-Original creators, versions, date of release, hardware, etc.
+
+Dungeons & dragons: Shadows over mystara is an arcade game developed and published by Capcom in 1996.as a sequel to Dungeons & dragons:Tower of doom. It was released on the CP system II and JAMMA+. 
+
+###DEVELOPMENT TEAM
+Planner: Kenkun Kataoka
+Character design: Kinu Nishimura
+Sound design: Takeshi Kitamura
+Head Programmer: Kazuo Yamawaki
+Music Composer: Masato Kouda
+Artist: Kinu Nishimura
+Writer: Alex Jimenez
+
+###VERSIONS OF THE GAME
+
+***
+Dungeons & dragons collection
+
+In 1999 Capcom compiled both Dungeons & dragons games for the Sega Saturn. It was released only for Japan. The games are identical to their arcade versions. Although, graphically, the games are basically identical to their arcade counterparts, due to the limitations of the Saturn there is a maximum of two players instead of the original four. Furthermore, there are minor modifications to many areas of gameplay, such as changes in spell damage and the removal of certain bugs.
+
+***
+Dungeons & dragons : chronicles of mystara
+
+Iron Galaxy Studio develop another remake of both Dungeon & dragons arcade games in 2013. It was published by Capcom in 2013. It was released for PS3, Xbox 360, Wii U and PC (Steam). The japanese PS3 version as developed internally at Capcom by the original team, and features more accurate emulation than the worldwide release. It also contains exclusive bonus content.
+
 ***
 ## Plot and narrative
 After defeating the Arch Lich Deimos at the end of Dungeons and Dragons Tower of Doom our heroes discover that what they where fighting was just a small part of a bigger evil plan.
