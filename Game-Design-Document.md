@@ -47,11 +47,22 @@ In each game several choices will be made that will affect both the plot argumen
 
 # Narrative structure
 Since one of our main pillars is the narrative, we have decided to create a new story for our game. We will use the classic narrative structure, sharing the story in three parts: the presentation of the story with the characters and a tutorial, the development of this, being this the whole gameplay and finally the resolution, which will begin once the final boss has been defeated.
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/GDD_diagrams/Narrative_Structure.png)
+
+### Approach
 It has been 5 months since our group of adventurers defeated the evil Deimos to end his reign of terror. During this time there has been peace throughout the kingdom.
 This peace would soon end when a great army approached the city of Allard to burn with everything that was in it. A great cloud of smoke would rise over the city, drawing the attention of the adventurers who would end up meeting again at this point.
 Once they all met, they started looking for some survivor. Without success, the maximum they found was a pair of goblins from which they were able to obtain some information about their cousin and his leader, Lich. Determined to take revenge, our heroes would meet again to embark on a new adventure.
+### Development 
 The goblins had told them that this army would not stop until the whole kingdom was burned, that their next destination was another city. That said, the heroes decided to follow the trail of footprints that had left their path.
 Going through several places (to choose by the player) ended up finding the dark warrior, head of the attack on Allard. This warrior had been locked in the deepest caves by a great magician a long time ago. Thanks to Lich's help, he managed to get out, promising to destroy the kingdom where the wizard who had imprisoned him had lived. Seeing that he had so much ambition, Lich proposed him to become commander of his troops in order to achieve his goal.
+After a long fight, the heroes managed to defeat him. The dark knight in his last words told them that he was just a small piece moved by Lich, that later more powerful people would wait for them.
+Determined to get to the end of the matter, they set out on a new journey until they met Tel'Arin, Lich's younger brother.
+These two had been raised orphans in the forest since no one wanted them for control over the black magic they possessed. In revenge for this cruel childhood, they decided to end the whole kingdom. After defeating him, they would end up meeting Lich, the final boss. Shortly before defeating it, it becomes a great dragon and the last battle begins. Once this battle was over, the second act would be closed.
+
+### Resolution
+In this last arc there would be no more battles but dialogue between the heroes
+
 
 # Characters
 
