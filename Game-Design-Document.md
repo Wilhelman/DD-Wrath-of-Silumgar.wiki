@@ -46,6 +46,7 @@ In each game several choices will be made that will affect both the plot argumen
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/GDD_diagrams/gameplay_life_cicle.png?raw=true)
 
 # Narrative structure
+Since one of our main pillars is the narrative, we have decided to create a new story for our game. We will use the classic narrative structure, sharing the story in three parts: the presentation of the story with the characters and a tutorial, the development of this, being this the whole gameplay and finally the resolution, which will begin once the final boss has been defeated.
 It has been 5 months since our group of adventurers defeated the evil Deimos to end his reign of terror. During this time there has been peace throughout the kingdom.
 This peace would soon end when a great army approached the city of Allard to burn with everything that was in it. A great cloud of smoke would rise over the city, drawing the attention of the adventurers who would end up meeting again at this point.
 Once they all met, they started looking for some survivor. Without success, the maximum they found was a pair of goblins from which they were able to obtain some information about their cousin and his leader, Lich. Determined to take revenge, our heroes would meet again to embark on a new adventure.
