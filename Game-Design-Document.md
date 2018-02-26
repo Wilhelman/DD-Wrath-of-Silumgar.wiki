@@ -70,6 +70,24 @@ In this last arc there would be no more battles but dialogue between the heroes
 
 ![](http://www.arcadequartermaster.com/ddsom/piccrassus.png)
 
+|Attack|Tier|Icon|Description|
+|:---------:|:---------:|:---------:|:---------:|
+|Slash|1||Sword attack that deals damage based on strength|
+|Kick|2||Physical attack that deals reduced damage based on strength and has a chance to stun the enemy|
+|Guard|2||Protects himself or an ally for 1 turn, reducing the taken damage|
+|Heavy Slash|2||Deals physical damage based on strength and also applies bleeding|
+|Kick +|3||Strengthens Kick attack augmenting the stun chance and lowering enemy physical defense|
+|Guard +|3||Strengthens Guard reducing even more the taken damage|
+|Heavy Slash +|3||Strenghtens Heavy Slash attack augmenting the damage dealt and lowering the enemy physical defense|
+|Charge|4||Attack with high priority that charges through an enemy dealing damage based on strength and reducing judgement|
+|Taunt|4||Has a chance to provoke all enemies forcing them to focus him for 1 turn|
+|Whirlwind|4||Sword spining attack that deals damage to all enemies based on strength|
+
+
+
+
+
+
 | Best Weapons  | HP | Attacks |
 | :-------------: |  :-------------: |:-------------:|
 |Sword, Shield, Two Handed Sword| 250 | Slash, Taunt, Guard, Heavy Attack, Kick, Ground Attack, Sword Spin, Charge, Three-Way Cut|
