@@ -45,7 +45,7 @@ In each game several choices will be made that will affect both the plot argumen
 
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/GDD_diagrams/gameplay_life_cicle.png?raw=true)
 
-# Narrative structure
+# Narrative structure TODO cambio dioses
 Since one of our main pillars is the narrative, we have decided to create a new story for our game. We will use the classic narrative structure, sharing the story in three parts: the presentation of the story with the characters and a tutorial, the development of this, being this the whole gameplay and finally the resolution, which will begin once the final boss has been defeated.
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/GDD_diagrams/Narrative_Structure.png)
 
