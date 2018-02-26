@@ -63,6 +63,9 @@ These two had been raised orphans in the forest since no one wanted them for con
 ### Resolution
 In this last arc there would be no more battles but dialogue between the heroes
 
+# Stats, Debuffs and Crowd Control
+
+* Constitution: Statistic that increases life and regeneration between combats.
 
 # Characters
 
