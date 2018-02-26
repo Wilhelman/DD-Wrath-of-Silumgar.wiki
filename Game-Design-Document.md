@@ -63,9 +63,42 @@ These two had been raised orphans in the forest since no one wanted them for con
 ### Resolution
 In this last arc there would be no more battles but dialogue between the heroes
 
-# Stats, Debuffs and Crowd Control
+# TODO Nombre general
 
-* Constitution: Statistic that increases life and regeneration between combats.
+## Stats
+
+* Constitution: Statistic that increases health and regeneration between combats.
+* Focus: Statistic that increases mana/stamina and its regeneration in combat.
+* Strength: Statistic that affects directly on physical damage output.
+* Intelligence: Statistic that affects directly on magical damage output.
+* Dexterity: Statistic that increases the chance to hit attacks.
+* Agility: Statistic that increases the chance to dodge attacks.
+* Physical defense: Statistic that decreases physical damage intake. 
+* Magical defense: Statistic that decreases magical damage intake.
+* Luck: Statistic that increases chance to drop better items and chance to recieve double experience levels.
+* Judgement: Statistic that affects directly on the decision making of enemies.
+
+## Debuffs and Crowd Control
+
+* Stun: Incapacitates entity, preventing any action for 1 turn.
+* Bleeding: Deals physical damage based on current health per turn for 2 turns.
+* Poison: Deals magic damage based on current health per turn for 3 turns and reduces healing by half.
+* Burn: Deals magic damage based on current health per turn for 2 turns and reduces judgement.
+* Stat reduction: Decreases the stat for 2 turns.
+* Stat increase: Increases the stat for 2 turns. 
+
+## Stats in combat
+
+Case: its enemy Kobold turn to attack.
+There is a judgement roll (0 to 100) based on this Kobold judgement statistic (30 in this example). If the roll equals 30 or below, the Kobold will make a good decision and will attack with the most powerful ability/attack to the weakest player, considering everyones health, defenses, debuffs... Otherwise the Kobold will attack randomly.
+
+Once the attack choice is made, there will be a dexterity roll (0 to 100) based on this Kobold dexterity statistic, that in the same way as with the judgement roll, will determine if the attack hits or not.
+
+In case the attack hits, there'll be a final agility roll (0 to 100) based on the attacked ally agility statistic, that will determine if the attack is dodged or not in the same way as before.
+
+Finally if the attack is not dodged, the ally will reduce the taken damage based on his physical or magical defense depending on the incoming attack type.
+
+If instead of a Kobold we have an ally, we will follow the same steps except for the judgement roll.
 
 # Characters
 
