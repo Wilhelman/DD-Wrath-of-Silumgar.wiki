@@ -223,7 +223,29 @@ We will create a build every 2 weeks to solve the critical bugs internally, we w
 
 * 15/4/2018, version 0.5 (Playable version whit base of game)   
 * 13/5/2018, version 0.7 alpha (All gameplay)  
-* 6/6/2018, version 1.0 gold (Game finish)
+* 6/6/2018, version 1.0 gold (Game finish)  
+
+### Version List
+
+V0.2(Vertical Slice)
+
+*Add all
+
+V0.3(Pre-Alpha)
+
+*add all
+
+V0.5(Alpha)
+
+*add All
+
+V0.7(Beta)
+
+*Add all
+
+V1.0(Gold)
+
+*ñe
 
 ### Build Delivery Method  
 
