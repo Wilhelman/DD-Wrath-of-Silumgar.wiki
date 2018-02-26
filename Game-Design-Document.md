@@ -50,7 +50,10 @@ Since one of our main pillars is the narrative, we have decided to create a new 
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/GDD_diagrams/Narrative_Structure.png)
 
 ### Approach
-It has been 5 months since our group of adventurers defeated the evil Deimos to end his reign of terror. During this time there has been peace throughout the kingdom.
+Gods. Even they declare war. Usollip, the god of war has been judged and condemned in the great Olympus by the rest of the gods for their having meddled too much in the lives of human beings. His desire to generate wars has induced the world into chaos. He granted an indescribable power to _Silumgar Dragon Blood_ to lead the war across all continents. That is why the rest of the Gods: Wilhelman, nicks nicks nicks, have guided a small group of heroes to return the balance to the world. This group of heroes must arm themselves with all kinds of hidden artifacts to defeat the hosts of Silumgar until they reach it and defeat it.
+
+Our story starts in a the last peaceful place of all Mystara, the city of Allard. All our heroes as been 
+The heroes have been gathered in the tavern of the city through messages and guides sent by the gods themselves, knowing already, what was going to happen.
 This peace would soon end when a great army approached the city of Allard to burn with everything that was in it. A great cloud of smoke would rise over the city, drawing the attention of the adventurers who would end up meeting again at this point.
 Once they all met, they started looking for some survivor. Without success, the maximum they found was a pair of goblins from which they were able to obtain some information about their cousin and his leader, Lich. Determined to take revenge, our heroes would meet again to embark on a new adventure.
 ### Development 
