@@ -130,7 +130,8 @@ Super Awesome game use SDL and STL
 
 ###  Performance Budgets 
 
-We look for our game to run at 60 FPS, but the time for each part not are established.  
+We look for our game to run at 60 FPS on the minimum requeriments, but the time for each part not are established.
+We will calculate the ms it takes for each module of our code  although is very early in the developement to determinante exact time.
 
 ###  Analysis Platform  
 
@@ -226,7 +227,7 @@ We will create a build every 2 weeks to solve the critical bugs internally, we w
 
 ### Build Delivery Method  
 
-To create the builds, at the beginning of the project we will do them manually, as we go forward we will use a tool for the automatic creation of builds
+To create the builds, at the beginning of the project we will do them manually, as we go forward we will use a tool for the automatic creation of builds. The game is developed using Visual Studio 2017, and aseprite for sprite creation. We will deliver the versions just mentioned using Github and Github Web, announcing the release on all of our social networks.
 
 
 
