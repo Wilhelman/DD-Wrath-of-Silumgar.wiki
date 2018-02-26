@@ -89,15 +89,19 @@ Super Awesome Game is gone to be written in C++. We will not restrict the use of
 
 ### Naming Conventions
 
-*We will define the variables with more than one word with: position_player.  
+**Variables**: under_score.
+
+**Classes**: ModuleIA.
+
+**Functions**: GetPosition().  
+
+**Enumeration**: enumDirection  
 
 *We don’t use vertical alignment.  
 
-*We use in conditionals or bucles brackets.  
+*We use brackets in conditionals or bucles.  
 
 *We use conditional or loops that open at the end of the statement and close in a line below the assignment.  
-
-*We will define the function whit UpperCamelCase.   
 
 ### Functions Headers
 
