@@ -40,7 +40,7 @@ Recommended Requirements:
 
 ### Development Environment  
 
-Super Awesome Game will be written and developed on Visual Studio Community 2017, version 15.5.6. (I do not know if to put more).
+Super Awesome Game will be written and developed on Visual Studio Community 2017, version 15.5.6.(I do not know if to put more).
 
 ### External Tools  
 
@@ -52,7 +52,7 @@ To develop Super Awesome Game, a number of external tools will be used. Care has
 	
 	File sharing:  
 
-        Github version 1.0.13   
+        Github version 1.0.13     
 
         Documentation:  
   
@@ -109,6 +109,7 @@ Function headers will be used to precede the definition of all functions in the 
 
 We seek to save the game data and the configuration set by the player, for this we use xml.  
 We store in configuration:  
+
 *Framerate  
 *Vsync value  
 *Resolution  
@@ -141,7 +142,7 @@ To make sure that our game goes to 60 FPS we will use [Brofiler](http://www.brof
 *Collider  
 *An array of items  
 *A string for player name  
-*A speed value
+*A speed value  
 *We need talk this  
 
 ### Level Class  
