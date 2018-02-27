@@ -232,25 +232,25 @@ We will create a build every 2 weeks to solve the critical bugs internally, we w
 
 V0.2(Vertical Slice)
 
-*Basic modules
-*Entity factory
+*Basic modules  
+*Entity factory  
 
 V0.3(Pre-Alpha)
 
-*Map prototype
-*Combat
-*Enemies
+*Map prototype  
+*Combat  
+*Enemies  
 
 V0.5(Alpha)
 
-*Skill tree
-*Inventory
-*Randomize map
+*Skill tree  
+*Inventory  
+*Randomize map  
 
 V0.7(Beta)
 
-*Bosses
-*UI
+*Bosses  
+*UI  
 
 V1.0(Gold)
 
