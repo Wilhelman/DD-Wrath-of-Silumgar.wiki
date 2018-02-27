@@ -1,21 +1,33 @@
 ## Basic information and competitors
 
-### Genre
+## Genre
 Dungeons & Dragons: Shadow Over Mystara is a beat'em up mixed with RPG released in Japanese and North America arcades in 1996 by Capcom. Three years later, in 1999, it was released for the Sega Saturn video console, and finally in 2013 posted in steam and ps3 with the remastering of the first and the second under the name Dungeons & Dragons:  Chronicles of Mystara.
 
-### Martket positioning 
+## Market positioning 
 
 Current competitors:
-- Final Fantasy XII:
+
+### - Final Fantasy XII:
 
 ![](https://i11b.3djuegos.com/juegos/13355/final_fantasy_xii_the_zodiac_age/fotos/ficha/final_fantasy_xii_the_zodiac_age-3924969.jpg)
 
+**Release date**: 1/2/2018
 
-- Slay The Spire:
+**Best peak(PC)**: 8386
 
+### - Slay The Spire:
 
-- South Park: The Fractured But Whole
+**Release date**: 15/11/2017
 
+**Best peak(PC)**: 33086
+
+### - South Park: The Fractured But Whole
+
+**Release date**: 16/10/2017
+
+**Total players(PC)**: 21609
+
+**Strength**: South Park uses the humor like a game pillar.
 
 
 Future competitors:
