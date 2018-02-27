@@ -6,7 +6,7 @@ The music used for this game, composed by Koda Masato, is very influenced by the
 The composer makes use of the strong and dominant percussion when needed like in battle themes, while using the very disctinct wind instruments that lead the melody during the game. He also uses resources like using harps or lutes, mostly on tranquil and calm scenes giving the player a medieval feel. There is in some cases an abuse of the repetition of beats which may cause some disgust to the player.
 
 
-# Use of the Music
+# Use of the Music and Sounds
 
 All the audios can be found [here](https://github.com/Wilhelman/DD-Shadow-over-Mystara/tree/master/docs/wiki_sources/Audio%20bible).
 
@@ -22,14 +22,14 @@ In the random events in between maps we will have songs like: _Silence, People o
 
 When beating bosses we will have some relaxing victorious music like _Relief_ or _Sounds of Healing_ that make good for a background while the plot of the game develops via dialogues or cinematic.
 
+If the game is paused, the music will keep playing but at a lower volume.
+
 Finally, for the win condition we will hear _Epilogue_. On the other hand, when defeated _Our Divine Protection First Child Amidst Death_ will play.
 
 All the loops inside the gameplay will be done be adding parts of the songs that keep repeating before reaching the end. For the transitions we will fade out the current song to a quick fade in of the new one.
 
-(Menu pausa Mission/Spirit Theme/Nada?)
 
-# Use of Sound Effects
+In order to move throught the UI we will use _MenuMove_ and _MenuSelect_ when selecting an option.
 
-TODO
+In battle we will have the usual sounds for enemies and players when they move, attack, use skills, status effects, recieve damage and so on.
 
-music from: http://fantasyanime.com/valhalla/ddarcade_music.htm
