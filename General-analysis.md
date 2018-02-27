@@ -32,7 +32,7 @@ Current competitors:
 
 Future competitors:
 
-- Time Adventures Pirates Enchiridión:
+- Adventure Time: Pirates Of The Enchiridion:
 
 
 ![](https://i11b.3djuegos.com/juegos/15448/hora_de_aventuras_piratas_de_enchiridi_n/fotos/ficha/hora_de_aventuras_piratas_de_enchiridi_n-3909145.jpg)
