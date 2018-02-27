@@ -4,6 +4,35 @@
 Dungeons & Dragons: Shadow Over Mystara is a beat'em up mixed with RPG released in Japanese and North America arcades in 1996 by Capcom. Three years later, in 1999, it was released for the Sega Saturn video console, and finally in 2013 posted in steam and ps3 with the remastering of the first and the second under the name Dungeons & Dragons:  Chronicles of Mystara.
 
 ### Martket positioning 
+
+Current competitors:
+- Final Fantasy XII:
+
+![](https://i11b.3djuegos.com/juegos/13355/final_fantasy_xii_the_zodiac_age/fotos/ficha/final_fantasy_xii_the_zodiac_age-3924969.jpg)
+
+
+- Slay The Spire:
+
+
+- South Park: The Fractured But Whole
+
+
+
+Future competitors:
+
+- Time Adventures Pirates Enchiridión:
+
+
+![](https://i11b.3djuegos.com/juegos/15448/hora_de_aventuras_piratas_de_enchiridi_n/fotos/ficha/hora_de_aventuras_piratas_de_enchiridi_n-3909145.jpg)
+- Ash of Gods:
+
+![](https://i11b.3djuegos.com/juegos/14922/ash_of_gods/fotos/ficha/ash_of_gods-3737077.jpg)
+
+- Atelier Lydie & Suelle:
+
+
+![](https://i11b.3djuegos.com/juegos/15262/atelier_lydie__suelle/fotos/ficha/atelier_lydie__suelle-3838317.jpg)
+
 ## Technical profile  
   
 Dungeons & Dragons: Shadow Over Mystara was released for 2 platforms, arcade machine and console. The arcade was the CP System II and the console was the Sega Saturn. Here we have the technical profile for both of them.  
