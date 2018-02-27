@@ -66,6 +66,10 @@ These two had been raised orphans in the forest since no one wanted them for con
 ### Resolution
 In this last arc there would be no more battles but dialogue between the heroes
 
+# Controls
+
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/GDD_diagrams/Controls.jpg)
+
 # TODO Nombre general
 
 ## Stats
