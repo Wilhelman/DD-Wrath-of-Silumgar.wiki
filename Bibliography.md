@@ -6,6 +6,8 @@
 - http://capcom.wikia.com/wiki/Dungeons_%26_Dragons:_Shadow_over_Mystara
 - https://en.wikipedia.org/wiki/Dungeons_%26_Dragons:_Chronicles_of_Mystara
 - https://en.wikipedia.org/wiki/Dungeons_%26_Dragons_Collection
+- https://steamdb.info/graph/
+- https://www.3djuegos.com/novedades/juegos-generos/juegos-pc-rol-combate-por-turnos/0f1f7f76/venta/
 ***
 ### [Game Design Document](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document)
 ***
