@@ -147,12 +147,15 @@ To make sure that our game goes to 60 FPS we will use [Brofiler](http://www.brof
 *Collider  
 *An array of items  
 *A string for player name  
-*A speed value  
-*We need talk this  
+*Struct abilities
+*Struct stadistics
 
 ### Level Class  
 
-*Need talk
+*Struct enemies
+*Struct decisions
+*Texture background
+*Input box
 
 ## Main Loop  
 
