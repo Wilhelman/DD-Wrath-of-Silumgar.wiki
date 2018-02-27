@@ -10,13 +10,14 @@
 - https://www.3djuegos.com/novedades/juegos-generos/juegos-pc-rol-combate-por-turnos/0f1f7f76/venta/
 ***
 ### [Game Design Document](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document)
+- Some habilities and items icons: http://dungeonsdragons.webcindario.com/guia.htm
 ***
 ### [UI Document](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/UI-Document)
 ***
 ### [Audio Bible](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Audio-Bible)
-Music from: http://fantasyanime.com/valhalla/ddarcade_music.htm
+-Music from: http://fantasyanime.com/valhalla/ddarcade_music.htm
 
-Sounds from: https://www.youtube.com/watch?v=NI5xl1CM3ts
+-Sounds from: https://www.youtube.com/watch?v=NI5xl1CM3ts
 ***
 ### [Art Bible](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Art-Bible)
 ***
