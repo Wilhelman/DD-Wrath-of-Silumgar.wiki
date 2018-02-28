@@ -211,9 +211,9 @@ If instead of a Kobold we have an ally, we will follow the same steps except for
 |Morale Boost +|3||Strengthens Morale Boost making it last for 3 turns|
 |Double Edged Axe +|3||Strengthens Double Edged Axe to deal 3 attacks|
 |Dwarfs Wrath +|3|||
-|Raging Mock|4|Anger enemy decreasing its judgement, strength and intelligence||
+|Raging Mock|4||Anger enemy decreasing its judgement, strength and intelligence||
 |Meteor|4||Throws enormous rock to an enemy and also hits adjacent positions with big physical damage|
-|Counter|4|The Dwarf gets ready for the next attack and protects from it while reflecting back some of the damage too|
+|Counter|4||The Dwarf gets ready for the next attack and protects from it while reflecting back some of the damage too|
 
 
 | Best Weapons  | HP |  Spells |
