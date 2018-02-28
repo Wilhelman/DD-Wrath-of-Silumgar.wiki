@@ -77,6 +77,22 @@
 * Arrow Shot: Deals physical damage equal to strength.
 * Double Shot: Shoots twice on the same target dealing physical damage equal to 3/4*strength for each arrow.
 
+# Skeleton
+
+|Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
+|:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
+||||||||||
+
+### Attacks
+
+# Enemy
+
+|Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
+|:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
+||||||||||
+
+### Attacks
+
 **Explicar que small es 25% y normal 50%
 # General Music Description
 
