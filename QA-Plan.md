@@ -35,4 +35,5 @@ We’ll also note how to reproduce the bug, the test used to find it and how oft
 
 # Milestone Delivery Protocol
 
-About 5 days before every milestone we’ll make a release that will be tested as all the others but we’ll also ask for external testing, with the objectives of finding all the problems we can to be able to solve them before the date we have to accomplish the milestone.
+About 5 days before every milestone we’ll make a release that will be tested as all the others, but we’ll also ask for external testing, with the objectives of finding all the problems we can to be able to solve them before the date we have to accomplish the milestone.
+As with the problems of all the releases we'll list them the same way so we can have all of them documentated.
