@@ -2,7 +2,7 @@ Next we are going to explain how the art will be in our game.
   
 The art will be pixel art, for we are trying to keep the same style of the previous D&D game, Tower Of Doom, but we have added some features that we will further explain next.  
   
-##CHARACTERS  
+## CHARACTERS  
   
 We talked about the art being similar to the previous D&D game but that's only when the player is in a fight. While travelling through the map, the art will be much simpler, with smaller versions of the characters being the avatars.  
   
@@ -17,17 +17,17 @@ These small versions should also have an idle animation and a walking animation.
   
 The bigger versions of the characters and the enemies should also be seen from the side. All of them will have a moving animation, an attack animation and an extra animation for each ability they have.  
   
-##View  
+## View  
   
 The camera in our game will use an isometric view and when travelling through the map it will follow the player, but it will stay fixed in the fights.  
   
-##Environment  
+## Environment  
   
 To indicate the environment the player is currently in, there will be small squares drawn like the environment itself. For example, if the player is in a forest this is what he will see.  
   
 Foto Forest
   
-##Tools  
+## Tools  
   
 All the pixel art will be drawn using the Aseprite editor and Photoshop will be used to make the final sprite sheets of every character and the items.  
   
@@ -36,6 +36,6 @@ Fotos Aseprite i Photoshop
 The font that we will be using for this game is the **8-bit Limit Font**.
   
   
-###Avatars concept art  
+### Avatars concept art  
   
 Fotos concept art 
