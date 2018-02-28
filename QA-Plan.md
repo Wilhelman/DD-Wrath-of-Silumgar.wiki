@@ -21,7 +21,7 @@ To store all the problems we find we'll use the Issues tool of Github version 1.
 # Bug Properties
 
 We’ll classify the problems we find with a scale of severity and priority. The severity scale will be separated in:
--Critical
+- **Critical:** It has a high negative impact over the game.
 - **High:** It has a negative impact over the game.
 - **Low:** It doesn't have a high impact over the game.
 - **Blocker:** It makes the game crash.
