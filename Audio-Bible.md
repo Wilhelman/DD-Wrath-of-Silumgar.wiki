@@ -1,3 +1,8 @@
+# Enemy list
+
+|Name|Image|Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
+|:-------:|:-----:|:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
+|Kobold|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Kobold.png)|6|5|5|4|4|7|3|2|40|
 
 # General Music Description
 
