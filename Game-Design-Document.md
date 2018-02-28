@@ -229,7 +229,18 @@ Each player has a predefined object that can be equipped both in the head and in
 ## Boots:
 | Name  | Image | Rarity level | Use| Stats |
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: |
-| Speed Boots  |  ![](http://dungeonsdragons.webcindario.com/bootspeed.gif) |All|  They increase the speed, which allows to have more probability of attacking before  |+10 Attack speed |
+| Speed Boots  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/SpeedBoots.png) |3|  It greatly improves agility and focus  | Speed++  Focus++ |  
+| Assasins Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/AssasinsBoots.png) |3|  It greatly improves agility and focus  | Speed++  Focus++ |
+| Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/Boots.png) |1|  It greatly improves agility and focus  | Speed++  Focus++ |
+| Fire Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/FireBoots.png) |2|  It greatly improves agility and focus  | Speed++  Focus++ |
+| Heavy Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/HeavyBoots.png) |2|  It greatly improves agility and focus  | Speed++  Focus++ |
+| Light Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/LightBoots.png) |2|  It greatly improves agility and focus  | Speed++  Focus++ |
+| Old Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/OldBoots.png) |1|  It greatly improves agility and focus  | Speed++  Focus++ |
+| Silver Boots|  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/SilverBoots.png) |2|  It greatly improves agility and focus  | Speed++  Focus++ |
+| Titanic Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/TitanicBoots.png) |3|  It greatly improves agility and focus  | Speed++  Focus++ |
+| Wise Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/WiseBoots.png) |2|  It greatly improves agility and focus  | Speed++  Focus++ |
+
+
 
 ## Arms:
 | Name  | Image | Characters| Use| Stats |
