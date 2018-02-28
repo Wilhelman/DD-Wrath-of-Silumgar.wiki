@@ -273,12 +273,75 @@ Each player has a predefined object that can be equipped both in the head and in
 ## Accessories:
 | Name  | Image | Characters| Use| Stats |
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: |
-| Brooch |  ![](http://dungeonsdragons.webcindario.com/brooch.gif) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
-| Bracelet   |  ![](http://dungeonsdragons.webcindario.com/bracelets.gif) |All| Increases the damage done by your physical attacks | +10 Damage in physical attacks |
-| Greaves  |  ![](http://dungeonsdragons.webcindario.com/anklet.gif) |Fighter, dwarf, thief|  Increases the damage of your special physical attacks | +5 Damage in special physical attacks |
-| Collar   |  ![](http://dungeonsdragons.webcindario.com/necklace.gif) |All| Less damage by magic attacks | +10 magic resist|
-| Orb  |  ![](http://dungeonsdragons.webcindario.com/orb.gif) |All| Can't be stunned | Power up | 
-| Earrings   |  ![](http://dungeonsdragons.webcindario.com/earring.gif) |Magician, elf, cleric| Increase the power of your magic attacks | +15 Damage in magic |  
+| Berserker Greaves |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/BerserkerGreaves.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Blue Orb |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/BlueOrb.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Choker Neclace |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/ChokerNeclace.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Dragon Bracelets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/DragonBracelet.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Ethereal Earrings |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/EtherealEarrings.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Luck Neclace |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/LuckNeclace.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Potara Earrings |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/PotaraEarrings.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Dragon Bracelets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/DragonBracelet.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Red Broock |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/RedBroock.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Red Orb |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/RedOrb.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Thief Brooch |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/ThiefBrooch.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+
+## Armor
+| Name  | Image | Rarity level| Use| Stats |
+| :-------------: | :-------------: |:-------------: |:-------------: |:-------------: | 
+| Archmage Cloak |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Armor/ArchmageCloak.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Coat Mail |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Armor/CoatMail.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Coat Scales |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Armor/CoatScales.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Coat Jade |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Armor/CoatJade.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Esmerald Armor |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Armor/EsmeraldArmor.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Gold Armor |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Armor/GoldArmor.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Leather Armor |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Armor/LeatherArmor.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Magic Cape |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Armor/MagicCape.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Silver Armor |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Armor/SilverArmor.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Worn Layer |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Armor/WornLayer.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+
+## Helvets  
+
+| Name  | Image | Rarity level| Use| Stats |
+| :-------------: | :-------------: |:-------------: |:-------------: |:-------------: | 
+| Apprentice Hat |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Helmets/ApprenticeHat.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Coat |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Helmets/Coat.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Diadem |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Helmets/Diadem.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Gold Helmet |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Helmets/GoldHelmet.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Hair Ribbon |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Helmets/HairRibbon.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Leather Helmet |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Helmets/LeatherHelmet.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Magician Hat |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Helmets/MagicianHat.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Miter |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Helmets/Miter.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Silver Helmet |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Helmets/SilverHelmet.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Worn Coat |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Helmets/WornCoat.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+
+## Shields
+
+| Name  | Image | Rarity level| Use| Stats |
+| :-------------: | :-------------: |:-------------: |:-------------: |:-------------: | 
+| Bones Shield |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Shields/BonesShield.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Bronze Shield |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Shields/BronzeShield.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Diamont Shield |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Shields/DiamontShield.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Dragon Scales Shield |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Shields/DragonScalesShield.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Heavy Shield |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Shields/HeavyShield.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Jade Shield |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Shields/JadeShield.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Mana Shield |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Shields/ManaShield.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Mirror Shield |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Shields/MirrorShield.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Normal Shield |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Shields/NormalShield.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Onyx Shield |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Shields/OnyxShield.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+
+## Weapons
+
+| Name  | Image | Rarity level| Use| Stats |
+| :-------------: | :-------------: |:-------------: |:-------------: |:-------------: | 
+| Bastard Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/BastardSword.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Fire Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/FireSword.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Ice Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/IceSword.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Lightning Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/LightningSword.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Long Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/LongSword.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Normal Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/NormalSword.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Short Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ShortSword.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Toxic Dagger |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+
 ## Treasures
 
 
