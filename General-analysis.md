@@ -13,19 +13,22 @@ Current competitors:
 
 **Release date**: 1/2/2018
 
-**Best peak(PC)**: 8386
+**Best peak(PC)**: 8.386
 
 ### - Slay The Spire:
+![](https://images.sftcdn.net/images/t_optimized,f_auto/p/90a6d62f-9fc7-44c6-89ff-4a8418bdd3cd/3462070077/slay-the-spire-3462070077.jpg)
 
 **Release date**: 15/11/2017
 
-**Best peak(PC)**: 33086
+**Best peak(PC)**: 33.086
 
 ### - South Park: The Fractured But Whole
+![](http://cdn.akamai.steamstatic.com/steam/apps/488790/header.jpg?t=1517996483)
+
 
 **Release date**: 16/10/2017
 
-**Total players(PC)**: 21609
+**Best peak(PC)**: 21.609
 
 **Strength**: South Park uses the humor like a game pillar.
 
