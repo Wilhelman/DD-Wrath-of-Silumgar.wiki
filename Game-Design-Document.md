@@ -202,6 +202,20 @@ If instead of a Kobold we have an ally, we will follow the same steps except for
 ## Dwarf
 ![](http://www.arcadequartermaster.com/ddsom/picdimsdale.png)
 
+|Attack|Tier|Icon|Description|
+|:---------:|:---------:|:---------:|:---------:|
+|Axe Slash|1||Deals physical damage based on strength|
+|Morale Boost|2||Small boost to strength and intelligence for 2 turns on an ally |
+|Double Edged Axe|2||Deals 2 axe strikes but lowers the Dwarf magical and physical defenses for 1 turn|
+|Dwarfs Wrath|2||Lowers remaining health by half boosting dexterity by a lot for 2 turns|
+|Morale Boost +|3||Strengthens Morale Boost making it last for 3 turns|
+|Double Edged Axe +|3||Strengthens Double Edged Axe to deal 3 attacks|
+|Dwarfs Wrath +|3|||
+|Raging Mock|4|Anger enemy decreasing its judgement, strength and intelligence||
+|Meteor|4||Throws enormous rock to an enemy and also hits adjacent positions with big physical damage|
+|Counter|4|The Dwarf gets ready for the next attack and protects from it while reflecting back some of the damage too|
+
+
 | Best Weapons  | HP |  Spells |
 | :-------------: | :-------------:| :-------------: |
 | Hand Axe, Shield, Two-Handed Ax | 300 | Consecration, Protection hand, Blessing of heores, Hand of justice, Sacred cholera, Heroic coup  |
