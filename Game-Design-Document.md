@@ -243,7 +243,7 @@ Each player has a predefined object that can be equipped both in the head and in
 
 
 ## Arms:
-| Name  | Image | Characters| Use| Stats |
+| Name  | Image | Rarity level| Use| Stats |
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: |
 | Captain Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/CaptainsBracelets.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
 | Cloth Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/ClothBracelet.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
@@ -254,17 +254,21 @@ Each player has a predefined object that can be equipped both in the head and in
 | Leather Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/LeatherBracelets.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
 | Ligtweight Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/LigtweightBracelets.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
 | Luck Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/LuckBracelet.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
-| Silver Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/SilverBracelets.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
+| Silver Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/SilverBracelets.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |  
+
 ## Hands:
-| Name  | Image | Characters| Use| Stats |
+| Name  | Image | Rarity level| Use| Stats |
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: | 
-| Protection Ring  |  ![](http://dungeonsdragons.webcindario.com/ringprotection.gif) |All| Less damage |+5 Armor, +5 Magic resist |
-| Ring of Protection Against Evil  |  ![](http://dungeonsdragons.webcindario.com/ringpfe.gif) |Cleric| Delete all skeletons and zombies  | Power up |
-| Reject Spells Ring  |  ![](http://dungeonsdragons.webcindario.com/ringfireresistance.gif) |All| It can not be damaged by spells made by enemy bosses | 
-| Fire Resistance Ring   |  ![](http://dungeonsdragons.webcindario.com/ringprotection.gif) |All| Less damage by fire | +10 Defense in fire Attacks|
-| Fire Rod  |  ![](http://dungeonsdragons.webcindario.com/rodfire.gif) |All| Increase the damage caused by your fire attacks | +7 Damage in fire attacks|  
-| Ice Rod  |  ![](http://dungeonsdragons.webcindario.com/rodcold.gif) |All| Increase the damage caused by your ice attacks | +7 Damage in ice attacks|
-| Lightning Rod   |  ![](http://dungeonsdragons.webcindario.com/rodlightning.gif) |All| Increases the damage caused by your lightning attacks|  +7 Damage in lightning attacks |
+| Amber Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/AmberRing.png) |All| Less damage |+5 Armor, +5 Magic resist |
+| Amethyst Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/AmethystRing.png) |All| Less damage |+5 Armor, +5 Magic resist |
+| Bones Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/BonesRing.png) |All| Less damage |+5 Armor, +5 Magic resist |
+| Broken Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/BrokenRing.png) |All| Less damage |+5 Armor, +5 Magic resist |
+| Bronze Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/BronzeRing.png) |All| Less damage |+5 Armor, +5 Magic resist |
+| Esmerald Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/EsmeraldRing.png) |All| Less damage |+5 Armor, +5 Magic resist |
+| Gold Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/GoldRing.png) |All| Less damage |+5 Armor, +5 Magic resist |
+|Sapphire Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/SapphireRing.png) |All| Less damage |+5 Armor, +5 Magic resist |
+| Topaz Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/TopazRing.png) |All| Less damage |+5 Armor, +5 Magic resist |
+
 
 ## Accessories:
 | Name  | Image | Characters| Use| Stats |
