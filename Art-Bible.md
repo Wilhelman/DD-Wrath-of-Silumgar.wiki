@@ -1,4 +1,4 @@
-Next we are going to explain how the art will be in our game.  
+Next we are going to explain how the art will be in our game but first of all, you can find the art [here](https://github.com/Wilhelman/DD-Shadow-over-Mystara/tree/master/docs/wiki_sources/Art).  
   
 The art will be pixel art, for we are trying to keep the same style of the previous D&D game, Tower Of Doom, but we have added some features that we will further explain next.  
   
