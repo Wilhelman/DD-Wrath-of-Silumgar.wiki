@@ -245,7 +245,16 @@ Each player has a predefined object that can be equipped both in the head and in
 ## Arms:
 | Name  | Image | Characters| Use| Stats |
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: |
-| Ogro Power Gauntlets |  ![](http://dungeonsdragons.webcindario.com/gauntlets.gif) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
+| Captain Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/CaptainsBracelets.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
+| Cloth Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/ClothBracelet.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
+| Dragon Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/DragonBracelets.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
+| Esmerald Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/EsmeraldBracelets.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
+| Gold Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/GoldBracelets.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
+| Heavy Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/HeavyBracelets.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
+| Leather Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/LeatherBracelets.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
+| Ligtweight Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/LigtweightBracelets.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
+| Luck Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/LuckBracelet.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
+| Silver Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/SilverBracelets.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
 ## Hands:
 | Name  | Image | Characters| Use| Stats |
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: | 
