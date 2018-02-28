@@ -42,7 +42,7 @@ The font that we will be using for this game is the **8-bit Limit Font**.
   
 ### Avatars concept art  
   
-- [D&D_dwarf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/D%26D_dwarf.png)  
-- [D&D_fighter](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/D%26D_fighter.png)  
-- [D&D_elf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/D%26D_elf.png)  
-- [D&D_cleric](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/D%26D_cleric.png)  
+- [Dwarf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/D%26D_dwarf.png)  
+- [Fighter](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/D%26D_fighter.png)  
+- [Elf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/D%26D_elf.png)  
+- [Cleric](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/D%26D_cleric.png)  
