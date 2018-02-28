@@ -24,10 +24,10 @@ To store all the problems we find we'll use the Issues tool of Github version 1.
 
 We’ll classify the problems we find with a scale of severity and priority. The severity scale will be separated in:
 -Critical
-- **High**
-- **Low**
-- **Blocker**
-- **Trivial**
+- **High:** It has a negative impact over the game.
+- **Low:** It doesn't have a high impact over the game.
+- **Blocker:** It makes the game crash.
+- **Trivial:** It has 0 impact over the game or the player.
 
 The priority scale will be numbered from 1 to 5, where 5 will be the less important to solve and 1 the problems that must be solved immediately.
 
