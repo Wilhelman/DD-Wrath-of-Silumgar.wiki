@@ -220,14 +220,14 @@ If instead of a Kobold we have an ally, we will follow the same steps except for
 
 # Equip
 Each character can change their clothing as they progress through the story. These changes help the stats of the player who dresses them to increase different attributes.
-Most beads can be equipped for all classes, but some as shields or weapons are defined for certain classes.
+All objects can be equipped for all classes
 ![](http://dungeonsdragons.webcindario.com/equipo.png)
 
 In the following table you can see different items with the use they give:
 ## Head & Body:
-Each player has a predefined object that can be equipped both in the head and in the body. This can not be changed at any time.
+Each player has a predefined object that can be equipped both in the head and in the body. This can be changed at any time.
 ## Boots:
-| Name  | Image | Characters| Use| Stats |
+| Name  | Image | Rarity level | Use| Stats |
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: |
 | Speed Boots  |  ![](http://dungeonsdragons.webcindario.com/bootspeed.gif) |All|  They increase the speed, which allows to have more probability of attacking before  |+10 Attack speed |
 
