@@ -164,14 +164,14 @@ If instead of a Kobold we have an ally, we will follow the same steps except for
 |:---------:|:---------:|:---------:|:---------:|
 |Mace Hit|1||Swings the mace to hit enemies based on strength|
 |Heal|2||Heals an ally or himself based on intelligence|
-|Heal +|3||Strengthens heal giving mana to the targeted ally|
-|Blessing|4||Blessing that heals some health to all allies based on intelligence|
 |Light Strike|2||Hits enemy with a magic attack based on intelligence|
+|Mace Throw|2||Throws mace at an enemy dealing damage based on strength|
+|Heal +|3||Strengthens Heal giving mana to the targeted ally|
 |Light Strike +|3||Empowers Light Strike to reduce the magic defense of the enemy by 25% for 2 turns|
+|Mace Throw +|3||Strengthens Mace Throw making it bounce dealing a total of 3 hits|
+|Blessing|4||Blessing that heals some health to all allies based on intelligence|
 |Harden Skin|4||Hardens skin as tough as stone to gain a big boost to physical defense and strength|
-|Mace Throw|2|||
-|Mace Throw +|3|||
-|Clarity|4|||
+|Clarity|4||Purifies party removing all debuffs|
 
 | Best Weapons  | HP | Mana | Spells |
 | :-------------: | :-------------:| :-------------: |:-------------:|
