@@ -33,7 +33,9 @@ Foto Forest
   
 All the pixel art will be drawn using the Aseprite editor and Photoshop will be used to make the final sprite sheets of every character and the items.  
   
-Fotos Aseprite i Photoshop  
+![Aseprite](http://haxeflixel.2dgames.jp/index.php?Aseprite)  
+  
+![Photoshop](https://www.arquiparados.com/t525-curso-tutorial-de-adobe-photoshop-en-espanol-aprende-desde-cero)  
   
 The font that we will be using for this game is the **8-bit Limit Font**.
   
