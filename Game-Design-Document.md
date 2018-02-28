@@ -227,51 +227,52 @@ In the following table you can see different items with the use they give:
 ## Head & Body:
 Each player has a predefined object that can be equipped both in the head and in the body. This can be changed at any time.
 ## Boots:
-| Name  | Image | Rarity level | Use| Stats |
+| Name  | Image | Rarity level | Passive | Stats |
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: |
-| Speed Boots  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/SpeedBoots.png) |3|  It greatly improves agility and focus  | Speed++  Focus+ |  
-| Assasins Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/AssasinsBoots.png) |3|  It improves the dexterity and probability of critical hit  | Dexteity+ Critical+5% |
-| Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/Boots.png) |1|  It improves the physical defense  | Physical defense+ |
-| Fire Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/FireBoots.png) |1|  It reduce the physical defense and the magic defenseb but greatly improves the agility  | Physical defense- Magic defense-  Agility++ |
-| Heavy Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/HeavyBoots.png) |2|  It greatly improves the physical defense and the magic defense but reduces a lot the agility  | Physical defense+ Magic defense+  Agility-- |
-| Light Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/LightBoots.png) |2|  It improves your luck  | Luck+ First attack+10% |
-| Old Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/OldBoots.png) |1|  It improves physical defense but reduces agility | Physical defense+ Agility- |
-| Silver Boots|  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/SilverBoots.png) |2|  It improves constitution and strength  | Constituion+ Strength+ |
-| Titanic Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/TitanicBoots.png) |3| It gratly improves constitution but reduces agility  | Constituion++ Agility+ |
-| Wise Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/WiseBoots.png) |2|  It greatly improves focus but reduces agility  | Focus++ Agility- |
+| Speed Boots  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/SpeedBoots.png) |3|  none | Speed++  Focus+ |  
+| Assasins Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/AssasinsBoots.png) |3|  none  | Dexteity+ Critical+5% |
+| Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/Boots.png) |1|    | Physical defense+ |
+| Fire Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/FireBoots.png) |1| none | Physical defense- Magic defense-  Agility++ |
+| Heavy Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/HeavyBoots.png) |2| none | Physical defense+ Magic defense+  Agility-- |
+| Light Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/LightBoots.png) |2| 10% to attack first | Luck+ |
+| Old Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/OldBoots.png) |1|  none | Physical defense+ Agility- |
+| Silver Boots|  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/SilverBoots.png) |2|  none  | Constituion+ Strength+ |
+| Titanic Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/TitanicBoots.png) |3| none  | Constituion++ Agility+ |
+| Wise Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/WiseBoots.png) |2|  none  | Focus++ Agility- |
 
 
 
 ## Arms:
-| Name  | Image | Rarity level| Use| Stats |
+| Name  | Image | Rarity level| Passive | Stats |
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: |
-| Captain Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/CaptainsBracelets.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
-| Cloth Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/ClothBracelet.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
-| Dragon Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/DragonBracelets.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
-| Esmerald Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/EsmeraldBracelets.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
-| Gold Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/GoldBracelets.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
-| Heavy Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/HeavyBracelets.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
-| Leather Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/LeatherBracelets.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
-| Ligtweight Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/LigtweightBracelets.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
-| Luck Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/LuckBracelet.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |
-| Silver Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/SilverBracelets.png) |All| Increases the damage of your physical attacks  | +5 Physical attacks |  
+| Captain Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/CaptainsBracelets.png) |All| none  | +5 Physical attacks |
+| Cloth Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/ClothBracelet.png) |All| none  | +5 Physical attacks |
+| Dragon Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/DragonBracelets.png) |All| none  | +5 Physical attacks |
+| Esmerald Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/EsmeraldBracelets.png) |All| none  | +5 Physical attacks |
+| Gold Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/GoldBracelets.png) |All| none  | +5 Physical attacks |
+| Heavy Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/HeavyBracelets.png) |All| none  | +5 Physical attacks |
+| Leather Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/LeatherBracelets.png) |All| none  | +5 Physical attacks |
+| Ligtweight Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/LigtweightBracelets.png) |All| none  | +5 Physical attacks |
+| Luck Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/LuckBracelet.png) |All| none  | +5 Physical attacks |
+| Silver Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/SilverBracelets.png) |All| none  | +5 Physical attacks |  
 
 ## Hands:
-| Name  | Image | Rarity level| Use| Stats |
+| Name  | Image | Rarity level| Passive | Stats |
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: | 
-| Amber Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/AmberRing.png) |All| Less damage |+5 Armor, +5 Magic resist |
-| Amethyst Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/AmethystRing.png) |All| Less damage |+5 Armor, +5 Magic resist |
-| Bones Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/BonesRing.png) |All| Less damage |+5 Armor, +5 Magic resist |
-| Broken Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/BrokenRing.png) |All| Less damage |+5 Armor, +5 Magic resist |
-| Bronze Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/BronzeRing.png) |All| Less damage |+5 Armor, +5 Magic resist |
-| Esmerald Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/EsmeraldRing.png) |All| Less damage |+5 Armor, +5 Magic resist |
-| Gold Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/GoldRing.png) |All| Less damage |+5 Armor, +5 Magic resist |
-|Sapphire Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/SapphireRing.png) |All| Less damage |+5 Armor, +5 Magic resist |
-| Topaz Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/TopazRing.png) |All| Less damage |+5 Armor, +5 Magic resist |
+| Amber Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/AmberRing.png) |All| none |+5 Armor, +5 Magic resist |
+| Amethyst Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/AmethystRing.png) |All| none |+5 Armor, +5 Magic resist |
+| Bones Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/BonesRing.png) |All| none |+5 Armor, +5 Magic resist |
+| Broken Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/BrokenRing.png) |All| none |+5 Armor, +5 Magic resist |
+| Bronze Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/BronzeRing.png) |All| none |+5 Armor, +5 Magic resist |
+| Esmerald Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/EsmeraldRing.png) |All| extra mana regeneration |+5 Armor, +5 Magic resist |
+| Gold Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/GoldRing.png) |All| none |+5 Armor, +5 Magic resist |
+|Sapphire Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/SapphireRing.png) |All| none |+5 Armor, +5 Magic resist |
+| Topaz Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/TopazRing.png) |All| more life regenetarion out of combat |+5 Armor, +5 Magic resist |
+| Red Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/RedRing.png) |All| none |+5 Armor, +5 Magic resist |
 
 
 ## Accessories:
-| Name  | Image | Characters| Use| Stats |
+| Name  | Image | Characters| Passive | Stats |
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: |
 | Berserker Greaves |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/BerserkerGreaves.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
 | Blue Orb |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/BlueOrb.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
