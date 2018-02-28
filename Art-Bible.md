@@ -8,11 +8,11 @@ We talked about the art being similar to the previous D&D game but that's only w
   
 To make this avatars, first we're going to need the concept art of the characters to serve as a guideline for the smaller versions. This is an example:  
   
-![D&D_dwarf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/D%26D_dwarf.png)   
+![D&D_dwarf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art/Concept%20Art/D%26D_dwarf.png)   
   
 And using this as a model we get something like this  
   
-![dwarf_avatar](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/dwarf_avatar.png)  
+![dwarf_avatar](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art/Wiki_images/dwarf_avatar.png)  
   
 The small versions of the avatars must not be bigger than 32x32 pixels and have to be drawn from the side.  
 These small versions should also have an idle animation and a walking animation.  
@@ -27,22 +27,22 @@ The camera in our game will use an isometric view and when travelling through th
   
 To indicate the environment the player is currently in, there will be small squares drawn like the environment itself. For example, if the player is in a forest this is what he will see.  
   
-Foto Forest
+![forest_minimap](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art/Wiki_images/forest_minimap.png)  
   
 ## Tools  
   
 All the pixel art will be drawn using the Aseprite editor and Photoshop will be used to make the final sprite sheets of every character and the items.  
   
-![aseprite_logo](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/aseprite_logo.png)  
+![aseprite_logo](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art/Wiki_images/aseprite_logo.png)  
   
-![photoshop_logo](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/photoshop_logo.jpg)  
+![photoshop_logo](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art/Wiki_images/photoshop_logo.jpg)  
   
 The font that we will be using for this game is the **8-bit Limit Font**.
   
   
 ### Avatars concept art  
   
-- [Dwarf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/D%26D_dwarf.png)  
-- [Fighter](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/D%26D_fighter.png)  
-- [Elf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/D%26D_elf.png)  
-- [Cleric](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/D%26D_cleric.png)  
+- [Dwarf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art/Concept%20Art/D%26D_dwarf.png)  
+- [Fighter](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art/Concept%20Art/D%26D_fighter.png)  
+- [Elf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art/Concept%20Art/D%26D_elf.png)  
+- [Cleric](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art/Concept%20Art/D%26D_cleric.png)  
