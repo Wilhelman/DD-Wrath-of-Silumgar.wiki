@@ -37,10 +37,12 @@ All the pixel art will be drawn using the Aseprite editor and Photoshop will be 
   
 ![photoshop_logo](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art/Wiki_images/photoshop_logo.jpg)  
   
+### Fonts  
+  
 The font that we will be using for this game is the **8-bit Limit Font**.
   
   
-### Avatars concept art  
+## Avatars concept art  
   
 - [Dwarf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art/Concept%20Art/D%26D_dwarf.png)  
 - [Fighter](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art/Concept%20Art/D%26D_fighter.png)  
