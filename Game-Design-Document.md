@@ -278,7 +278,7 @@ Each player has a predefined object that can be equipped both in the head and in
 | Blue Orb |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/BlueOrb.png) |2| none | intelligence , mana  |
 | Choker Neclace |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/ChokerNeclace.png) |3| none | luck+++ magical resistance- physical resistance - |
 | Dragon Bracelets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/DragonBracelet.png) |1| none | physiscal resistance   magical resistance |
-| Ethereal Earrings |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/EtherealEarrings.png) |Magician, elf, cleric| none | +5 Damage in magic |
+| Ethereal Earrings |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/EtherealEarrings.png) |1| none | focus  intelligence |
 | Luck Neclace |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/LuckNeclace.png) |2| none | focus  intelligence |
 | Potara Earrings |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/PotaraEarrings.png) |1| none | lucky dexterity |
 | Dragon Bracelets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/DragonBracelet.png) |3| none | magical resistance + physical resistance + |
