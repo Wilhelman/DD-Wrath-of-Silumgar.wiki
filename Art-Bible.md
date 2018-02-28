@@ -42,4 +42,7 @@ The font that we will be using for this game is the **8-bit Limit Font**.
   
 ### Avatars concept art  
   
-Fotos concept art 
+- [Dwarf](https://drive.google.com/open?id=1fDbX_008vfIZT8eNN6CrHr1LxKZ3wGJR)  
+- [Fighter](https://drive.google.com/open?id=18w96efqQJXfSwSnh00IWIlSJIdM-Dfh8)  
+- [Elf](https://drive.google.com/open?id=1XYWmkJGTuFW3agYpOm37j8prDwJvVHu1)  
+- [Cleric](https://drive.google.com/open?id=1i4hcRaUOYNo9PzMbFx0d4SaLRmTlzpgo)  
