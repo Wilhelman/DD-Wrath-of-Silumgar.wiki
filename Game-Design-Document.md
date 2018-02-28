@@ -231,6 +231,21 @@ If instead of a Kobold we have an ally, we will follow the same steps except for
 ## Elf
 ![](http://www.arcadequartermaster.com/ddsom/piclucia.png)
 
+
+|Attack|Tier|Icon|Description|
+|:---------:|:---------:|:---------:|:---------:|
+|Slash|1||Deals damage based on strength|
+|Seeds of Life|2||Casts 2 magic life balls that heal an ally or damage an enemy based  on intelligence|
+|Fireball|2||Big fire spell that hits 2 enemies with damage based on intelligence and has a chance to burn them|
+|Lightning Bolt|2||Strikes an enemy with an electrical attack based on intelligence that has a chance to stun them|
+|Seeds of Life +|3||Empowers Seeds of Life to throw a 3rd life ball|
+|Fireball +|3||Empowers Fireball to deal greater damaga and have a higher chance to burn enemies|
+|Lightning Bolt +|3||Strenghtens Lightning Bolt to deal higher damage and increase the chance to stun|
+|Revive|4||Casts a powerfull spell to bring back from the dead an ally with a small amount of health|
+|Blizzard|4||Calls forth a strong blizzard that deals damage in area based on intelligence and lowers all enemies agility|
+|Fire Djiin|4||Summons the Fire Djiin to deal damage based on intelligence and burns an enemy|
+
+
 | Best Weapons  | HP | Mana | Spells |
 | :-------------: | :-------------:| :-------------: |:-------------:|
 | Sword | 150| 250 |Magic Missile, Invisibility, Fireball, Lightning Bolt, Haste, Ice Storm, Polymorph Other, Conjure Elemental|
