@@ -8,11 +8,11 @@ We talked about the art being similar to the previous D&D game but that's only w
   
 To make this avatars, first we're going to need the concept art of the characters to serve as a guideline for the smaller versions. This is an example:  
   
-![D&D_dwarf](https://drive.google.com/open?id=1fDbX_008vfIZT8eNN6CrHr1LxKZ3wGJR)   
+![D&D_dwarf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/D%26D_dwarf.png)   
   
 And using this as a model we get something like this  
   
-![dwarf_avatar](https://drive.google.com/open?id=1grgygUi1qllKme1riPY_K-zdA_VqzdLE)  
+![dwarf_avatar](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/dwarf_avatar.png)  
   
 The small versions of the avatars must not be bigger than 32x32 pixels and have to be drawn from the side.  
 These small versions should also have an idle animation and a walking animation.  
@@ -33,16 +33,16 @@ Foto Forest
   
 All the pixel art will be drawn using the Aseprite editor and Photoshop will be used to make the final sprite sheets of every character and the items.  
   
-![Aseprite](http://haxeflixel.2dgames.jp/index.php?Aseprite)  
+![aseprite_logo](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/aseprite_logo.png)  
   
-![Photoshop](https://www.arquiparados.com/t525-curso-tutorial-de-adobe-photoshop-en-espanol-aprende-desde-cero)  
+![photoshop_logo](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/photoshop_logo.jpg)  
   
 The font that we will be using for this game is the **8-bit Limit Font**.
   
   
 ### Avatars concept art  
   
-- [Dwarf](https://drive.google.com/open?id=1fDbX_008vfIZT8eNN6CrHr1LxKZ3wGJR)  
-- [Fighter](https://drive.google.com/open?id=18w96efqQJXfSwSnh00IWIlSJIdM-Dfh8)  
-- [Elf](https://drive.google.com/open?id=1XYWmkJGTuFW3agYpOm37j8prDwJvVHu1)  
-- [Cleric](https://drive.google.com/open?id=1i4hcRaUOYNo9PzMbFx0d4SaLRmTlzpgo)  
+- [D&D_dwarf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/D%26D_dwarf.png)  
+- [D&D_fighter](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/D%26D_fighter.png)  
+- [D&D_elf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/D%26D_elf.png)  
+- [D&D_cleric](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Art_wiki_images/D%26D_cleric.png)  
