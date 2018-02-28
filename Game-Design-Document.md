@@ -160,6 +160,19 @@ If instead of a Kobold we have an ally, we will follow the same steps except for
 
 ![](http://www.arcadequartermaster.com/ddsom/picgreldon.png)
 
+|Attack|Tier|Icon|Description|
+|:---------:|:---------:|:---------:|:---------:|
+|Mace Hit|1||Swings the mace to hit enemies based on strength|
+|Heal|2||Heals an ally or himself based on intelligence|
+|Heal +|3||Strengthens heal giving mana to the targeted ally|
+|Blessing|4||Blessing that heals some health to all allies based on intelligence|
+|Light Strike|2||Hits enemy with a magic attack based on intelligence|
+|Light Strike +|3||Empowers Light Strike to reduce the magic defense of the enemy by 25% for 2 turns|
+|Harden Skin|4||Hardens skin as tough as stone to gain a big boost to physical defense and strength|
+|Mace Throw|2|||
+|Mace Throw +|3|||
+|Clarity|4|||
+
 | Best Weapons  | HP | Mana | Spells |
 | :-------------: | :-------------:| :-------------: |:-------------:|
 | Mace, Shield | 200 | 200 | Bless, Hold Person, Continual Light, Striking, Cure Serious Wounds, Stick to Snakes, Cure Critical Wounds, Insect Plague, Holy Word, Earthquake|
