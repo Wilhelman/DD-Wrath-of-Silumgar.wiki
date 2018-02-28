@@ -259,32 +259,32 @@ Each player has a predefined object that can be equipped both in the head and in
 ## Hands:
 | Name  | Image | Rarity level| Passive | Stats |
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: | 
-| Amber Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/AmberRing.png) |All| none |+5 Armor, +5 Magic resist |
-| Amethyst Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/AmethystRing.png) |All| none |+5 Armor, +5 Magic resist |
-| Bones Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/BonesRing.png) |All| none |+5 Armor, +5 Magic resist |
-| Broken Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/BrokenRing.png) |All| none |+5 Armor, +5 Magic resist |
-| Bronze Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/BronzeRing.png) |All| none |+5 Armor, +5 Magic resist |
-| Esmerald Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/EsmeraldRing.png) |All| extra mana regeneration |+5 Armor, +5 Magic resist |
-| Gold Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/GoldRing.png) |All| none |+5 Armor, +5 Magic resist |
-|Sapphire Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/SapphireRing.png) |All| none |+5 Armor, +5 Magic resist |
-| Topaz Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/TopazRing.png) |All| more life regenetarion out of combat |+5 Armor, +5 Magic resist |
-| Red Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/RedRing.png) |All| none |+5 Armor, +5 Magic resist |
+| Amber Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/AmberRing.png) |1| none |strengh |
+| Amethyst Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/AmethystRing.png) |1| none |constitution |
+| Bones Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/BonesRing.png) |2| none |-constitution  agility |
+| Broken Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/BrokenRing.png) |1| none |-strengh  constitution |
+| Bronze Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/BronzeRing.png) |1| none |-physical resistance  strengh |
+| Esmerald Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/EsmeraldRing.png) |3| extra mana regeneration | intelligence+ dexterity   |
+| Gold Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/GoldRing.png) |2| none |lucky  constitution |
+|Sapphire Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/SapphireRing.png) |1| none | focus++ |
+| Topaz Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/TopazRing.png) |3| more life regenetarion out of combat | physical resistance  magical resistance |
+| Red Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/RedRing.png) |1| none | agility |
 
 
 ## Accessories:
 | Name  | Image | Characters| Passive | Stats |
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: |
-| Berserker Greaves |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/BerserkerGreaves.png) |Magician, elf, cleric| none | +5 Damage in magic |
-| Blue Orb |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/BlueOrb.png) |Magician, elf, cleric| none | +5 Damage in magic |
-| Choker Neclace |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/ChokerNeclace.png) |Magician, elf, cleric| none | +5 Damage in magic |
-| Dragon Bracelets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/DragonBracelet.png) |Magician, elf, cleric| none | +5 Damage in magic |
+| Berserker Greaves |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/BerserkerGreaves.png) |2| none | physical resistance  strengh+ |
+| Blue Orb |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/BlueOrb.png) |2| none | intelligence , mana  |
+| Choker Neclace |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/ChokerNeclace.png) |3| none | luck+++ magical resistance- physical resistance - |
+| Dragon Bracelets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/DragonBracelet.png) |1| none | physiscal resistance   magical resistance |
 | Ethereal Earrings |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/EtherealEarrings.png) |Magician, elf, cleric| none | +5 Damage in magic |
-| Luck Neclace |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/LuckNeclace.png) |Magician, elf, cleric| none | +5 Damage in magic |
-| Potara Earrings |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/PotaraEarrings.png) |Magician, elf, cleric| none | +5 Damage in magic |
-| Dragon Bracelets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/DragonBracelet.png) |Magician, elf, cleric| none | +5 Damage in magic |
-| Red Broock |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/RedBroock.png) |Magician, elf, cleric| none | +5 Damage in magic |
-| Red Orb |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/RedOrb.png) |Magician, elf, cleric| none | +5 Damage in magic |
-| Thief Brooch |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/ThiefBrooch.png) |Magician, elf, cleric| none | +5 Damage in magic |
+| Luck Neclace |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/LuckNeclace.png) |2| none | focus  intelligence |
+| Potara Earrings |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/PotaraEarrings.png) |1| none | lucky dexterity |
+| Dragon Bracelets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/DragonBracelet.png) |3| none | magical resistance + physical resistance + |
+| Red Broock |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/RedBroock.png) |1| +3% critical | strengh |
+| Red Orb |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/RedOrb.png) |1| none | constitution   life regeneration |
+| Thief Brooch |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/ThiefBrooch.png) |1| none | agility +  |
 
 ## Armor
 | Name  | Image | Rarity level| Use| Stats |
