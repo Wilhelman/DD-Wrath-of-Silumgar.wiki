@@ -245,16 +245,16 @@ Each player has a predefined object that can be equipped both in the head and in
 ## Arms:
 | Name  | Image | Rarity level| Passive | Stats |
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: |
-| Captain Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/CaptainsBracelets.png) |All| none  | +5 Physical attacks |
-| Cloth Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/ClothBracelet.png) |All| none  | +5 Physical attacks |
-| Dragon Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/DragonBracelets.png) |All| none  | +5 Physical attacks |
-| Esmerald Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/EsmeraldBracelets.png) |All| none  | +5 Physical attacks |
-| Gold Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/GoldBracelets.png) |All| none  | +5 Physical attacks |
-| Heavy Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/HeavyBracelets.png) |All| none  | +5 Physical attacks |
-| Leather Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/LeatherBracelets.png) |All| none  | +5 Physical attacks |
-| Ligtweight Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/LigtweightBracelets.png) |All| none  | +5 Physical attacks |
-| Luck Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/LuckBracelet.png) |All| none  | +5 Physical attacks |
-| Silver Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/SilverBracelets.png) |All| none  | +5 Physical attacks |  
+| Captain Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/CaptainsBracelets.png) |1| none  | Constitution++ |
+| Cloth Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/ClothBracelet.png) |1| none  | intelligence agility |
+| Dragon Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/DragonBracelets.png) |3| none  | magic resistance+, physical resistance+ |
+| Esmerald Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/EsmeraldBracelets.png) |3| focus regeneration+  | intelligence |
+| Gold Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/GoldBracelets.png) |2| none  | magic resistance  luck |
+| Heavy Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/HeavyBracelets.png) |1| none  | agility-  physical resistance |
+| Leather Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/LeatherBracelets.png) |2| none  | constitution  dexterity |
+| Ligtweight Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/LigtweightBracelets.png) |2| none  | agility+ strengh- |
+| Luck Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/LuckBracelet.png) |1| none  | magical resistance-  luck+ |
+| Silver Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/SilverBracelets.png) |3| none  | strengh+  constitution  physical resistance |  
 
 ## Hands:
 | Name  | Image | Rarity level| Passive | Stats |
@@ -274,17 +274,17 @@ Each player has a predefined object that can be equipped both in the head and in
 ## Accessories:
 | Name  | Image | Characters| Passive | Stats |
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: |
-| Berserker Greaves |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/BerserkerGreaves.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
-| Blue Orb |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/BlueOrb.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
-| Choker Neclace |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/ChokerNeclace.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
-| Dragon Bracelets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/DragonBracelet.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
-| Ethereal Earrings |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/EtherealEarrings.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
-| Luck Neclace |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/LuckNeclace.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
-| Potara Earrings |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/PotaraEarrings.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
-| Dragon Bracelets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/DragonBracelet.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
-| Red Broock |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/RedBroock.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
-| Red Orb |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/RedOrb.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
-| Thief Brooch |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/ThiefBrooch.png) |Magician, elf, cleric| Increases the damage done by your magic attacks | +5 Damage in magic |
+| Berserker Greaves |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/BerserkerGreaves.png) |Magician, elf, cleric| none | +5 Damage in magic |
+| Blue Orb |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/BlueOrb.png) |Magician, elf, cleric| none | +5 Damage in magic |
+| Choker Neclace |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/ChokerNeclace.png) |Magician, elf, cleric| none | +5 Damage in magic |
+| Dragon Bracelets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/DragonBracelet.png) |Magician, elf, cleric| none | +5 Damage in magic |
+| Ethereal Earrings |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/EtherealEarrings.png) |Magician, elf, cleric| none | +5 Damage in magic |
+| Luck Neclace |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/LuckNeclace.png) |Magician, elf, cleric| none | +5 Damage in magic |
+| Potara Earrings |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/PotaraEarrings.png) |Magician, elf, cleric| none | +5 Damage in magic |
+| Dragon Bracelets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/DragonBracelet.png) |Magician, elf, cleric| none | +5 Damage in magic |
+| Red Broock |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/RedBroock.png) |Magician, elf, cleric| none | +5 Damage in magic |
+| Red Orb |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/RedOrb.png) |Magician, elf, cleric| none | +5 Damage in magic |
+| Thief Brooch |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/ThiefBrooch.png) |Magician, elf, cleric| none | +5 Damage in magic |
 
 ## Armor
 | Name  | Image | Rarity level| Use| Stats |
