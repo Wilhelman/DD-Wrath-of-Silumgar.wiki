@@ -396,6 +396,104 @@ _\*SP or Silver Coins = 1 game currency, GP or Gold Coins = 5 SP_
 | Lich 2nd Phase | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/dd_balckdragon01.gif) | 6000 | none | none | SP x5, GP x3, Pouch(100 GP), Pouch(10 SP), Pouch(10GP) x3 | Body Charge 30, Claw 26, Tail Smash 26, Dragon Breath 34
 
 
+# Enemy list
+
+## Kobold
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Kobold.png)
+
+|Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
+|:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
+|6|5|5|4|4|7|3|2|40|
+
+### Attacks
+
+* Slash: Deals physical damage equal to strength.
+* Quick Stab: Deals physical damage equal to strength + 10 with a 5% probability of causing bleeding.
+* Jab: Deals physical damage equal to strength/2 with a 30% chance to stun.
+
+## Goblin
+
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Goblin.png) 
+
+|Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
+|:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
+|5|3|4|2|4|6|1|0|15|
+
+### Attacks
+
+* Axe Attack: Deals physical damage equal to strength.
+
+## Alchemist Goblin:
+
+![](http://www.arcadequartermaster.com/capcom/ddsom/enemy_goblin2.png)
+
+|Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
+|:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
+|5|5|4|4|4|6|2|1|25|
+
+### Attacks
+
+* Slash: Deals physical damage equal to strength.
+* Cooking Oil: Throws burning oil that deals magic damage equal to intelligence + 10 with a 25% chance to burn.
+
+## Heavy Goblin
+
+![](http://www.arcadequartermaster.com/capcom/ddsom/enemy_goblin3.png)
+
+|Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
+|:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
+|6|5|5|3|4|4|4|2|30|
+
+### Attacks
+
+* Axe Attack: Deals physical damage equal to strength.
+* Scoff: Small reduction to target strength for 2 turns.
+
+## Gnoll
+
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Gnoll%20lancer.png)
+
+|Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
+|:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
+|8|6|7|3|6|7|4|2|40|
+
+### Attacks
+
+* Axe Attack: Deals physical damage equal to strength.
+* Tackle: Deals physical damage equal to strength/2. Small reduction to target agility.
+
+## Gnoll Archer
+
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Gnoll%20archer.png)
+
+|Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
+|:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
+|7|6|6|4|6|7|2|2|60|
+
+### Attacks
+
+* Arrow Shot: Deals physical damage equal to strength.
+* Double Shot: Shoots twice on the same target dealing physical damage equal to 3/4*strength for each arrow.
+
+# Skeleton
+
+|Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
+|:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
+||||||||||
+
+### Attacks
+
+# Enemy
+
+|Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
+|:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
+||||||||||
+
+### Attacks
+
+**Explicar que small es 25% y normal 50%
+
+
 _All values are base and will be adjusted depending on the run difficulty and the moment of the game, (enemies at 1st map will not be the same as enemies later), and are subject to change in future testing._
 
 spells info: https://steamcommunity.com/sharedfiles/filedetails/?l=spanish&id=154984901
