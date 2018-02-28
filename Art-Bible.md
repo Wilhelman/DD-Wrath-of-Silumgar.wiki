@@ -8,9 +8,11 @@ We talked about the art being similar to the previous D&D game but that's only w
   
 To make this avatars, first we're going to need the concept art of the characters to serve as a guideline for the smaller versions. This is an example:  
   
-Foto_concept  
+![D&D_dwarf](https://drive.google.com/open?id=1fDbX_008vfIZT8eNN6CrHr1LxKZ3wGJR)   
   
-Foto_mini  
+And using this as a model we get something like this  
+  
+![dwarf_avatar](https://drive.google.com/open?id=1grgygUi1qllKme1riPY_K-zdA_VqzdLE)  
   
 The small versions of the avatars must not be bigger than 32x32 pixels and have to be drawn from the side.  
 These small versions should also have an idle animation and a walking animation.  
