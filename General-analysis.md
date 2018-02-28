@@ -7,7 +7,7 @@ Dungeons & Dragons: Shadow Over Mystara is a beat'em up mixed with RPG released 
 
 Current competitors:
 
-### - Final Fantasy XII:
+###  Final Fantasy XII:
 
 ![](https://i11b.3djuegos.com/juegos/13355/final_fantasy_xii_the_zodiac_age/fotos/ficha/final_fantasy_xii_the_zodiac_age-3924969.jpg)
 
@@ -15,14 +15,14 @@ Current competitors:
 
 **Best peak(PC)**: 8.386
 
-### - Slay The Spire:
+###  Slay The Spire:
 ![](https://images.sftcdn.net/images/t_optimized,f_auto/p/90a6d62f-9fc7-44c6-89ff-4a8418bdd3cd/3462070077/slay-the-spire-3462070077.jpg)
 
 **Release date**: 15/11/2017
 
 **Best peak(PC)**: 33.086
 
-### - South Park: The Fractured But Whole
+###  South Park: The Fractured But Whole
 ![](http://cdn.akamai.steamstatic.com/steam/apps/488790/header.jpg?t=1517996483)
 
 
@@ -35,18 +35,22 @@ Current competitors:
 
 Future competitors:
 
-- Adventure Time: Pirates Of The Enchiridion:
+### Adventure Time: Pirates Of The Enchiridion:
 
 
 ![](https://i11b.3djuegos.com/juegos/15448/hora_de_aventuras_piratas_de_enchiridi_n/fotos/ficha/hora_de_aventuras_piratas_de_enchiridi_n-3909145.jpg)
-- Ash of Gods:
+
+**Release date**: 2018
+### Ash of Gods:
 
 ![](https://i11b.3djuegos.com/juegos/14922/ash_of_gods/fotos/ficha/ash_of_gods-3737077.jpg)
 
-- Atelier Lydie & Suelle:
-
+**Release date**: March 2018 
+### Atelier Lydie & Suelle:
 
 ![](https://i11b.3djuegos.com/juegos/15262/atelier_lydie__suelle/fotos/ficha/atelier_lydie__suelle-3838317.jpg)
+
+**Release date**: 30 March 2018
 
 ## Technical profile  
   
