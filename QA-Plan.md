@@ -18,3 +18,21 @@ A part of using those releases to search for bugs we’ll use them also to balan
 
 # Software Used
 
+To store all the problems we find we'll use the Issues tool of Github version 1.0.13
+
+# Bug Properties
+
+We’ll classify the problems we find with a scale of severity and priority. The severity scale will be separated in:
+-Critical
+- **High**
+- **Low**
+- **Blocker**
+- **Trivial**
+
+The priority scale will be numbered from 1 to 5, where 5 will be the less important to solve and 1 the problems that must be solved immediately.
+
+We’ll also note how to reproduce the bug, the test used to find it and how often it appears in the game.
+
+# Milestone Delivery Protocol
+
+About 5 days before every milestone we’ll make a release that will be tested as all the others but we’ll also ask for external testing, with the objectives of finding all the problems we can to be able to solve them before the date we have to accomplish the milestone.
