@@ -38,3 +38,7 @@ We’ll also note how to reproduce the bug, the test used to find it and how oft
 About 5 days before every milestone we’ll make a release that will be tested as all the others, but we’ll also ask for external testing, with the objectives of finding all the problems we can to be able to solve them before the date we have to accomplish the milestone.
 
 As with the problems of all the releases we'll list them the same way so we can have all of them documentated.
+
+# Quality Testing
+
+To make that the game is fun we’ll ask for feedback in all the external testing and we’ll have in count all the Acceptation Test results to see if it has the effect we want over the players. We’ll give a high importance to this part, cause we know that the fun factor is very important in videogames, so we want to make it as fun as possible.
