@@ -15,12 +15,20 @@ Current competitors:
 
 **Best peak(PC)**: 8.386
 
+**Strength**: It is a well-known saga, for which it is difficult to stand out in this genre.
+
+**Defects**: Users who play it every day are few.
+
 ###  Slay The Spire:
 ![](https://images.sftcdn.net/images/t_optimized,f_auto/p/90a6d62f-9fc7-44c6-89ff-4a8418bdd3cd/3462070077/slay-the-spire-3462070077.jpg)
 
 **Release date**: 15/11/2017
 
 **Best peak(PC)**: 33.086
+
+**Strength**: Originality, leaves the traditional.
+
+**Defects**: Short, a bit repetitive and some stats are unbalanced.
 
 ###  South Park: The Fractured But Whole
 ![](http://cdn.akamai.steamstatic.com/steam/apps/488790/header.jpg?t=1517996483)
@@ -32,25 +40,39 @@ Current competitors:
 
 **Strength**: South Park uses the humor like a game pillar.
 
+**Defects**: Users who play it every day are few.
+
 
 Future competitors:
 
 ### Adventure Time: Pirates Of The Enchiridion:
 
-
 ![](https://i11b.3djuegos.com/juegos/15448/hora_de_aventuras_piratas_de_enchiridi_n/fotos/ficha/hora_de_aventuras_piratas_de_enchiridi_n-3909145.jpg)
 
 **Release date**: 2018
+
+**Strength**: It has many followers.
+
+**Defects**: Being a young audience maybe bored fast.
 ### Ash of Gods:
 
 ![](https://i11b.3djuegos.com/juegos/14922/ash_of_gods/fotos/ficha/ash_of_gods-3737077.jpg)
 
 **Release date**: March 2018 
+
+**Strength**: Good plot and replayable.
+
+**Defects**: It is not well known.
+
 ### Atelier Lydie & Suelle:
 
 ![](https://i11b.3djuegos.com/juegos/15262/atelier_lydie__suelle/fotos/ficha/atelier_lydie__suelle-3838317.jpg)
 
 **Release date**: 30 March 2018
+
+**Strength**: In Japan he has many followers.
+
+**Defects**: Outside of Japan, gender does not triumph so much.
 
 ## Technical profile  
   
