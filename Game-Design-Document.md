@@ -170,7 +170,7 @@ If instead of a Kobold we have an ally, we will follow the same steps except for
 |Light Strike +|3||Empowers Light Strike to reduce the magic defense of the enemy by 25% for 2 turns|
 |Mace Throw +|3||Strengthens Mace Throw making it bounce dealing a total of 3 hits|
 |Blessing|4||Blessing that heals some health to all allies based on intelligence|
-|Harden Skin|4||Hardens skin as tough as stone to gain a big boost to physical defense and strength|
+|Harden Skin|4||Hardens skin as tough as stone to gain a big boost to physical defense, intelligence and strength|
 |Clarity|4||Purifies party removing all debuffs|
 
 | Best Weapons  | HP | Mana | Spells |
@@ -207,13 +207,13 @@ If instead of a Kobold we have an ally, we will follow the same steps except for
 |Axe Slash|1||Deals physical damage based on strength|
 |Morale Boost|2||Small boost to strength and intelligence for 2 turns on an ally |
 |Double Edged Axe|2||Deals 2 axe strikes but lowers the Dwarf magical and physical defenses for 1 turn|
-|Dwarfs Wrath|2||Lowers remaining health by half boosting dexterity by a lot for 2 turns|
+|Dwarfs Wrath|2||Lowers remaining health by half boosting dexterity for 2 turns|
 |Morale Boost +|3||Strengthens Morale Boost making it last for 3 turns|
 |Double Edged Axe +|3||Strengthens Double Edged Axe to deal 3 attacks|
-|Dwarfs Wrath +|3|||
+|Dwarfs Wrath +|3||Strengthens Dwarfs Wrath boosting even more dexterity and lasting 3 turns|
 |Raging Mock|4||Anger enemy decreasing its judgement, strength and intelligence||
 |Meteor|4||Throws enormous rock to an enemy and also hits adjacent positions with big physical damage|
-|Counter|4||The Dwarf gets ready for the next attack and protects from it while reflecting back some of the damage too|
+|Counter|4||The Dwarf gets ready for the next attacks and protects from all the damage this turn while reflecting back some of the damage too|
 
 
 | Best Weapons  | HP |  Spells |
