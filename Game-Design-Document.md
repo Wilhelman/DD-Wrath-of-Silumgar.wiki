@@ -507,11 +507,11 @@ Each player has a predefined object that can be equipped both in the head and in
 * Abyssal Sphere(0): Deal magical damage equal to intelligence * 3 + 50 and lowers defenses by a little.
 
 
-## Enemy
+## Lich (2nd phase)
 
 |Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
 |:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
-||||||||||
+|30|1000|10|40|20|20|18|20|70|
 
 ### Attacks
 
