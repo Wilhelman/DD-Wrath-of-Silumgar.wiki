@@ -8,6 +8,13 @@ The overall structure of the application is:
 
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/MainMenu.png)
 
+##Pause menu
+In the pause menu we can see the items of every character. We can also se his level and go to some other menus. All menus you can open will be shown at the right of the screen.
+
+If we go into inventory we'll navigate through the inventory icons (at the middle of the screen) and if we have our selector over some item, at the right of the screen we'll see the description of the item.
+
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/loot_menu_prototype.png)
+
 ### Menu
 
 Menu have 5 buttons with text:  
