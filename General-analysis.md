@@ -43,7 +43,7 @@ Current competitors:
 **Defects**: Users who play it every day are few.
 
 
-Future competitors:
+#Future competitors:
 
 ### Adventure Time: Pirates Of The Enchiridion:
 
@@ -70,7 +70,7 @@ Future competitors:
 
 **Release date**: 30 March 2018
 
-**Strength**: In Japan he has many followers.
+**Strength**: In Japan has many followers.
 
 **Defects**: Outside of Japan, gender does not triumph so much.
 
@@ -156,11 +156,11 @@ Dungeons & dragons: Shadows over mystara is an arcade game developed and publish
 ### Versions of the game
 #### Dungeons & dragons collection
 
-In 1999 Capcom compiled both Dungeons & dragons games for the Sega Saturn. It was released only for Japan. The games are identical to their arcade versions. Although, graphically, the games are basically identical to their arcade counterparts, due to the limitations of the Saturn there is a maximum of two players instead of the original four. Furthermore, there are minor modifications to many areas of gameplay, such as changes in spell damage and the removal of certain bugs.
+In 1999 Capcom compiled both Dungeons & Dragons games for the Sega Saturn. It was released only for Japan. The games are identical to their arcade versions. Although, graphically, the games are basically identical to their arcade counterparts, due to the limitations of the Saturn there is a maximum of two players instead of the original four. Furthermore, there are minor modifications to many areas of gameplay, such as changes in spell damage and the removal of certain bugs.
 
 #### Dungeons & dragons : chronicles of mystara
 
-Iron Galaxy Studio develop another remake of both Dungeon & dragons arcade games in 2013. It was published by Capcom in 2013. It was released for PS3, Xbox 360, Wii U and PC (Steam). The japanese PS3 version as developed internally at Capcom by the original team, and features more accurate emulation than the worldwide release. It also contains exclusive bonus content.
+Iron Galaxy Studio develop another remake of both Dungeon & Dragons arcade games in 2013. It was published by Capcom in 2013. It was released for PS3, Xbox 360, Wii U and PC (Steam). The japanese PS3 version as developed internally at Capcom by the original team, and features more accurate emulation than the worldwide release. It also contains exclusive bonus content.
 
 ***
 ## Plot and narrative
