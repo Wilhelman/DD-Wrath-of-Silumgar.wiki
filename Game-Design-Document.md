@@ -3,7 +3,7 @@
 * [Game Pillars](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#game-pillars)
     * [Game life cycle diagram](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#game-life-cycle-diagram)
     * [Gameplay cycle diagram](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#gameplay-diagram)
-* [Narrative Structure](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document/_edit#narrative-structure-todo-cambio-dioses)
+* [Narrative Structure](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#narrative-structure-todo-cambio-dioses)
 * [Controls](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#controls)
 * [Characters](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#characters)
     * [Fighter](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#fighter)
