@@ -14,7 +14,7 @@ In the pause menu we can see the items of every character. We can also se his le
 
 If we go into inventory we'll navigate through the inventory icons (at the middle of the screen) and if we have our selector over some item, at the right of the screen we'll see the description of the item.
 
-![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/loot_menu_prototype.png)
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/pause_menu_prototype.png)
 
 ### Menu
 
