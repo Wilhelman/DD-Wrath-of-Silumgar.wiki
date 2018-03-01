@@ -72,7 +72,7 @@ In this last arc there would be no more battles but dialogue between the heroes
 
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/GDD_diagrams/Controls.jpg)
 
-# TODO Nombre general
+# States and Attributes
 
 ## Stats
 
@@ -93,8 +93,10 @@ In this last arc there would be no more battles but dialogue between the heroes
 * Bleeding: Deals physical damage based on current health per turn for 2 turns.
 * Poison: Deals magic damage based on current health per turn for 3 turns and reduces healing by half.
 * Burn: Deals magic damage based on current health per turn for 2 turns and reduces judgement.
-* Stat reduction: Decreases the stat for 2 turns.
-* Stat increase: Increases the stat for 2 turns. 
+* Low Stat reduction: Decreases 25% the stat for 2 turns.
+* Low Stat increase: Increases 25% the stat for 2 turns. 
+* High Stat reduction: Decreases 50% the stat for 2 turns.
+* High Stat increase: Increases 50% the stat for 2 turns. 
 
 ## Stats in combat
 
