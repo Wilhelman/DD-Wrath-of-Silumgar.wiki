@@ -204,7 +204,7 @@ Each player has a predefined object that can be equipped both in the head and in
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: |
 | Speed Boots  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/SpeedBoots.png) |3|  none | Speed++  Focus+ |  
 | Assasins Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/AssasinsBoots.png) |3|  none  | Dexteity+ Critical+5% |
-| Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/Boots.png) |1|    | Physical defense+ |
+| Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/Boots.png) |1|  none  | Physical defense+ |
 | Fire Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/FireBoots.png) |1| none | Physical defense- Magic defense-  Agility++ |
 | Heavy Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/HeavyBoots.png) |2| none | Physical defense+ Magic defense+  Agility-- |
 | Light Boots |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Boots/LightBoots.png) |2| 10% to attack first | Luck+ |
