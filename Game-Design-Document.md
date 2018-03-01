@@ -84,11 +84,11 @@ In this last arc there would be no more battles but dialogue between the heroes
 ## Stats
 
 * Constitution: Statistic that increases health and regeneration between combats.
-* Focus: Statistic that increases mana/stamina and its regeneration in combat.
+* Focus: Statistic that increases mana/stamina. Indirectly affects mana/stamina regeneration (10% per turn).
 * Strength: Statistic that affects directly on physical damage output.
 * Intelligence: Statistic that affects directly on magical damage output.
-* Dexterity: Statistic that increases the chance to hit attacks.
-* Agility: Statistic that increases the chance to dodge attacks.
+* Dexterity: Statistic that increases the chance to hit attacks. Increases critical chance.
+* Agility: Statistic that increases the chance to dodge attacks. Also decides the order of attacks each turn.
 * Physical defense: Statistic that decreases physical damage intake. 
 * Magical defense: Statistic that decreases magical damage intake.
 * Luck: Statistic that increases chance to drop better items and chance to recieve double experience levels.
