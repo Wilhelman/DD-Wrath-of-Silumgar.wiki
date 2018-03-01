@@ -397,7 +397,74 @@ Each player has a predefined object that can be equipped both in the head and in
 * Arrow Shot: Deals physical damage equal to strength.
 * Double Shot: Shoots twice on the same target dealing physical damage equal to 3/4*strength for each arrow.
 
-# Skeleton
+## Skeleton
+
+|Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
+|:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
+|9|8|8|5|7|6|10|12|50|
+
+### Attacks
+
+* Sword Slash(0): Deal physical damage equal to strength * 3.
+* Upper Slash(32): Deal physical damage equal to strength * 3 + 10.
+* Quick Stab(34): Deal physical damage equal to strength * 3 and has a 60% chance to cause bleeding.
+* Block(28): Negates all damage for a turn.
+
+
+
+## Enemy
+
+|Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
+|:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
+|15|8|10|3|7|3|8|14|35|
+
+### Attacks
+
+* Claw Attack(0): Deals physical damage equal to strength * 3.
+* Double Blade(50): Deals physical damage equal to strength * 3 and causes bleeding.
+
+
+## Triton
+
+|Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
+|:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
+|8|14|5|10|9|10|8|12|60|
+
+### Attacks
+
+* Trident Puncture(0): Deals physical damage equal to stregth * 3.
+* Explosive Ink(52): Deals magic damage equal to intelligence * 3 with 50% chance to burn.
+* Gastric Gases(41): Deals magic damage equal to intelligence * 3 and lowers a little both defenses for 2 turns.
+* Marine Confusion(50): Deals magic damage equal to intelligence * 3 / 2 and has a 50% chance to stun. 
+
+## Hellhound
+
+|Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
+|:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
+|9|9|9|9|9|14|7|5|40|
+
+### Attacks
+
+* Rush(0): Deals physical damage equal to strength * 3.
+* Flare(50): Deals magic damage equal to intelligence * 3 + 15 and has a 25% chance to burn.
+
+
+# Bosses
+
+## Dark Warrior
+
+|Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
+|:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
+|40|15|20|33|15|14|14|14|40|
+
+### Attacks
+
+* Unseen Punch(0): Deals physical damage equal to strength * 3.
+* Thunder Punch(45): Deals magic damage equal to intelligence / 3 with a 45% chance to stun.
+* Void Cannon(70): Deals magic damage equal to intelligence * 3 and lowers magical defense a lot.
+* Insignificant Mortals(50)
+
+## Enemy
 
 |Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
 |:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
@@ -405,7 +472,8 @@ Each player has a predefined object that can be equipped both in the head and in
 
 ### Attacks
 
-# Enemy
+
+## Enemy
 
 |Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
 |:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
@@ -413,6 +481,32 @@ Each player has a predefined object that can be equipped both in the head and in
 
 ### Attacks
 
+
+## Enemy
+
+|Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
+|:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
+||||||||||
+
+### Attacks
+
+
+## Enemy
+
+|Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
+|:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
+||||||||||
+
+### Attacks
+
+
+## Enemy
+
+|Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
+|:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
+||||||||||
+
+### Attacks
 
 
 
