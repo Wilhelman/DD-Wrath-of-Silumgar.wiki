@@ -16,6 +16,15 @@ If we go into inventory we'll navigate through the inventory icons (at the middl
 
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/pause_menu_prototype.png)
 
+
+## Loot menu
+
+At the end of every fight, this menu will appear and we need to decide what we want to do with the items. 
+In this menu we can see all the items with left and right arrows. We can see what changes will be in the stadistics if we change the actual item for the one we are looting. If we decide to change it another window with two items and their descriptions will be shown. When we have decided what to do with all the loot, the menu will close automatically. 
+
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/loot_menu_prototype.png)
+
+
 ### Menu
 
 Menu have 5 buttons with text:  
