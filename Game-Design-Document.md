@@ -317,45 +317,6 @@ Each player has a predefined object that can be equipped both in the head and in
 | Toxic Dagger |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |3| 20% poison  | dexterity |  
 
 
-## Treasures
-
-
-* Agate      - worth 10 xp
-* Onyx       - worth 50 xp
-* Amber      - worth 100 xp
-* Garnet     - worth 100 xp
-* Book       - worth 1000 xp
-* Aquamarine - worth 1000 xp
-* Opal       - worth 1000 xp
-* Sculpture  - worth 2500 xp
-* Perfume    - worth 5000 xp
-* Ruby       - worth 5000 xp
-* Emerald    - worth 5000 xp
-* Diamond    - worth 10000 xp
-
-# Enemy list
-
-_\*SP or Silver Coins = 1 game currency, GP or Gold Coins = 5 SP_
-
-| Name  | Image |HP| Experience | Loot | Gold drops | Attack types & Damage|
-| :-------------: | :-------------:| :-------------: |:-------------: |:-------------: | :-------------: | :-------------: |
-| Kobold  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Kobold.png) |120 |200 | Normal dagger, silver dagger | SP x1, SP x2 | Physical attack 12, Burning Oil 14, Stone 10
-| Goblin |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Goblin.png)  |100|300 | Agate, Onyx, Opal, Aquamarine | SP x1, SP x2 | Physical Attack 12, Burning Oil 14, Stone 10
-| Gnoll  | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Gnoll%20lancer.png) |200 |500 |Arder Oil, Two-Hand Battle Ax | SP x1, SP x3 | Toe Kick 14, Axe attack 18, Jumping Knee Kick 14
-| Gnoll archer  | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Gnoll%20archer.png)  |180|500 | Normal arrow, Silver arrow |  SP x1, SP x3| Toe Kick 14, Jumping Knee Kick 14, Bow 16, Arrow 12
-| Owl bear  | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Owl%20bear.png)  |400|500 | Small Silver Sack, Bear Egg Stolen Owl | Pouch(10 SP), SP x2 | Punch 16, Pounce 30, Dashing Pounce 40
-| Skeleton  | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Skeleton.png)  |220|600 |none|none| Sword Slash 20, Jumping Attack 18
-|  Hellhound  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Hellbound.png)  |430|1200 |Arder Oil furiously, Shield of Fire | GP x3, Pouch(100 SP), SP x3 | Jump Attack 22, Body Charge 24, Bite 3x8, Fire Breath 30
-|Lizard man | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Lizard%20man.png)  |360|1200 | Greaves, Orb |  Pouch (10 SP), GP x1 | Trident Attack 19, Jumping Attack 19, Poison Gas 18, Trident Swing 16, Burning Oil 12
-
-## Bosses list
-| Name  | Image |HP| Experience | Loot | Gold drops | Attack types & Damage |
-| :-------------: | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: |:-------------: |
-| Dark Warrior I |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/DarkWarrior.png)  | 1800 |15000 | Bracelet, Ogre Gauntlets of Power | SP x5, GP x3, Pouch(10 SP) x10 | Smash 34, Jump 34, Dash 32, Wall of Fire 36, Dark Cannon 20, Earth Dead (Fire) 36
-| Tel'Arin | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/telarin1.gif) |3000|15000| Normal Sword Lv1 | GP x3, SP x3, Pouch(10 GP) x3, Pouch(100 GP)|Charging Attack 24, Slashing 22, Jumping Slash 22, Lightning Bolt 32, Fireball 28
-| Lich | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Lich.png) |3000 | none | none | none | Staff Attach 24, Staff Attack Rush 22, Jumping Staff Attack, Robe 20, Charging 22, Body Contact 16, Lightning Bolt 34, Fireball 30, Wall of Fire 26, Meteor Sworm 38
-| Lich 2nd Phase | ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/dd_balckdragon01.gif) | 6000 | none | none | SP x5, GP x3, Pouch(100 GP), Pouch(10 SP), Pouch(10GP) x3 | Body Charge 30, Claw 26, Tail Smash 26, Dragon Breath 34
-
 
 # Enemy list
 
@@ -452,9 +413,9 @@ _\*SP or Silver Coins = 1 game currency, GP or Gold Coins = 5 SP_
 
 ### Attacks
 
-**Explicar que small es 25% y normal 50%
+
 
 
 _All values are base and will be adjusted depending on the run difficulty and the moment of the game, (enemies at 1st map will not be the same as enemies later), and are subject to change in future testing._
 
-spells info: https://steamcommunity.com/sharedfiles/filedetails/?l=spanish&id=154984901
+
