@@ -3,7 +3,7 @@
 * [Game Pillars](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#game-pillars)
     * [Game life cycle diagram](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#game-life-cycle-diagram)
     * [Gameplay cycle diagram](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#gameplay-diagram)
-* [Narrative Structure](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#narrative-structure)
+* [Narrative Structure](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document/_edit#narrative-structure-todo-cambio-dioses)
 * [Controls](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#controls)
 * [Characters](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#characters)
     * [Fighter](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#fighter)
@@ -51,7 +51,7 @@ Since one of our main pillars is the narrative, we have decided to create a new 
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/GDD_diagrams/Narrative_Structure.png)
 
 ### Approach
-Gods. Even they declare war. Usollip, the god of war has been judged and condemned in the great Olympus by the rest of the gods for their having meddled too much in the lives of human beings. His desire to generate wars has induced the world into chaos. He granted an indescribable power to _Silumgar Dragon Blood_ to lead the war across all continents. That is why the rest of the Gods: Wilhelman, Kira, nicks nicks nicks, have guided a small group of heroes to return the balance to the world. This group of heroes must arm themselves with all kinds of hidden artifacts to defeat the hosts of Silumgar until they reach it and defeat it.
+Gods. Even they declare war. Usollip, the god of war has been judged and condemned in the great Olympus by the rest of the gods for their having meddled too much in the lives of human beings. His desire to generate wars has induced the world into chaos. He granted an indescribable power to _Silumgar Dragon Blood_ to lead the war across all continents. That is why the rest of the Gods: Wilhelman, Kira, Arla, nicks nicks nicks, have guided a small group of heroes to return the balance to the world. This group of heroes must arm themselves with all kinds of hidden artifacts to defeat the hosts of Silumgar until they reach it and defeat it.
 
 Our story starts in a the last peaceful place of all Mystara, the city of Allard. All our heroes as been 
 The heroes have been gathered in the tavern of the city through messages and guides sent by the gods themselves, knowing already, what was going to happen.
