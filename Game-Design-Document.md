@@ -4,7 +4,7 @@
     * [Game life cycle diagram](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#game-life-cycle-diagram)
     * [Gameplay cycle diagram](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#gameplay-diagram)
 * [Narrative Structure](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#narrative-structure)
-* [Controls](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#Controls)
+* [Controls](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document/_edit#controls)
 * [Characters](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#characters)
     * [Fighter](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#fighter)
     * [Cleric](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#cleric)
