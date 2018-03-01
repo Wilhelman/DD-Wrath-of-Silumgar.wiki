@@ -462,18 +462,27 @@ Each player has a predefined object that can be equipped both in the head and in
 * Unseen Punch(0): Deals physical damage equal to strength * 3.
 * Thunder Punch(45): Deals magic damage equal to intelligence / 3 with a 45% chance to stun.
 * Void Cannon(70): Deals magic damage equal to intelligence * 3 and lowers magical defense a lot.
-* Insignificant Mortals(50)
+* Insignificant Mortals(50): Boosts agility, dexterity, intelligence and strength a little while reduciong a lot the defenses.
 
-## Enemy
+## Troll Leaders (x2)
 
 |Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
 |:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
-||||||||||
+|20|15|22|9|16|12|13|11|30|
 
 ### Attacks
 
+* Claw Attack(0): Deals physical damage equal to strength * 3.
+* Block(46): Negates next attack damage.
+* Infested Claw(55): Deals physical damage equal to strength *3 / 2 and applies one of the next: Bleeding / poison / bleeding and poison.
+* Brotherly Rage(50): Constitution + 5, judgement - 30, regenerates all mana and boosts strength a lot for 2 turns.
 
-## Enemy
+### Passives
+
+* Regenerates 25% of health each 2 turns.
+* When one of the brothers dies, brotherly rage will be used next turn.
+
+## Displacer Beast
 
 |Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
 |:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
