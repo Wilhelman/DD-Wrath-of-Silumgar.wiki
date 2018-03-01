@@ -51,13 +51,14 @@ Since one of our main pillars is the narrative, we have decided to create a new 
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/GDD_diagrams/Narrative_Structure.png)
 
 ### Approach
-Gods. Even they declare war. Usollip, the god of war has been judged and condemned in the great Olympus by the rest of the gods for him having meddled too much in the lives of human beings. His desire to generate wars has induced the world into chaos. He granted an indescribable power to _Silumgar Dragon Blood_ to lead the war across all continents. That is why the rest of the Gods: Wilhelman, Kira, Arla, Alfa,nicks nicks, have guided a small group of heroes to return the balance to the world. This group of heroes must arm themselves with all kinds of hidden artifacts to defeat the hosts of Silumgar until they reach it and defeat it.
+Gods. Even they declare war. Usollip, the god of war has been judged and condemned in the great Olympus by the rest of the gods for him having meddled too much in the lives of human beings. TODO: add a explanation about why Usollip shouldn't meddled in human lifes
+His desire to generate wars has induced the world into chaos. He granted an indescribable power to _Silumgar Dragon Blood_ to lead the war across all continents. That is why the rest of the Gods: Wilhelman, Kira, Arla, Alfa, Acare, nicks, have guided a small group of heroes to return the balance to the world. This group of heroes must arm themselves with all kinds of hidden artifacts to defeat the hosts of Silumgar until they reach it and defeat it.
 
 Our story starts in a the last peaceful place of all Mystara, the city of Allard.   
 The heroes have been gathered in the tavern of the city through messages and guides sent by the gods themselves, knowing already, what was going to happen.
 This peace would soon end when a great army approached the city of Allard to burn with everything that was in it. A great cloud of smoke would rise over the city, drawing the attention of the adventurers who would end up meeting again at this point.
 Once they all met, they started looking for some survivor. Without success, the maximum they found was a pair of goblins from which they were able to obtain some information about their cousin and his leader, Lich. Determined to take revenge, our heroes would meet again to embark on a new adventure.
-### Development 
+### Development TODO: final boss is resolution and development is the player decisions
 The goblins had told them that this army would not stop until the whole kingdom was burned, that their next destination was another city. That said, the heroes decided to follow the trail of footprints that had left their path.
 Going through several places (to choose by the player) ended up finding the dark warrior, head of the attack on Allard. This warrior had been locked in the deepest caves by a great magician a long time ago. Thanks to Lich's help, he managed to get out, promising to destroy the kingdom where the wizard who had imprisoned him had lived. Seeing that he had so much ambition, Lich proposed him to become commander of his troops in order to achieve his goal.
 After a long fight, the heroes managed to defeat him. The dark knight in his last words told them that he was just a small piece moved by Lich, that later more powerful people would wait for them.
