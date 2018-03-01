@@ -138,34 +138,6 @@ If instead of a Kobold we have an ally, we will follow the same steps except for
 |Whirlwind|4||Sword spining attack that deals damage to all enemies based on strength|
 
 
-
-
-
-
-| Best Weapons  | HP | Attacks |
-| :-------------: |  :-------------: |:-------------:|
-|Sword, Shield, Two Handed Sword| 250 | Slash, Taunt, Guard, Heavy Attack, Kick, Ground Attack, Sword Spin, Charge, Three-Way Cut|
-
-### Attacks details
-
-- Slash: Basic starter physical attack that deals 20 damage.
-
-- Taunt: Taunts target enemy, making him focus the next 2 attacks on you.
-
-- Guard: Reduces damage taken by 50% from attacks on the next turn and protects party member if selected. Increases effectiveness with shield equiped.
-
-- Heavy Attack: Slow attack that takes 2 turns and deals 60 damage to an enemy.
-
-- Kick: Quick kick that deals 15 damage and has a 50% chance of making the targeted enemy lose his next turn.
-
-- Ground Attack: Takes advantage of enemy weaknesses and deals damage based on the current enemy debuffs or crowd controls.
-
-- Sword Spin: Area attack that deals 40 damage to all enemies and has a 10% chance of confusing you, making your next round attack random.
-
-- Charge: The fighter charges through an enemy dealing 50 damage and taunting him for this turn.
-
-- Three-Way Cut: Makes three fast slashes that deal 20 damage each and have a 20% chance to be critical (x2 damage). 
-
 ## Cleric
 
 ![](http://www.arcadequartermaster.com/ddsom/picgreldon.png)
@@ -183,31 +155,6 @@ If instead of a Kobold we have an ally, we will follow the same steps except for
 |Harden Skin|4||Hardens skin as tough as stone to gain a big boost to physical defense, intelligence and strength|
 |Clarity|4||Purifies party removing all debuffs|
 
-| Best Weapons  | HP | Mana | Spells |
-| :-------------: | :-------------:| :-------------: |:-------------:|
-| Mace, Shield | 200 | 200 | Bless, Hold Person, Continual Light, Striking, Cure Serious Wounds, Stick to Snakes, Cure Critical Wounds, Insect Plague, Holy Word, Earthquake|
-
-### Spells details
-
-- Bless(20 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812140741/621E1C8B18967DD6DB7C4CD5C6EC78C0D899AA34/): Grants the whole party a damage increase of about 1/4th with their physical attacks, stacks with Striking. Longer duration as he gains levels.
-
-- Hold Person(16 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812330736/6439783666F595D1E216B2FFFD156D10DD5263C8/): Paralyzes 2 humanoids at random for a short period or until they get hit. Misses on bosses.
-
-- Striking(23 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812163102/5BD3C3DF1D5B71AE413D625209E1C59F05F4F827/): Gives the cleric a damage increase of about 1/4th with their physical attacks and spells, can cast on others and stacks with bless. Lasts Longer as the Cleric gains levels.
-
-- Continual Light(15 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812199211/A1483A6D563CEBCB8940637F2E5EB8FEE57A86D8/): Stuns monsters that are facing the Cleric.
-
-- Cure Serious Wounds(20 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812239406/8C655DAEE34EF1293CBEBF77A545ECEA83DFBD86/): The medicine man's main tool. Restores 25 lost hitpoints, stand infront of a party member to heal them. Better healing as he gains levels.
-
-- Sticks to Snakes(43 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812323652/DFD967548FA8BD525D1E98A71E249E3DD5A3BE4B/): Grabs some sticks and throws them, turning them into snakes that bite the enemy for 40 damage and roots him for the next turn (can't move, only attack from distance).
-
-- Cure Critical Wounds(45 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812144265/EC1DD3111FD91FCA284F0FA9ECCAB6D720DD13E4/):  Heals 20 to all the party. Will heal more hitpoints with higher levels. 
-
-- Insect Plague(40 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812337096/FE0C51A33823A915CF1B21BDA18F58B53DECFBC4/): Summons a horde of flying beetles that damage the enemies for 10 every turn for 4 turns. Higher damage and duration as he gains levels.
-
-- Holy Word(42 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812255446/9AE462207A33C637AA6E421FC832960FDB6CEF57/): Casts beams of light from the sky to reduce enemies 2 next atacks damage by 1/3rd. Misses Bosses. 
-
-- Earthquake(68 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812326976/947428B710388AF04EFD41D60A8C1CDBA866BE83/): Sends an energy ball to the ground and knocks down while damaging every standing enemy for 50 damage, including bosses. 
 
 ## Dwarf
 ![](http://www.arcadequartermaster.com/ddsom/picdimsdale.png)
@@ -226,18 +173,6 @@ If instead of a Kobold we have an ally, we will follow the same steps except for
 |Counter|4||The Dwarf gets ready for the next attacks and protects from all the damage this turn while reflecting back some of the damage too|
 
 
-| Best Weapons  | HP |  Spells |
-| :-------------: | :-------------:| :-------------: |
-| Hand Axe, Shield, Two-Handed Ax | 300 | Consecration, Protection hand, Blessing of heores, Hand of justice, Sacred cholera, Heroic coup  |
-
-### Attacks details
-- Consecration: 30 damage is caused in area
-- Protection hand: Provokes the attacking target
-- Blessing of heores: Increases both physical and magic damage to all teammates during two turns
-- Hand of justice: Stuns the target to two times for two turns
-- Sacred cholera: Power in 20 points the next attack made by the dwarf
-- Heroic coup: Power in 40 points the next attack made by the dwarf and provokes the enemy and his adyecentes
-
 ## Elf
 ![](http://www.arcadequartermaster.com/ddsom/piclucia.png)
 
@@ -255,20 +190,6 @@ If instead of a Kobold we have an ally, we will follow the same steps except for
 |Blizzard|4||Calls forth a strong blizzard that deals damage in area based on intelligence and lowers all enemies agility|
 |Fire Djiin|4||Summons the Fire Djiin to deal damage based on intelligence and burns an enemy|
 
-
-| Best Weapons  | HP | Mana | Spells |
-| :-------------: | :-------------:| :-------------: |:-------------:|
-| Sword | 150| 250 |Magic Missile, Invisibility, Fireball, Lightning Bolt, Haste, Ice Storm, Polymorph Other, Conjure Elemental|
-
-### Spells details
-- Magic Missile(25 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812342283/B2C7B162D84DCD910DF7F0FC3F99B3BE8DC1E7A1/): Create missiles which go towards the selected target (15 hp for missile)
-- Invisibility(15 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812334243/028A947AF22A600A3374465F1E11D2112F98B730/): Less chance of being hit (25% more chance to dodge)
-- Fireball(35 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812282671/B56F87ECCDED736CB4B4263507075F2BAC775E34/): Create a large fireball that hits more than one enemy ( 35 hp for enemy)
-- Lightning Bolt(55 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812350158/C718959AF4DF9FA1FEE67E379965EC92E883A8C7/): Create a storm that hits all the enemies on the screen (60 hp for each enemy on the screen)
-- Haste(70 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812339645/FE6256AB16A9F9EC28D7FBD5B6795F9B7572CFE9/): Increase the attack speed of the whole group (+ 30% velocity attack for 3 rounds)
-- Ice Storm(40 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812222122/4070331EA46E0CD3758A512520892555C6B979CA/): Freeze the target to which the spell is applied ( 2 rounds frozen + 25 damage)
-- Polymorhp Other(25 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672812311889/F79E3C459C93FF1D2B6B686FB50509EC9EEE1ABE/): Transforms the enemy into a helpless animal (3 rounds transformed)
-- Conjure Elemental(60 mana)![](https://steamusercontent-a.akamaihd.net/ugc/667956672815717190/3B80742CAA67519B98FD711D4FEE2D14ECD3EF39/): Summons a wind elemental which hits the enemies (40 damage physical for 3 rounds)
 
 # Equip
 Each character can change their clothing as they progress through the story. These changes help the stats of the player who dresses them to increase different attributes.
