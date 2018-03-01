@@ -10,7 +10,7 @@
 - https://www.3djuegos.com/novedades/juegos-generos/juegos-pc-rol-combate-por-turnos/0f1f7f76/venta/
 ***
 ### [Game Design Document](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document)
-- Some habilities and items icons: http://dungeonsdragons.webcindario.com/guia.htm
+- Some items icons: http://dungeonsdragons.webcindario.com/guia.htm
 ***
 ### [UI Document](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/UI-Document)
 ***
