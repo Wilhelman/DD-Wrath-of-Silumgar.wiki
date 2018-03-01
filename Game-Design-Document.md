@@ -486,18 +486,25 @@ Each player has a predefined object that can be equipped both in the head and in
 
 |Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
 |:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
-||||||||||
+|30|15|17|18|12|16|14|15|50|
 
 ### Attacks
 
+* Rush(0): Deals physical damage equal to strength * 3.
+* Infernal Fire(50): Deals magic damage equal to intelligence * 3 and has a 75% chance to burn.
+* Shadow Jab(65): Deals magic damage equal to strength * 3 + 20 and has a 25% chance to poison.
+* Call of the Dead(75): Calls 2 skeletons to the battlefield.
 
-## Enemy
-
+## Lich (1st phase)
 |Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
 |:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
-||||||||||
+|30|999|10|40|20|20|18|20|70|
 
 ### Attacks
+
+* Dragon Flames(0): Deals magical damage equal to intelligence * 3 and has a 50% chance to burn.
+* Lightning flash(0): Deal magical damage equal to intelligence * 3 and has a 50% chance to stun.
+* Abyssal Sphere(0): Deal magical damage equal to intelligence * 3 + 50 and lowers defenses by a little.
 
 
 ## Enemy
