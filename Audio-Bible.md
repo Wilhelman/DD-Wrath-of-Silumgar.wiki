@@ -32,3 +32,10 @@ In order to move throught the UI we will use _MenuMove_ and _MenuSelect_ when se
 
 In battle we will have the usual sounds for enemies and players when they move, attack, use skills, status effects, recieve damage and so on.
 
+# Technical Guidelines
+
+For music we will use .ogg.
+
+For sounds we will use .wav.
+
+The go-to audio editing program will be Audacity.
