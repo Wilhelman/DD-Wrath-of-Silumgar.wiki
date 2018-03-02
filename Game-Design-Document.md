@@ -484,6 +484,8 @@ Each player has a predefined object that can be equipped both in the head and in
 
 ## Displacer Beast
 
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/displacerbeast.png)
+
 |Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
 |:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
 |30|15|17|18|12|16|14|15|50|
@@ -496,6 +498,9 @@ Each player has a predefined object that can be equipped both in the head and in
 * Call of the Dead(75): Calls 2 skeletons to the battlefield.
 
 ## Lich (1st phase)
+
+https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Lich.png
+
 |Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
 |:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
 |30|999|10|40|20|20|18|20|70|
@@ -508,6 +513,8 @@ Each player has a predefined object that can be equipped both in the head and in
 
 
 ## Lich (2nd phase)
+
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/dd_balckdragon01.gif)
 
 |Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
 |:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
