@@ -412,7 +412,9 @@ Each player has a predefined object that can be equipped both in the head and in
 
 
 
-## Enemy
+## Owlbear
+
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Owl%20bear.png)
 
 |Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
 |:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
@@ -426,6 +428,8 @@ Each player has a predefined object that can be equipped both in the head and in
 
 ## Triton
 
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Lizard%20man.png)
+
 |Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
 |:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
 |8|14|5|10|9|10|8|12|60|
@@ -438,6 +442,8 @@ Each player has a predefined object that can be equipped both in the head and in
 * Marine Confusion(50): Deals magic damage equal to intelligence * 3 / 2 and has a 50% chance to stun. 
 
 ## Hellhound
+
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Hellbound.png)
 
 |Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
 |:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
@@ -453,6 +459,8 @@ Each player has a predefined object that can be equipped both in the head and in
 
 ## Dark Warrior
 
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/DarkWarrior.png)
+
 |Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
 |:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
 |40|15|20|33|15|14|14|14|40|
@@ -465,6 +473,8 @@ Each player has a predefined object that can be equipped both in the head and in
 * Insignificant Mortals(50): Boosts agility, dexterity, intelligence and strength a little while reduciong a lot the defenses.
 
 ## Troll Leaders (x2)
+
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/troll.png)
 
 |Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
 |:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
@@ -499,7 +509,7 @@ Each player has a predefined object that can be equipped both in the head and in
 
 ## Lich (1st phase)
 
-https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Lich.png
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Lich.png)
 
 |Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
 |:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
