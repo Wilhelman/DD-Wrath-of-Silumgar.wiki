@@ -329,9 +329,9 @@ Each player has a predefined object that can be equipped both in the head and in
 
 ### Attacks
 
-* Slash: Deals physical damage equal to strength.
-* Quick Stab: Deals physical damage equal to strength + 10 with a 5% probability of causing bleeding.
-* Jab: Deals physical damage equal to strength/2 with a 30% chance to stun.
+* Slash: Deals physical damage equal to strength * 3.
+* Quick Stab: Deals physical damage equal to strength * 3 + 10 with a 5% probability of causing bleeding.
+* Jab: Deals physical damage equal to strength * 3/2 with a 30% chance to stun.
 
 ## Goblin
 
@@ -343,7 +343,7 @@ Each player has a predefined object that can be equipped both in the head and in
 
 ### Attacks
 
-* Axe Attack: Deals physical damage equal to strength.
+* Axe Attack: Deals physical damage equal to strength * 3.
 
 ## Alchemist Goblin:
 
@@ -355,8 +355,8 @@ Each player has a predefined object that can be equipped both in the head and in
 
 ### Attacks
 
-* Slash: Deals physical damage equal to strength.
-* Cooking Oil: Throws burning oil that deals magic damage equal to intelligence + 10 with a 25% chance to burn.
+* Slash: Deals physical damage equal to strength * 3.
+* Cooking Oil: Throws burning oil that deals magic damage equal to intelligence * 3 + 10 with a 25% chance to burn.
 
 ## Heavy Goblin
 
@@ -368,8 +368,8 @@ Each player has a predefined object that can be equipped both in the head and in
 
 ### Attacks
 
-* Axe Attack: Deals physical damage equal to strength.
-* Scoff: Small reduction to target strength for 2 turns.
+* Axe Attack: Deals physical damage equal to strength * 3.
+* Scoff: Small reduction to target strength * 3 for 2 turns.
 
 ## Gnoll
 
@@ -381,8 +381,8 @@ Each player has a predefined object that can be equipped both in the head and in
 
 ### Attacks
 
-* Axe Attack: Deals physical damage equal to strength.
-* Tackle: Deals physical damage equal to strength/2. Small reduction to target agility.
+* Axe Attack: Deals physical damage equal to strength * 3.
+* Tackle: Deals physical damage equal to strength * 3/2. Small reduction to target agility.
 
 ## Gnoll Archer
 
@@ -394,8 +394,8 @@ Each player has a predefined object that can be equipped both in the head and in
 
 ### Attacks
 
-* Arrow Shot: Deals physical damage equal to strength.
-* Double Shot: Shoots twice on the same target dealing physical damage equal to 3/4*strength for each arrow.
+* Arrow Shot: Deals physical damage equal to strength * 3.
+* Double Shot: Shoots twice on the same target dealing physical damage equal to 9/4 * strength for each arrow.
 
 ## Skeleton
 
@@ -439,7 +439,7 @@ Each player has a predefined object that can be equipped both in the head and in
 * Trident Puncture(0): Deals physical damage equal to stregth * 3.
 * Explosive Ink(52): Deals magic damage equal to intelligence * 3 with 50% chance to burn.
 * Gastric Gases(41): Deals magic damage equal to intelligence * 3 and lowers a little both defenses for 2 turns.
-* Marine Confusion(50): Deals magic damage equal to intelligence * 3 / 2 and has a 50% chance to stun. 
+* Marine Confusion(50): Deals magic damage equal to intelligence * 3/2 and has a 50% chance to stun. 
 
 ## Hellhound
 
@@ -484,7 +484,7 @@ Each player has a predefined object that can be equipped both in the head and in
 
 * Claw Attack(0): Deals physical damage equal to strength * 3.
 * Block(46): Negates next attack damage.
-* Infested Claw(55): Deals physical damage equal to strength *3 / 2 and applies one of the next: Bleeding / poison / bleeding and poison.
+* Infested Claw(55): Deals physical damage equal to strength * 3/2 and applies one of the next: Bleeding / poison / bleeding and poison.
 * Brotherly Rage(50): Constitution + 5, judgement - 30, regenerates all mana and boosts strength a lot for 2 turns.
 
 ### Passives
@@ -533,13 +533,6 @@ Each player has a predefined object that can be equipped both in the head and in
 ### Attacks
 
 
-## Enemy
-
-|Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
-|:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
-||||||||||
-
-### Attacks
 
 
 
