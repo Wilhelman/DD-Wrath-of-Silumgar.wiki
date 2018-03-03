@@ -3,7 +3,7 @@
 * [Game Pillars](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#game-pillars)
     * [Game life cycle diagram](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#game-life-cycle-diagram)
     * [Gameplay cycle diagram](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#gameplay-diagram)
-* [Narrative Structure](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#narrative-structure-todo-cambio-dioses)
+* [Narrative Structure](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#narrative-structure)
     * [Approach](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#approach)
     * [Development](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#development)
     * [Resolution](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#resolution)
@@ -55,7 +55,7 @@ In each game several choices will be made that will affect both the plot argumen
 
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/GDD_diagrams/gameplay_life_cicle.png?raw=true)
 
-# Narrative structure TODO cambio dioses
+# Narrative structure
 Since one of our main pillars is the narrative, we have decided to create a new story for our game. We will use the classic narrative structure, sharing the story in three parts: the presentation of the story with the characters and a tutorial, the development of this, being this the whole gameplay and finally the resolution, which will begin once the final boss has been defeated.
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/GDD_diagrams/Narrative_Structure.png)
 
