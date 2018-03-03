@@ -321,7 +321,7 @@ Each player has a predefined object that can be equipped both in the head and in
 | Normal Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/NormalSword.png) |1| none | strengh dexterity |
 | Short Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ShortSword.png) |1| none | dexterity + |
 | Toxic Dagger |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |2| 20% poison  | dexterity |  
-| Dragonslayer Sword |  ![]https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/DragonslayerSword.png) |3| none | strength++ |  
+| Dragonslayer Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/DragonslayerSword.png) |3| none | strength++ |  
 | Holy Avenger |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/HolyAvenger.png) |3| Heal half of the life dealt | intelligence++ | 
 | War Axe |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/WarAxe.png) |1|  | dexterity+ constitution- |  
 | Bloody Axe |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/BloodyAxe.png) |3| 25% hemorrhage | strength+ agility- |  
