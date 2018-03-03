@@ -405,6 +405,8 @@ Each player has a predefined object that can be equipped both in the head and in
 
 ## Skeleton
 
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Skeleton.png)
+
 |Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
 |:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
 |9|8|8|5|7|6|10|12|50|
