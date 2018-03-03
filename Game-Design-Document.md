@@ -197,7 +197,9 @@ If instead of a Kobold we have an ally, we will follow the same steps except for
 |Fire Djiin|4|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Elf/Elf_FireDjiin.png)|70|Summons the Fire Djiin to deal damage based on intelligence and burns an enemy|
 
 
-# Equip
+# Items
+
+## Equip
 Each character can change their clothing as they progress through the story. These changes help the stats of the player who dresses them to increase different attributes.
 All objects can be equipped for all classes
 ![](http://dungeonsdragons.webcindario.com/equipo.png)
@@ -330,7 +332,7 @@ Each player has a predefined object that can be equipped both in the head and in
 | Archimage Staff |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |3| 25% free cost spell | intelligence+ focus+ | 
 | Staff of Elemental Power |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |3| 15% burn 15% poison | intelligence+ focus+ | 
 
-# Active Items
+## Active Items
 | Name | Image | Use |
 | :-------------: | :-------------: |:-------------: |
 | Life Potion |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/BastardSword.png) | Recovers 20% of maximum health |
