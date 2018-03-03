@@ -220,7 +220,7 @@ Each player has a predefined object that can be equipped both in the head and in
 
 
 
-## Arms:
+## Arms
 | Name  | Image | Rarity level| Passive | Stats |
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: |
 | Captain Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/CaptainsBracelets.png) |1| none  | Constitution++ |
@@ -234,7 +234,7 @@ Each player has a predefined object that can be equipped both in the head and in
 | Luck Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/LuckBracelet.png) |1| none  | magical resistance-  luck+ |
 | Silver Gauntlets |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Gloves/SilverBracelets.png) |3| none  | strengh+  constitution  physical resistance |  
 
-## Hands:
+## Hands
 | Name  | Image | Rarity level| Passive | Stats |
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: | 
 | Amber Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/AmberRing.png) |1| none |strengh |
@@ -249,7 +249,7 @@ Each player has a predefined object that can be equipped both in the head and in
 | Red Ring  |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Rings/RedRing.png) |1| none | agility |
 
 
-## Accessories:
+## Accessories
 | Name  | Image | Characters| Passive | Stats |
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: |
 | Berserker Greaves |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Acessories/BerserkerGreaves.png) |2| none | physical resistance  strengh+ |
@@ -278,8 +278,7 @@ Each player has a predefined object that can be equipped both in the head and in
 | Silver Armor |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Armor/SilverArmor.png) |3| none | ++magical resistance  ++physical resistance  -agility |
 | Worn Layer |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Armor/WornLayer.png) |1| none | +agility  ++luck |
 
-## Helvets  
-
+## Helmets  
 | Name  | Image | Rarity level| Use| Stats |
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: | 
 | Apprentice Hat |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Helmets/ApprenticeHat.png) |1| none | +focus |
@@ -294,7 +293,6 @@ Each player has a predefined object that can be equipped both in the head and in
 | Worn Coat |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Helmets/WornCoat.png) |1| none | dexterity+ |
 
 ## Shields
-
 | Name  | Image | Rarity level| Use| Stats |
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: | 
 | Bones Shield |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Shields/BonesShield.png) |1| none | dexterity-  physical resistance+ |
@@ -309,17 +307,27 @@ Each player has a predefined object that can be equipped both in the head and in
 | Onyx Shield |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Shields/OnyxShield.png) |1| none | physical resistance+  consistence+ |
 
 ## Weapons
-
 | Name  | Image | Rarity level| Use| Stats |
 | :-------------: | :-------------: |:-------------: |:-------------: |:-------------: | 
-| Bastard Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/BastardSword.png) |3|15% hemorrhage | strengh |
-| Fire Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/FireSword.png) |3| 15% burn |  intelligence |
-| Ice Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/IceSword.png) |3| 15% debuff agility |  intelligence |
-| Lightning Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/LightningSword.png) |3| 10% stun | intelligence |
-| Long Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/LongSword.png) |1| none | strengh+ |
+| Bastard Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/BastardSword.png) |2|15% hemorrhage | strengh |
+| Fire Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/FireSword.png) |2| 15% burn |  intelligence |
+| Ice Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/IceSword.png) |2| 15% debuff agility |  intelligence |
+| Lightning Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/LightningSword.png) |2| 10% stun | intelligence |
+| Long Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/LongSword.png) |2| none | strengh+ |
 | Normal Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/NormalSword.png) |1| none | strengh dexterity |
 | Short Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ShortSword.png) |1| none | dexterity + |
-| Toxic Dagger |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |3| 20% poison  | dexterity |  
+| Toxic Dagger |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |2| 20% poison  | dexterity |  
+| Dragonslay Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |3| none | strength++ |  
+| Holy Revenge |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |3| Heal half of the life dealt | intelligence++ | 
+| War Axe |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |1|  | dexterity+ constitution- |  
+| Bloody Axe |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |3| 25% hemorrhage | strength+ agility- |  
+| Heavy Mace |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |1| 15% stun | strength++ agility- dexterity- | 
+| Dawnstar |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |3| 15% stun 15% hemorrhage | strength+ intelligence+ | 
+| Snake Staff |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |1| 20% poison | intelligence | 
+| Mage Staff |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |1| | intelligence+ | 
+| Staff of Magical Power |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |2| | intelligence focus+ | 
+| Archimage Staff |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |3| 25% free cost spell | intelligence+ focus+ | 
+| Staff of Elemental Power |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |3| 15% burn 15% poison | intelligence+ focus+ | 
 
 
 
