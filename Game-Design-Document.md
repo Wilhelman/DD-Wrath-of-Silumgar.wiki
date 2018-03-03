@@ -334,9 +334,9 @@ Each player has a predefined object that can be equipped both in the head and in
 
 ### Attacks
 
-* Slash: Deals physical damage equal to strength * 3.
-* Quick Stab: Deals physical damage equal to strength * 3 + 10 with a 5% probability of causing bleeding.
-* Jab: Deals physical damage equal to strength * 3/2 with a 30% chance to stun.
+* Slash(0): Deals physical damage equal to strength * 3.
+* Quick Stab(30): Deals physical damage equal to strength * 3 + 10 with a 5% probability of causing bleeding.
+* Jab(30): Deals physical damage equal to strength * 3/2 with a 30% chance to stun.
 
 ## Goblin
 
@@ -348,7 +348,7 @@ Each player has a predefined object that can be equipped both in the head and in
 
 ### Attacks
 
-* Axe Attack: Deals physical damage equal to strength * 3.
+* Axe Attack(0): Deals physical damage equal to strength * 3.
 
 ## Alchemist Goblin:
 
@@ -360,8 +360,8 @@ Each player has a predefined object that can be equipped both in the head and in
 
 ### Attacks
 
-* Slash: Deals physical damage equal to strength * 3.
-* Cooking Oil: Throws burning oil that deals magic damage equal to intelligence * 3 + 10 with a 25% chance to burn.
+* Slash(0): Deals physical damage equal to strength * 3.
+* Cooking Oil(40): Throws burning oil that deals magic damage equal to intelligence * 3 + 10 with a 25% chance to burn.
 
 ## Heavy Goblin
 
@@ -373,8 +373,8 @@ Each player has a predefined object that can be equipped both in the head and in
 
 ### Attacks
 
-* Axe Attack: Deals physical damage equal to strength * 3.
-* Scoff: Small reduction to target strength * 3 for 2 turns.
+* Axe Attack(0): Deals physical damage equal to strength * 3.
+* Scoff(35): Small reduction to target strength * 3 for 2 turns.
 
 ## Gnoll
 
@@ -386,8 +386,8 @@ Each player has a predefined object that can be equipped both in the head and in
 
 ### Attacks
 
-* Axe Attack: Deals physical damage equal to strength * 3.
-* Tackle: Deals physical damage equal to strength * 3/2. Small reduction to target agility.
+* Axe Attack(0): Deals physical damage equal to strength * 3.
+* Tackle(30): Deals physical damage equal to strength * 3/2. Small reduction to target agility.
 
 ## Gnoll Archer
 
@@ -399,8 +399,9 @@ Each player has a predefined object that can be equipped both in the head and in
 
 ### Attacks
 
-* Arrow Shot: Deals physical damage equal to strength * 3.
-* Double Shot: Shoots twice on the same target dealing physical damage equal to 9/4 * strength for each arrow.
+* Arrow Shot(0): Deals physical damage equal to strength * 3.
+* Double Shot(34): Shoots twice on the same target dealing physical damage equal to 9/4 * strength for each arrow.
+* Poisoned Arrow(28): Deals magical damage equal to intelligence *3 and causes poison.
 
 ## Skeleton
 
