@@ -568,7 +568,7 @@ Each player has a predefined object that can be equipped both in the head and in
 
 
 
-
+**********
 
 _All values are base and will be adjusted depending on the run difficulty and the moment of the game, (enemies at 1st map will not be the same as enemies later), and are subject to change in future testing._
 
