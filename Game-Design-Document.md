@@ -88,16 +88,16 @@ Once defeated, a sequence with the heroes celebrating the victory will be shown.
 
 ## Stats
 
-* Constitution: Statistic that increases health and regeneration between combats.
-* Focus: Statistic that increases mana/stamina. Indirectly affects mana/stamina regeneration (10% per turn).
-* Strength: Statistic that affects directly on physical damage output.
-* Intelligence: Statistic that affects directly on magical damage output.
-* Dexterity: Statistic that increases the chance to hit attacks. Increases critical chance.
-* Agility: Statistic that increases the chance to dodge attacks. Also decides the order of attacks each turn.
-* Physical defense: Statistic that decreases physical damage intake. 
-* Magical defense: Statistic that decreases magical damage intake.
-* Luck: Statistic that increases chance to drop better items and chance to recieve double experience levels.
-* Judgement: Statistic that affects directly on the decision making of enemies.
+* Constitution: Statistic that increases health. Indirecly affects health regeneration between combats (25% per combat). 1 point equals 13 health.
+* Focus: Statistic that increases mana/stamina. Indirectly affects mana/stamina regeneration (10% per turn). 1 point equals 17 mana/stamina.
+* Strength: Statistic that affects directly on physical damage output. 1 point equals 3 physical damage.
+* Intelligence: Statistic that affects directly on magical damage output. 1 point equals 3 magical damage.
+* Dexterity: Statistic that increases the chance to hit attacks. Increases critical chance. Entities have a 50% chance to begin with of hitting. Each dexterity point increases 2% the chance to hit. After rolling a succesfull roll for a hit, another roll will be thrown with a 10% of the total dexterity for a crit chance (if we have 5 dexterity=60% chance to hit, sowe would have 6% of crit on the second roll).
+* Agility: Statistic that increases the chance to dodge attacks. Also decides the order of attacks each turn. Entities start with 0% chance to dodge. Each agility point increases 2% the chance to dodge.
+* Physical defense: Statistic that decreases physical damage intake. Each point reduces physical damage by 2%.
+* Magical defense: Statistic that decreases magical damage intake. Each point reduces magical damage by 2%.
+* Luck: Statistic that increases chance to drop better items and chance to recieve double experience levels. Each point increases the chances by 1%.
+* Judgement: Statistic that affects directly on the decision making of enemies. Each point will increase by 1% the chance to make an optimal decision.
 
 ## Debuffs and Crowd Control
 
@@ -529,13 +529,18 @@ Each player has a predefined object that can be equipped both in the head and in
 
 ## Lich (2nd phase)
 
-![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/dd_balckdragon01.gif)
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Enemies/Lich2ndPhase.png)
 
 |Const|Focus|Str|Int|Dex|Agi|PhysDef|MagDef|Judgement|
 |:-----:|:-----:|:--------:|:--------:|:-------:|:------:|:------:|:------:|:-----:|
-|30|1000|10|40|20|20|18|20|70|
+|30|999|10|40|20|20|18|20|70|
 
 ### Attacks
+
+* Dragon Claw(0): Deals physical damage equal to strength * 3.
+* Bidimensional Claw(0): Deals physical damage equal to strenght * 2, has a 50% chance of bleeding and applies low debuff on strength and intelligence.
+* Sea of Flames(0): Deals magical damage equal to intelligence * 3/2 and has a 50% chance to burn.
+
 
 
 
