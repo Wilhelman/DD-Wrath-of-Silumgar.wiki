@@ -8,6 +8,24 @@ The overall structure of the application is:
 
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/MainMenu.png)
 
+## Main menu
+
+Main menu have 5 buttons with text:  
+
+* **New Game**: start a new game, if previous game saved this file will delete.
+
+* **Continue**: continue game saved 
+
+* **About**: player can fin all information about team
+
+* **Options**: player can change game options 
+
+* **Exit Game**: close application
+
+## Fight UI
+
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/UI%20prototypes/fight_prototype.png)
+
 ## Pause menu
 
 In the pause menu we can see the items of every character. We can also se his level and go to some other menus. All menus you can open will be shown at the right of the screen.
@@ -23,20 +41,3 @@ At the end of every fight, this menu will appear and we need to decide what we w
 In this menu we can see all the items with left and right arrows. We can see what changes will be in the stadistics if we change the actual item for the one we are looting. If we decide to change it another window with two items and their descriptions will be shown. When we have decided what to do with all the loot, the menu will close automatically. 
 
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/UI%20prototypes/loot_menu_prototype.png)
-
-
-### Menu
-
-Menu have 5 buttons with text:  
-
-* **New Game**: start a new game, if previous game saved this file will delete.
-
-* **Continue**: continue game saved 
-
-* **About**: player can fin all information about team
-
-* **Options**: player can change game options 
-
-* **Exit Game**: close application
-
-
