@@ -321,17 +321,17 @@ Each player has a predefined object that can be equipped both in the head and in
 | Normal Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/NormalSword.png) |1| none | strengh dexterity |
 | Short Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ShortSword.png) |1| none | dexterity + |
 | Toxic Dagger |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |2| 20% poison  | dexterity |  
-| Dragonslay Sword |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |3| none | strength++ |  
-| Holy Revenge |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |3| Heal half of the life dealt | intelligence++ | 
-| War Axe |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |1|  | dexterity+ constitution- |  
-| Bloody Axe |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |3| 25% hemorrhage | strength+ agility- |  
-| Heavy Mace |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |1| 15% stun | strength++ agility- dexterity- | 
-| Dawnstar |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |3| 15% stun 15% hemorrhage | strength+ intelligence+ | 
-| Snake Staff |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |1| 20% poison | intelligence | 
-| Mage Staff |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |1| | intelligence+ | 
-| Staff of Magical Power |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |2| | intelligence focus+ | 
-| Archimage Staff |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |3| 25% free cost spell | intelligence+ focus+ | 
-| Staff of Elemental Power |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |3| 15% burn 15% poison | intelligence+ focus+ | 
+| Dragonslayer Sword |  ![]https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/DragonslayerSword.png) |3| none | strength++ |  
+| Holy Avenger |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/HolyAvenger.png) |3| Heal half of the life dealt | intelligence++ | 
+| War Axe |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/WarAxe.png) |1|  | dexterity+ constitution- |  
+| Bloody Axe |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/BloodyAxe.png) |3| 25% hemorrhage | strength+ agility- |  
+| Heavy Mace |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/HeavyMace.png) |1| 15% stun | strength++ agility- dexterity- | 
+| Dawnstar |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/Dawnstar.png) |3| 15% stun 15% hemorrhage | strength+ intelligence+ | 
+| Snake Staff |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/SnakeStaff.png) |1| 20% poison | intelligence | 
+| Mage Staff |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/MageStaff.png) |1| | intelligence+ | 
+| Staff of Magical Power |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/StaffOfMagicalPower.png) |2| | intelligence focus+ | 
+| Archmage Staff |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ArchmageStaff.png) |3| 25% chace of mana refund on spell | intelligence+ focus+ | 
+| Staff of Elemental Power |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/StaffOfElementalPower.png) |3| 15% burn 15% poison | intelligence+ focus+ | 
 
 ## Active Items
 | Name | Image | Use |
