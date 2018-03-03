@@ -17,7 +17,8 @@
     * [Cleric](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#cleric)
     * [Dwarf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#dwarf)
     * [Elf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#elf)
-* [Items](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#equip)
+* [Equip](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#equip)
+* [Active Items](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#active-items)
 * [Enemy list](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#enemy-list)
 
 # Game Pillars
@@ -67,7 +68,7 @@ Our story starts in a the last peaceful place of all Mystara, the city of Allard
 The heroes have been gathered in the tavern of the city through messages and guides sent by the gods themselves, knowing already, what was going to happen.
 This peace would soon end when a great army approached the city of Allard to burn with everything that was in it. A great cloud of smoke would rise over the city, drawing the attention of the adventurers who would end up meeting again at this point.
 Once they all met, they started looking for some survivor. Without success, the maximum they found was a pair of goblins from which they were able to obtain some information about their cousin and his leader, Lich. Determined to take revenge, our heroes would meet again to embark on a new adventure.
-### Development TODO: final boss is resolution and development is the player decisions
+### Development
 The goblins had told them that this army would not stop until the whole kingdom was burned, that their next destination was another city. That said, the heroes decided to follow the trail of footprints that had left their path.
 Going through several places (to choose by the player) ended up finding the dark warrior, head of the attack on Allard. This warrior had been locked in the deepest caves by a great magician a long time ago. Thanks to Lich's help, he managed to get out, promising to destroy the kingdom where the wizard who had imprisoned him had lived. Seeing that he had so much ambition, Lich proposed him to become commander of his troops in order to achieve his goal.
 After a long fight, the heroes managed to defeat him. The dark knight in his last words told them that he was just a small piece moved by Lich, that later more powerful people would wait for them.
@@ -134,10 +135,10 @@ If instead of a Kobold we have an ally, we will follow the same steps except for
 |Slash|1|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Fighter/Fighter_Slash.png)|0|Sword attack that deals damage based on strength|
 |Kick|2|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Fighter/Fighter_%20Kick.png)|18|Physical attack that deals reduced damage based on strength and has a chance to stun the enemy|
 |Guard|2|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Fighter/Fighter_Guard.png)|20|Protects himself or an ally for 1 turn, reducing the taken damage|
-|Heavy Slash|2|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Fighter/Fighter_HeavySlash.png)|21|Deals physical damage based on strength and also applies bleeding|
+|Heavy Slash|2|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Fighter/Fighter_HeavySlash.png)|21|Deals physical damage based on strength and also 50% chance of bleeding|
 |Kick +|3|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Fighter/Fighter_Kick2.png)|18|Strengthens Kick attack augmenting the stun chance and lowering enemy physical defense|
 |Guard +|3|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Fighter/Fighter_Guard2.png)|20|Strengthens Guard reducing even more the taken damage|
-|Heavy Slash +|3|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Fighter/Fighter_HeavySlash2.png)|21|Strenghtens Heavy Slash attack augmenting the damage dealt and lowering the enemy physical defense|
+|Heavy Slash +|3|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Fighter/Fighter_HeavySlash2.png)|21|Strenghtens Heavy Slash attack augmenting the damage dealt, 50% chance of bleeding and lowering the enemy physical defense|
 |Charge|4|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Fighter/Fighter_Charge.png)|38|Attack with high priority that charges through an enemy dealing damage based on strength and reducing judgement|
 |Taunt|4|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Fighter/Fighter_Taunt.png)|46|Has a chance to provoke all enemies forcing them to focus him for 1 turn|
 |Whirlwind|4|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Fighter/Fighter_Whirlwind.png)|45|Sword spining attack that deals damage to all enemies based on strength|
@@ -152,10 +153,10 @@ If instead of a Kobold we have an ally, we will follow the same steps except for
 |Mace Hit|1|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Cleric/Cleric_MaceHit.png)|0|Swings the mace to hit enemies based on strength|
 |Heal|2|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Cleric/Cleric_Heal.png)|32|Heals an ally or himself based on intelligence|
 |Light Strike|2|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Cleric/Cleric_LightStrike.png)|26|Hits enemy with a magic attack based on intelligence|
-|Mace Throw|2|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Cleric/Cleric_MaceThrow.png)|28|Throws mace at an enemy dealing damage based on strength|
+|Mace Throw|2|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Cleric/Cleric_MaceThrow.png)|28|Throws mace at an enemy dealing damage based on strength. If enemy is burning, applies all stats debuff.|
 |Heal +|3|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Cleric/Cleric_Heal2.png)|32|Strengthens Heal giving mana to the targeted ally|
 |Light Strike +|3|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Cleric/Cleric_LightStrike2.png)|26|Empowers Light Strike to reduce the magic defense of the enemy by 25% for 2 turns|
-|Mace Throw +|3|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Cleric/Cleric_MaceThrow2.png)|28|Strengthens Mace Throw making it bounce dealing a total of 3 hits|
+|Mace Throw +|3|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Cleric/Cleric_MaceThrow2.png)|28|Strengthens Mace Throw making it bounce dealing a total of 3 hits. If enemy is burning, applies all stats debuff.|
 |Blessing|4|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Cleric/Cleric_Blessing.png)|74|Blessing that heals some health to all allies based on intelligence|
 |Harden Skin|4|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Cleric/Cleric_HardenSkin.png)|65|Hardens skin as tough as stone to gain a big boost to physical defense, intelligence and strength|
 |Clarity|4|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Cleric/Cleric_Clarity.png)|58|Purifies party removing all debuffs|
@@ -168,13 +169,13 @@ If instead of a Kobold we have an ally, we will follow the same steps except for
 |:---------:|:---------:|:---------:|:---------:|:---------:|
 |Axe Slash|1|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Dwarf/Dwarf_AxeSlash.png)|0|Deals physical damage based on strength|
 |Morale Boost|2|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Dwarf/Dwarf_MoraleBoost.png)|17|Small boost to strength and intelligence for 2 turns on an ally |
-|Double Edged Axe|2|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Dwarf/Dwarf_DoubleEdgedAxe.png)|21|Deals 2 axe strikes but lowers the Dwarf magical and physical defenses for 1 turn|
+|Double Edged Axe|2|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Dwarf/Dwarf_DoubleEdgedAxe.png)|21|Deals 2 axe strikes but lowers the Dwarf magical and physical defenses for 1 turn. If enemy is bleeding deals * 1.5.|
 |Dwarfs Wrath|2|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Dwarf/Dwarf_DwarfsWrath.png)|25|Lowers remaining health by half boosting dexterity for 2 turns|
 |Morale Boost +|3|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Dwarf/Dwarf_DwarfsWrath2.png)|17|Strengthens Morale Boost making it last for 3 turns|
-|Double Edged Axe +|3|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Dwarf/Dwarf_DoubleEdgedAxe2.png)|21|Strengthens Double Edged Axe to deal 3 attacks|
+|Double Edged Axe +|3|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Dwarf/Dwarf_DoubleEdgedAxe2.png)|21|Strengthens Double Edged Axe to deal 3 attacks. If enemy is bleeding deals * 1.5.|
 |Dwarfs Wrath +|3|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Dwarf/Dwarf_MoraleBoost2.png)|25|Strengthens Dwarfs Wrath boosting even more dexterity and lasting 3 turns|
 |Raging Mock|4|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Dwarf/Dwarf_RagingMock.png)|47|Anger enemy decreasing its judgement, strength and intelligence for 3 turns|
-|Meteor|4|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Dwarf/Dwarf_Meteor.png)|50|Throws enormous rock to an enemy and also hits adjacent positions with big physical damage|
+|Meteor|4|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Dwarf/Dwarf_Meteor.png)|50|Throws enormous rock to an enemy and also hits adjacent positions with big physical damage. If enemy is stunned, deals damage * 1.5|
 |Counter|4|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Dwarf/Dwarf_Counter.png)|46|The Dwarf gets ready for the next attacks and protects from all the damage this turn while reflecting back some of the damage too|
 
 
@@ -186,10 +187,10 @@ If instead of a Kobold we have an ally, we will follow the same steps except for
 |:---------:|:---------:|:---------:|:---------:|:---------:|
 |Slash|1|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Elf/Elf_Slash.png)|0|Deals damage based on strength|
 |Seeds of Life|2|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Elf/Elf_%20SeedsOfLife.png)|27|Casts 2 magic life balls that heal an ally or damage an enemy based on intelligence|
-|Fireball|2|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Elf/Elf_Fireball.png)|29|Big fire spell that hits 2 enemies with damage based on intelligence and has a chance to burn them|
+|Fireball|2|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Elf/Elf_Fireball.png)|29|Big fire spell that hits 2 enemies with damage based on intelligence and has a chance to burn them. If enemy stunned, deals damage * 1.5.|
 |Lightning Bolt|2|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Elf/Elf_LightningBolt.png)|24|Strikes an enemy with an electrical attack based on intelligence that has a chance to stun them|
 |Seeds of Life +|3|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Elf/Elf_SeedsOfLife2.png)|27|Empowers Seeds of Life to throw a 3rd life ball|
-|Fireball +|3|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Elf/Elf_Fireball2.png)|29|Empowers Fireball to deal greater damaga and have a higher chance to burn enemies|
+|Fireball +|3|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Elf/Elf_Fireball2.png)|29|Empowers Fireball to deal greater damaga and have a higher chance to burn enemies. If enemy stunned, deals damage * 1.5.|
 |Lightning Bolt +|3|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Elf/Elf_LightningBolt2.png)|24|Strenghtens Lightning Bolt to deal higher damage and increase the chance to stun|
 |Revive|4|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Elf/Elf_Revive.png)|120|Casts a powerfull spell to bring back from the dead an ally with a small amount of health|
 |Blizzard|4|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Elf/Elf_Blizzard.png)|62|Calls forth a strong blizzard that deals damage in area based on intelligence and lowers all enemies agility|
