@@ -17,8 +17,9 @@
     * [Cleric](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#cleric)
     * [Dwarf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#dwarf)
     * [Elf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#elf)
-* [Equip](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#equip)
-* [Active Items](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#active-items)
+* [Items](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#items)
+    * [Equip](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#equip)
+    * [Active Items](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#active-items)
 * [Enemy list](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#enemy-list)
 
 # Game Pillars
