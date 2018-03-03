@@ -329,7 +329,16 @@ Each player has a predefined object that can be equipped both in the head and in
 | Archimage Staff |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |3| 25% free cost spell | intelligence+ focus+ | 
 | Staff of Elemental Power |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/ToxicDagger.png) |3| 15% burn 15% poison | intelligence+ focus+ | 
 
-
+# Active Items
+| Name | Image | Use |
+| :-------------: | :-------------: |:-------------: |
+| Life Potion |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/BastardSword.png) | Recovers 20% of maximum health |
+| Mega Life Potion |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/BastardSword.png) | Recovers 40% of maximum health |
+| Mana Potion |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/BastardSword.png) | Recovers 20% of maximum mana |
+| Mega Mana Potion |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/BastardSword.png) | Recovers 40% of maximum mana |
+| Poisoned Dagger |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/BastardSword.png) | Poison the target objective |
+| Dragon Essence |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/BastardSword.png) | Burn the target objective |
+| Fenix Tears |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/BastardSword.png) | Revive the target ally |
 
 # Enemy list
 
