@@ -336,13 +336,13 @@ Each player has a predefined object that can be equipped both in the head and in
 ## Active Items
 | Name | Image | Use |
 | :-------------: | :-------------: |:-------------: |
-| Life Potion |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/BastardSword.png) | Recovers 20% of maximum health |
-| Mega Life Potion |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/BastardSword.png) | Recovers 40% of maximum health |
-| Mana Potion |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/BastardSword.png) | Recovers 20% of maximum mana |
-| Mega Mana Potion |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/BastardSword.png) | Recovers 40% of maximum mana |
-| Poisoned Dagger |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/BastardSword.png) | Poison the target objective |
-| Dragon Essence |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/BastardSword.png) | Burn the target objective |
-| Fenix Tears |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/Weapons/BastardSword.png) | Revive the target ally |
+| Life Potion |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/ActiveItems/HealthPotion.png) | Recovers 20% of maximum health |
+| Mega Life Potion |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/ActiveItems/MegaHealthPotion.png) | Recovers 40% of maximum health |
+| Mana Potion |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/ActiveItems/ManaPotion.png | Recovers 20% of maximum mana |
+| Mega Mana Potion |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/ActiveItems/MegaManaPotion.png) | Recovers 40% of maximum mana |
+| Poisoned Dagger |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/ActiveItems/PoisonedDagger.png) | Poison the target objective |
+| Dragon Essence |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/ActiveItems/DragonEssence.png) | Burn the target objective |
+| Fenix Tears |  ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/Objects/ActiveItems/FenixTears.png) | Revive the target ally |
 
 # Enemy list
 
