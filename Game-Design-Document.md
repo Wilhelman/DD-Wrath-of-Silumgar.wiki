@@ -7,6 +7,7 @@
     * [Approach](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#approach)
     * [Development](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#development)
     * [Resolution](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#resolution)
+* [Decisions](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#decisions)
 * [Controls](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#controls)
 * [States and Attributes](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#states-and-attributes)
     * [Stats](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#stats)
