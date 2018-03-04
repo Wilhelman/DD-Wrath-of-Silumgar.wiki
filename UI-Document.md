@@ -28,7 +28,7 @@ When we start a fight we have 3 options:
 
 * **Attack**: This button do a basic attack (don't spend mana)
 
-* **Abilities*: It will show all abilities we learned. When we are over one, in our mana bar, we'll se a yellow bar that show the mana cost of that spell (like elf of the image below)
+* **Abilities**: It will show all abilities we learned. When we are over one, in our mana bar, we'll se a yellow bar that show the mana cost of that spell (like elf of the image below)
 
 * **Items**: We can use the life potion, mana potions...
 
