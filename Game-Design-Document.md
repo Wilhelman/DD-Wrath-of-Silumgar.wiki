@@ -339,9 +339,15 @@ Statistics of each player at the beginning
 
 ||Warrior|Elf|Dwarf|Cleric| Climbing by 1 point |
 |:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|
-||
-||
-|
+|Constitution|
+|Focus|
+|Force|
+|Agility|
+|Skill|
+|Intelligence|
+|Physical defense|
+|Magic defense|
+|Luck|
 
 
 # Items
