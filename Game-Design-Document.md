@@ -339,15 +339,15 @@ Statistics of each player at the beginning
 
 ||Warrior|Elf|Dwarf|Cleric| Climbing by 1 point |
 |:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|
-|Constitution|
-|Focus|
-|Force|
-|Agility|
-|Skill|
-|Intelligence|
-|Physical defense|
-|Magic defense|
-|Luck|
+|Constitution| 9(+2)|5(+1)|7(+2)|6(+1)|13 points/(Recovery)25% after combat|
+|Focus| 4(+1)|7(+2)|4(+1)|5(+2)|15 points/(Recovery)25% after combat|
+|Force| 5(+2)|2(+1)|9(+2)|6(+1)|3 points|
+|Agility| 4(+1)|6(+2)|3(+1)|1(+1)|2%|
+|Skill| 6(+2)|3(+2)|4(+2)|4(+2)|2%|
+|Intelligence| 2(+1)|9(+2)|1(+1)|7(+2)|3 points|
+|Physical defense| 5(+2)|2(+1)|4(+2)|3(+1)|2%|
+|Magic defense| 4(+2)|3(+2)|3(+1)|4(+2)|2%|
+|Luck| 1(+1)|3(+1)|5(+2)|4(+2)| 1%| 
 
 
 # Items
