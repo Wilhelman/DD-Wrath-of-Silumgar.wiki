@@ -81,6 +81,143 @@ In the third and final arc, after defeating Tel'Arin, there is only the final fi
 This last battle is divided into two phases, the first will be with Lich in his human form, and once he is defeated, Lich will be reborn in his true form, the dragon.
 Once defeated, a sequence with the heroes celebrating the victory will be shown.
 
+# Decisions
+## Decision 1
+A band of bandits cuts you off.
+Give us an object if you want to continue on your way
+- Access (a random object is removed from a group member).
+- Refuse (fight).
+
+## Decision 2
+**2.1** You find a bottle that contains a red crimson liquid: (Removes 25% of life)
+
+- It is taken by player 1.
+- It is taken by player 2.
+- It is taken by player 3.
+- It is taken by player 4.
+- Nobody takes it.
+
+**2.2** You find a bottle that contains a blood red liquid: (High Buff to force)
+
+- It is taken by player 1.
+- It is taken by player 2.
+- It is taken by player 3.
+- It is taken by player 4.
+- Nobody takes it.
+
+
+**2.3** You find a bottle that contains a red crystalline liquid: (Low agility buff)
+
+- It is taken by player 1.
+- It is taken by player 2.
+- It is taken by player 3.
+- It is taken by player 4.
+- Nobody takes it.
+
+
+**2.4** You find a bottle that contains a scarlet red liquid: (Debuff low to 2 defenses)
+
+- It is taken by player 1.
+- It is taken by player 2.
+- It is taken by player 3.
+- It is taken by player 4.
+- Nobody takes it.
+
+## Decision 3 (You must have a life potion to activate this decision)
+
+**3.1** In the middle of the road you see someone asking for help.
+- You help him and rewards him with a random object.
+- You decide not to help him.
+
+**3.2** In the middle of the road you see someone asking for help.
+- You help him and he does not compensate.
+- You decide not to help him.
+
+**3.3** In the middle of the road you see someone asking for help.
+- You help him and it turns out that it is a trap (fight).
+- You decide not to help him.
+
+## Decision 4
+
+**4.1** In the middle of the road you find a merchant who offers you an object in exchange for any one:
+- You accept, and you win.
+- You reject the offer.
+
+**4.2** In the middle of the road you find a merchant who offers you an object in exchange for any one:
+- You accept, but you lose (an object is lost).
+- You reject the offer.
+
+## Decision 5
+
+**5.1** On the side of the road you see something similar to a cave from which a very intense brightness comes out.
+- You go and it turns out that it is a treasure with a unique item.
+- Not enough attention.
+
+**5.2** On the side of the road you see something similar to a cave from which a very intense glow comes out.
+- You approach, resulting that they are bandits with their bonfire (fight).
+- Not enough attention.
+
+## Decision 6
+
+**6.1** Along the way you find a lake from which a beautiful melody comes out.
+- You approach, resulting to be a nymph which restores you 25% of life.
+- You do not go.
+
+**6.2** Along the way you find a lake from which a beautiful melody comes out.
+- You approach, resulting to be a trap (fight).
+- You do not go.
+
+## Decision 7
+
+**7.1** In the middle of the road you find a frog fleeing from a snake.
+- You save the frog, and it spits out a unique ring.
+- You pass the frog.
+
+## Decision 8
+
+**8.1** You see a similar clergyman who in exchange for a small offering will offer his services.
+- You give him an object, and he restores it (30% of life + 10% mana)
+- It does not catch your attention.
+
+**8.2** You see a person similar to a cleric who in exchange for a small offering will offer his services.
+- You give an object and it runs out without giving you anything (loses object)
+- It does not catch your attention.
+
+## Decision 9
+
+**9.1** On the way you find abandoned ruins.
+- You go, and you end up finding good objects ( two random object).
+- You're not going.
+
+**9.2** On the way you find abandoned ruins.
+- You go, and you don't find anything.
+- You're not going.
+
+**9.3** On the way you find abandoned ruins.
+- You go, and it turns out that it's the looters' camp.
+- You're not going.
+
+## Decision 10
+
+**10.1** On the way you find a source which they say grants benefits.
+- You decide to drink, it increases life (+ 5%).
+- You don't drink.
+
+**10.2** On the way you find a source which they say grants benefits.
+- You decide to drink, and it turns out that it's not the right one. It reduces your life (-5%).
+- You don't drink.
+
+## Decision 11
+
+**11.1** On the way you go hungry but you're in a hurry.
+- You stop to hunt something, then cook it (+5 strength points)
+- Decided to advance so as not to lose track to the enemy (-5% life, -5% mana)
+
+## Decision 12
+
+**12.1** On the way there are two guards who take a prisoner to the guillotine, he keeps shouting that he is innocent.
+- You help removing the guards, the prisoner seems to be an alchemist and the beneficiaries (+ 10% agility)
+- Without going.
 
 # Controls
 
