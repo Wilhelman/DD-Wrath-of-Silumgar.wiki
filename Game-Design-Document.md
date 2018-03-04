@@ -18,7 +18,7 @@
     * [Cleric](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#cleric)
     * [Dwarf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#dwarf)
     * [Elf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#elf)
-    * [Statistics of each player at the beginning]
+    * [Statistics](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#statistics-of-each-player-at-the-beginning)
 * [Items](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#items)
     * [Equip](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#equip)
     * [Active Items](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#active-items)
@@ -338,6 +338,8 @@ If instead of a Kobold we have an ally, we will follow the same steps except for
 
 ## Statistics of each player at the beginning
 
+* In parentheses the points that each statistic increases by leveling up
+
 ||Warrior|Elf|Dwarf|Cleric| Climbing by 1 point |
 |:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|
 |Constitution| 9(+2)|5(+1)|7(+2)|6(+1)|13 points/(Recovery)25% after combat|
@@ -349,6 +351,8 @@ If instead of a Kobold we have an ally, we will follow the same steps except for
 |Physical defense| 5(+2)|2(+1)|4(+2)|3(+1)|2%|
 |Magic defense| 4(+2)|3(+2)|3(+1)|4(+2)|2%|
 |Luck| 1(+1)|3(+1)|5(+2)|4(+2)| 1%| 
+
+
 
 
 # Items
