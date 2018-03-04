@@ -48,6 +48,6 @@ In the pause menu we can see the items of every character. We can also see his l
 ## Loot menu
 
 At the end of every fight, this menu will appear and we need to decide what we want to do with the items. 
-In this menu we can see all the items with left and right arrows. We can see what changes will be in the stadistics if we change the actual item for the one we are looting. If we decide to change it another window with two items and their descriptions will be shown. When we have decided what to do with all the loot, the menu will close automatically. 
+In this menu we can see all the items with left and right arrows. We can see what changes will be in the stadistics if we change the actual item for the one we are looting. If we decide to change it another window with two items and their descriptions will be shown asking if we really want to loose our previous item. When we have decided what to do with all the loot, the menu will close automatically. 
 
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/UI%20prototypes/loot_menu_prototype.png)
