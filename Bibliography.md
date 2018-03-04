@@ -22,8 +22,8 @@
 -Sounds from: https://www.youtube.com/watch?v=NI5xl1CM3ts
 ***
 ### [Art Bible](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Art-Bible)
--Concept Art from: http://fantasyanime.com/valhalla/ddtod_char.htm
--Sprites from: http://spritedatabase.net/game/606
+-Concept Art from: http://fantasyanime.com/valhalla/ddtod_char.htm  
+-Sprites from: http://spritedatabase.net/game/606  
                http://guissouma.amine.free.fr/world-of-dragon0/resource.html
 ***
 ### [Tech Design Document](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Tech-Design-Document)
