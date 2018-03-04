@@ -152,10 +152,10 @@ To make sure that our game goes to 60 FPS we will use [Brofiler](http://www.brof
 
 ### Level Class  
 
-*Struct enemies
-*Struct decisions
-*Texture background
-*Input box
+*Struct enemies  
+*Struct decisions  
+*Texture background  
+*Input box  
 
 ## Main Loop  
 
