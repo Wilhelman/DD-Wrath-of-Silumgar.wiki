@@ -12,15 +12,13 @@ The overall structure of the application is:
 
 Main menu have 5 buttons with text:  
 
-* **New Game**: start a new game, if previous game saved this file will delete.
-
 * **Continue**: continue game saved 
 
-* **About**: player can fin all information about team
+* **New Game**: start a new game, if previous game saved this file will delete.
 
-* **Options**: player can change game options 
+* **Settings**: player can change game options 
 
-* **Exit Game**: close application
+* **Quit**: close application
 
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/UI%20prototypes/main_menu_prototype.png)
 
