@@ -8,6 +8,8 @@
 - https://en.wikipedia.org/wiki/Dungeons_%26_Dragons_Collection
 - https://steamdb.info/graph/
 - https://www.3djuegos.com/novedades/juegos-generos/juegos-pc-rol-combate-por-turnos/0f1f7f76/venta/
+- https://en.wikipedia.org/wiki/Sega_Saturn
+- https://en.wikipedia.org/wiki/CP_System_II
 ***
 ### [Game Design Document](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document)
 - Some items icons: http://dungeonsdragons.webcindario.com/guia.htm
