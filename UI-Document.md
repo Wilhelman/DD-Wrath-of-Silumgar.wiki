@@ -22,6 +22,8 @@ Main menu have 5 buttons with text:
 
 * **Exit Game**: close application
 
+![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/UI%20prototypes/main_menu_prototype.png)
+
 ## Fight UI
 
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/UI%20prototypes/fight_prototype.png)
