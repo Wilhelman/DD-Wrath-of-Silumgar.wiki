@@ -30,7 +30,17 @@ Main menu have 5 buttons with text:
 
 In the pause menu we can see the items of every character. We can also see his level and go to some other menus. All menus you can open will be shown at the right of the screen.
 
-If we go into inventory we'll navigate through the inventory icons (at the middle of the screen) and if we have our selector over some item, at the right of the screen we'll see the description of the item.
+* **Continue**: back to the game
+
+* **Inventory**: If we go into inventory we'll navigate through the inventory icons (at the middle of the screen) and if we have our selector over some item, at the right of the screen we'll see the description of the item
+
+* **Abilities**: We can go to the abilities tree
+
+* **Settings**: player can change game options 
+
+* **Save**: Save game
+
+* **Quit**: Back to main menu
 
 ![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/UI%20prototypes/pause_menu_prototype.png)
 
