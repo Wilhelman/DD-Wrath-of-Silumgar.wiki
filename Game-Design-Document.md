@@ -18,6 +18,7 @@
     * [Cleric](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#cleric)
     * [Dwarf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#dwarf)
     * [Elf](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#elf)
+    * [Statistics of each player at the beginning]
 * [Items](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#items)
     * [Equip](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#equip)
     * [Active Items](https://github.com/Wilhelman/DD-Shadow-over-Mystara/wiki/Game-Design-Document#active-items)
@@ -335,7 +336,7 @@ If instead of a Kobold we have an ally, we will follow the same steps except for
 |Blizzard|4|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Elf/Elf_Blizzard.png)|62|Calls forth a strong blizzard that deals damage in area based on intelligence and lowers all enemies agility|
 |Fire Djiin|4|![](https://github.com/Wilhelman/DD-Shadow-over-Mystara/blob/master/docs/wiki_sources/CharactersSkillsIcons/Elf/Elf_FireDjiin.png)|70|Summons the Fire Djiin to deal damage based on intelligence and burns an enemy|
 
-Statistics of each player at the beginning
+##Statistics of each player at the beginning
 
 ||Warrior|Elf|Dwarf|Cleric| Climbing by 1 point |
 |:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|
