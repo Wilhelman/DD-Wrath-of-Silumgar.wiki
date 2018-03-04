@@ -20,23 +20,23 @@ D&D:The revenge of Usollip will be written to run in PC with Windows, a list of 
                                                       
 | Windows |                                                                             
 | :--------: |                                                                       
-| Windows 10 |                                                                        
-| Procesor |                                                                          
-| Ram |
-| GPU specification |
+| Windows 7 |                                                                        
+| Pentium G4560 |                                                                          
+| 32 MB Ram |
+| No need |
 | Mouse and keyboard or xbox controller |
-| Internal Memory |
+| 200MB internal memory |
 
 Recommended Requirements: 
 
 | Windows |                                                                             
 | :--------: |                                                                       
-| Windows 10 |                                                                        
-| Procesor |                                                                          
-| Ram |
-| GPU specification |
+| Windows 7 |                                                                        
+| Pentium G4560 |                                                                          
+| 64MB Ram |
+| SVGA graphics card(DirectX compatible) |
 | Mouse and keyboard or xbox controller |
-| Internal Memory |
+| 300MB internal memoty |
 
 ### Development Environment  
 
