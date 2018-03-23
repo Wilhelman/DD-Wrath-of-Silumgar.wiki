@@ -8,7 +8,7 @@ We're going to work doing sprints each 15 days, in this sprints we'll fracture t
 |---------|-----------|
 |v0.1		|Basic modules, entity factory.|
 |v0.3		|Map prototype and combat.|
-|v0.5		|Predetermined map and combat polished. Skill tree and inventory prototype.|
+|v0.5		|Predetermined map and combat polished. Skill tree prototype.|
 |v0.7		|Implement save/load. Randomize map. Finish skill tree and inventory.|
 |v0.9		|Add bosses. Implement secondary modules: options, cinematics, about... |
 |v0.9.5		|Solve maximum amount of bugs and polish overall game.|
