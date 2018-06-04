@@ -25,8 +25,6 @@ If the game is paused, the music will keep playing but at a lower volume.
 
 Finally, for the win condition we will hear _Epilogue_. On the other hand, when defeated _Our Divine Protection First Child Amidst Death_ will play.
 
-All the loops inside the gameplay will be done be adding parts of the songs that keep repeating before reaching the end. For the transitions we will fade out the current song to a quick fade in of the new one.
-
 
 In order to move throught the UI we will use _MenuMove_ and _MenuSelect_ when selecting an option.
 
